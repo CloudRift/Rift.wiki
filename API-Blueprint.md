@@ -1,5 +1,3 @@
-# Endpoints
-
 ### Get Version
 GET http://{{host}}/
 ```javascript
