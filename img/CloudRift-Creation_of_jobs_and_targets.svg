@@ -1,6 +1,6 @@
-<svg version="1.1" x="0" y="0" id="hkk4gy0m1" diagram-revision="9" width="730" height="395.7" xmlns="http://www.w3.org/2000/svg" xmlns:xml="http://www.w3.org/XML/1998/namespace" xmlns:xlink="http://www.w3.org/1999/xlink">
+<svg version="1.1" x="0" y="0" id="hkk4gy0m1" diagram-revision="12" width="705" height="360.7" xmlns="http://www.w3.org/2000/svg" xmlns:xml="http://www.w3.org/XML/1998/namespace" xmlns:xlink="http://www.w3.org/1999/xlink">
   <defs/>
-  <g id="hkk4gy0m-ko49" transform="translate(234.89999999999998,130)">
+  <g id="hkk4gy0m-ko49" transform="translate(209.89999999999998,95)">
     <desc>root/abstractShapes/hRoundedRectangle?version=4&amp;author=Cinergix</desc>
     <g id="image" transform="translate(50.95,0) rotate(90)">
       <g id="graphics">
@@ -11,7 +11,7 @@
       <tspan x="5" y="19" style="font-family:Arial;font-size:16px;fill:#ffffff;">Load Balancer</tspan>
     </text>
   </g>
-  <g id="hkk4gy0m-ko37" transform="translate(410,110)">
+  <g id="hkk4gy0m-ko37" transform="translate(385,75)">
     <desc>root/abstractShapes/hRoundedRectangle?version=4&amp;author=Cinergix</desc>
     <g id="image" transform="rotate(-1.6661896174458822e-21)">
       <g id="graphics">
@@ -22,7 +22,7 @@
       <tspan x="5" y="19" style="font-family:Arial;font-size:16px;fill:#ffffff;">API</tspan>
     </text>
   </g>
-  <g id="hkk4gy0m-ko39" transform="translate(410,330)">
+  <g id="hkk4gy0m-ko39" transform="translate(385,295)">
     <desc>root/abstractShapes/hRoundedRectangle?version=4&amp;author=Cinergix</desc>
     <g id="image" transform="rotate(-1.6661896174458822e-21)">
       <g id="graphics">
@@ -33,7 +33,7 @@
       <tspan x="5" y="19" style="font-family:Arial;font-size:16px;fill:#ffffff;">API</tspan>
     </text>
   </g>
-  <g id="hkk4gy0m-ko46" transform="translate(30,195)">
+  <g id="hkk4gy0m-ko46" transform="translate(5,160)">
     <desc>root/uml/collaboration/actor?version=1&amp;author=Cinergix</desc>
     <g id="image" transform="scale(1.8575592041015625,1.9282073974609375)">
       <g>
@@ -46,14 +46,14 @@
       </g>
     </g>
   </g>
-  <g id="hkk4gy0m-ko35" transform="translate(105,210)">
+  <g id="hkk4gy0m-ko35" transform="translate(80,175)">
     <desc>root/textControl?version=&amp;author=</desc>
     <g id="image"/>
     <text x="0" y="0" width="114.95" height="20" transform="translate(0,2)">
       <tspan x="20" y="15" style="font-family:Arial;font-size:12px;fill:#000000;">Create Target</tspan>
     </text>
   </g>
-  <g id="hkk4gy0m-ko38" transform="translate(375,235)">
+  <g id="hkk4gy0m-ko38" transform="translate(350,200)">
     <desc>root/abstractShapes/hRoundedRectangle?version=4&amp;author=Cinergix</desc>
     <g id="image" transform="rotate(-8.356495927682601e-22)">
       <g id="graphics">
@@ -64,7 +64,7 @@
       <tspan x="5" y="20" style="font-family:Arial;font-size:16px;fill:#ffffff;">Authentication</tspan>
     </text>
   </g>
-  <g id="hkk4gy0m-ko30" transform="translate(-55,-100)">
+  <g id="hkk4gy0m-ko30" transform="translate(-80,-135)">
     <g id="graphics">
       <path d="M 339.90000035762785 330 L 392.2777777777778 330 L 392.2777777777778 230 L 465 230 " fill="none" stroke="#3498db" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
     </g>
@@ -72,7 +72,7 @@
       <polygon fill="#3498db" stroke="#3498db" points="0,0 8,8 -8,8" style="stroke:#3498db;stroke-width:2;fill:#3498db;" stroke-width="2"/>
     </g>
   </g>
-  <g id="hkk4gy0m-ko44" transform="translate(-55,-100)">
+  <g id="hkk4gy0m-ko44" transform="translate(-80,-135)">
     <g id="graphics">
       <path d="M 465 255 L 407.2777777777778 255 L 407.2777777777778 345 L 339.90000035762785 345 " fill="none" stroke="#3498db" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
     </g>
@@ -80,14 +80,14 @@
       <polygon fill="#3498db" stroke="#3498db" points="0,0 8,8 -8,8" style="stroke:#3498db;stroke-width:2;fill:#3498db;" stroke-width="2"/>
     </g>
   </g>
-  <g id="hkk4gy0m-ko48" transform="translate(325,135)">
+  <g id="hkk4gy0m-ko48" transform="translate(300,100)">
     <desc>root/textControl?version=&amp;author=</desc>
     <g id="image" transform="rotate(3.5784132989005084e-15)"/>
     <text x="0" y="0" width="85.95" height="20" transform="translate(0,2)">
       <tspan x="21" y="16" style="font-family:Arial;font-size:12px;fill:#000000;">Routing</tspan>
     </text>
   </g>
-  <g id="hkk4gy0m-ko41" transform="translate(615,195)">
+  <g id="hkk4gy0m-ko41" transform="translate(590,160)">
     <desc>root/awsIcons/rds?version=1&amp;author=Cinergix</desc>
     <g id="image" transform="rotate(-1.0401532993115881e-14) scale(2.1673054695129395,2.172654390335083)">
       <g>
@@ -99,7 +99,7 @@
       <tspan x="5" y="15" style="font-family:Arial;font-size:12px;fill:#ffffff;">Database</tspan>
     </text>
   </g>
-  <g id="hkk4gy0m-ko52" transform="translate(-55,-100)">
+  <g id="hkk4gy0m-ko52" transform="translate(-80,-135)">
     <g id="graphics">
       <path d="M 284.90000035762785 330 L 160 330 " fill="none" stroke="#3498db" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
     </g>
@@ -107,7 +107,7 @@
       <polygon fill="#3498db" stroke="#3498db" points="0,0 8,8 -8,8" style="stroke:#3498db;stroke-width:2;fill:#3498db;" stroke-width="2"/>
     </g>
   </g>
-  <g id="hkk4gy0m-ko40" transform="translate(-55,-100)">
+  <g id="hkk4gy0m-ko40" transform="translate(-80,-135)">
     <g id="graphics">
       <path d="M 160 345 L 289.90000035762785 345 " fill="none" stroke="#3794dd" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
     </g>
@@ -115,28 +115,28 @@
       <polygon fill="#3794dd" stroke="#3794dd" points="0,0 8,8 -8,8" style="stroke:#3794dd;stroke-width:2;fill:#3794dd;" stroke-width="2"/>
     </g>
   </g>
-  <g id="hkk4gy0m-ko31" transform="translate(145,245)">
+  <g id="hkk4gy0m-ko31" transform="translate(120,210)">
     <desc>root/textControl?version=&amp;author=</desc>
     <g id="image"/>
     <text x="0" y="0" width="38.95" height="20" transform="translate(0,2)">
       <tspan x="11" y="16" style="font-family:Arial;font-size:12px;fill:#000000;">OK</tspan>
     </text>
   </g>
-  <g id="hkk4gy0m-ko50" transform="translate(25,35)">
+  <g id="hkk4gy0m-ko50">
     <desc>root/textControl?version=&amp;author=</desc>
     <g id="image"/>
     <text x="0" y="0" width="275" height="27" transform="translate(0,2)">
       <tspan x="2" y="22" style="font-family:Arial;font-size:18px;fill:#000000;">Flow of creating a target and job</tspan>
     </text>
   </g>
-  <g id="TextBox-hkk4gy0m-ko74" transform="translate(315,110)">
+  <g id="TextBox-hkk4gy0m-ko74" transform="translate(290,75)">
     <desc>root/textControl?version=&amp;author=</desc>
     <g id="image"/>
     <text x="0" y="0" width="87.45" height="20" transform="translate(0,2)">
       <tspan x="6" y="15" style="font-family:Arial;font-size:12px;fill:#000000;">Create Target</tspan>
     </text>
   </g>
-  <g id="Connector-hkk4gy0m-ko79" transform="translate(-55,-100)">
+  <g id="Connector-hkk4gy0m-ko79" transform="translate(-80,-135)">
     <g id="graphics">
       <path d="M 160 400 L 289.90000035762785 400 " fill="none" stroke="#ffbf00" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
     </g>
@@ -144,7 +144,7 @@
       <polygon fill="#ffbf00" stroke="#ffbf00" points="0,0 8,8 -8,8" style="stroke:#ffbf00;stroke-width:2;fill:#ffbf00;" stroke-width="2"/>
     </g>
   </g>
-  <g id="Connector-hkk4gy0m-ko80" transform="translate(-55,-100)">
+  <g id="Connector-hkk4gy0m-ko80" transform="translate(-80,-135)">
     <g id="graphics">
       <path d="M 289.90000035762785 415 L 160 415 " fill="none" stroke="#ffbf00" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
     </g>
@@ -152,21 +152,21 @@
       <polygon fill="#ffbf00" stroke="#ffbf00" points="0,0 8,8 -8,8" style="stroke:#ffbf00;stroke-width:2;fill:#ffbf00;" stroke-width="2"/>
     </g>
   </g>
-  <g id="hkk4gy0m-ko81" transform="translate(110,280)">
+  <g id="hkk4gy0m-ko81" transform="translate(85,245)">
     <desc>root/textControl?version=&amp;author=</desc>
     <g id="image"/>
     <text x="0" y="0" width="114.95" height="20" transform="translate(0,2)">
       <tspan x="27" y="15" style="font-family:Arial;font-size:12px;fill:#000000;">Create Job</tspan>
     </text>
   </g>
-  <g id="hkk4gy0m-ko83" transform="translate(145,315)">
+  <g id="hkk4gy0m-ko83" transform="translate(120,280)">
     <desc>root/textControl?version=&amp;author=</desc>
     <g id="image"/>
     <text x="0" y="0" width="38.95" height="20" transform="translate(0,2)">
       <tspan x="11" y="16" style="font-family:Arial;font-size:12px;fill:#000000;">OK</tspan>
     </text>
   </g>
-  <g id="Connector-hkk4gy0m-ko86" transform="translate(-55,-100)">
+  <g id="Connector-hkk4gy0m-ko86" transform="translate(-80,-135)">
     <g id="graphics">
       <path d="M 465 470 L 402.950000178814 470 L 402.950000178814 415 L 339.90000035762785 415 " fill="none" stroke="#ffbf00" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
     </g>
@@ -174,7 +174,7 @@
       <polygon fill="#ffbf00" stroke="#ffbf00" points="0,0 8,8 -8,8" style="stroke:#ffbf00;stroke-width:2;fill:#ffbf00;" stroke-width="2"/>
     </g>
   </g>
-  <g id="Connector-hkk4gy0m-ko85" transform="translate(-55,-100)">
+  <g id="Connector-hkk4gy0m-ko85" transform="translate(-80,-135)">
     <g id="graphics">
       <path d="M 339.90000035762785 400 L 422.2777777777778 400 L 422.2777777777778 450 L 465 450 " fill="none" stroke="#ffbf00" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
     </g>
@@ -182,14 +182,14 @@
       <polygon fill="#ffbf00" stroke="#ffbf00" points="0,0 8,8 -8,8" style="stroke:#ffbf00;stroke-width:2;fill:#ffbf00;" stroke-width="2"/>
     </g>
   </g>
-  <g id="hkk4gy0m-ko89" transform="translate(295,280)">
+  <g id="hkk4gy0m-ko89" transform="translate(270,245)">
     <desc>root/textControl?version=&amp;author=</desc>
     <g id="image"/>
     <text x="0" y="0" width="87.45" height="20" transform="translate(0,2)">
       <tspan x="13" y="15" style="font-family:Arial;font-size:12px;fill:#000000;">Create Job</tspan>
     </text>
   </g>
-  <g id="Connector-hkk4gy0m-ko99" transform="translate(-55,-100)">
+  <g id="Connector-hkk4gy0m-ko99" transform="translate(-80,-135)">
     <g id="graphics">
       <path d="M 520 335 L 520 270 " fill="none" stroke="#3498db" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
     </g>
@@ -197,7 +197,7 @@
       <polygon fill="#3498db" stroke="#3498db" points="0,0 8,8 -8,8" style="stroke:#3498db;stroke-width:2;fill:#3498db;" stroke-width="2"/>
     </g>
   </g>
-  <g id="Connector-hkk4gy0m-ko100" transform="translate(-55,-100)">
+  <g id="Connector-hkk4gy0m-ko100" transform="translate(-80,-135)">
     <g id="graphics">
       <path d="M 480 430 L 480 370 " fill="none" stroke="#ffbf00" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
     </g>
@@ -205,7 +205,7 @@
       <polygon fill="#ffbf00" stroke="#ffbf00" points="0,0 8,8 -8,8" style="stroke:#ffbf00;stroke-width:2;fill:#ffbf00;" stroke-width="2"/>
     </g>
   </g>
-  <g id="Connector-hkk4gy0m-ko98" transform="translate(-55,-100)">
+  <g id="Connector-hkk4gy0m-ko98" transform="translate(-80,-135)">
     <g id="graphics">
       <path d="M 480 270 L 480 335 " fill="none" stroke="#3498db" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
     </g>
@@ -213,7 +213,7 @@
       <polygon fill="#3498db" stroke="#3498db" points="0,0 8,8 -8,8" style="stroke:#3498db;stroke-width:2;fill:#3498db;" stroke-width="2"/>
     </g>
   </g>
-  <g id="Connector-hkk4gy0m-ko101" transform="translate(-55,-100)">
+  <g id="Connector-hkk4gy0m-ko101" transform="translate(-80,-135)">
     <g id="graphics">
       <path d="M 520 370 L 520 430 " fill="none" stroke="#ffbf00" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
     </g>
@@ -221,49 +221,42 @@
       <polygon fill="#ffbf00" stroke="#ffbf00" points="0,0 8,8 -8,8" style="stroke:#ffbf00;stroke-width:2;fill:#ffbf00;" stroke-width="2"/>
     </g>
   </g>
-  <g id="hkk4gy0m-ko102" transform="translate(335,350)">
+  <g id="hkk4gy0m-ko102" transform="translate(310,315)">
     <desc>root/textControl?version=&amp;author=</desc>
     <g id="image" transform="rotate(3.5784132989005084e-15)"/>
     <text x="0" y="0" width="85.95" height="20" transform="translate(0,2)">
       <tspan x="21" y="15" style="font-family:Arial;font-size:12px;fill:#000000;">Routing</tspan>
     </text>
   </g>
-  <g id="hkk4gy0m-ko106">
-    <desc>root/textControl?version=&amp;author=</desc>
-    <g id="image"/>
-    <text x="0" y="0" width="150" height="34" transform="translate(0,2)">
-      <tspan x="25" y="26" style="font-family:Arial;font-size:24px;fill:#000000;">CloudRift</tspan>
-    </text>
-  </g>
-  <g id="TextBox-hkk4gy0m-ko124" transform="translate(456.9,190)">
+  <g id="TextBox-hkk4gy0m-ko124" transform="translate(431.9,155)">
     <desc>root/textControl?version=&amp;author=</desc>
     <g id="image"/>
     <text x="0" y="0" width="59.15" height="20" transform="translate(0,2)">
       <tspan x="20" y="15" style="font-family:Arial;font-size:12px;fill:#000000;">Yes</tspan>
     </text>
   </g>
-  <g id="hkk4gy0m-ko125" transform="translate(457,290)">
+  <g id="hkk4gy0m-ko125" transform="translate(432,255)">
     <desc>root/textControl?version=&amp;author=</desc>
     <g id="image"/>
     <text x="0" y="0" width="59.15" height="20" transform="translate(0,2)">
       <tspan x="19" y="15" style="font-family:Arial;font-size:12px;fill:#000000;">Yes</tspan>
     </text>
   </g>
-  <g id="hkk4gy0m-ko127" transform="translate(375,190)">
+  <g id="hkk4gy0m-ko127" transform="translate(350,155)">
     <desc>root/textControl?version=&amp;author=</desc>
     <g id="image"/>
     <text x="0" y="0" width="59.15" height="20" transform="translate(0,2)">
       <tspan x="12" y="15" style="font-family:Arial;font-size:12px;fill:#000000;">Valid?</tspan>
     </text>
   </g>
-  <g id="hkk4gy0m-ko129" transform="translate(375,290)">
+  <g id="hkk4gy0m-ko129" transform="translate(350,255)">
     <desc>root/textControl?version=&amp;author=</desc>
     <g id="image"/>
     <text x="0" y="0" width="59.15" height="20" transform="translate(0,2)">
       <tspan x="12" y="15" style="font-family:Arial;font-size:12px;fill:#000000;">Valid?</tspan>
     </text>
   </g>
-  <g id="Connector-hkk4gy0m-ko134" transform="translate(-55,-100)">
+  <g id="Connector-hkk4gy0m-ko134" transform="translate(-80,-135)">
     <g id="graphics">
       <path d="M 535 230 L 760 230 L 760 295 " fill="none" stroke="#3498db" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
     </g>
@@ -271,7 +264,7 @@
       <polygon fill="#3498db" stroke="#3498db" points="0,0 8,8 -8,8" style="stroke:#3498db;stroke-width:2;fill:#3498db;" stroke-width="2"/>
     </g>
   </g>
-  <g id="Connector-hkk4gy0m-ko133" transform="translate(-55,-100)">
+  <g id="Connector-hkk4gy0m-ko133" transform="translate(-80,-135)">
     <g id="graphics">
       <path d="M 685 300 L 685 255 L 535 255 " fill="none" stroke="#3498db" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
     </g>
@@ -279,7 +272,7 @@
       <polygon fill="#3498db" stroke="#3498db" points="0,0 8,8 -8,8" style="stroke:#3498db;stroke-width:2;fill:#3498db;" stroke-width="2"/>
     </g>
   </g>
-  <g id="Connector-hkk4gy0m-ko132" transform="translate(-55,-100)">
+  <g id="Connector-hkk4gy0m-ko132" transform="translate(-80,-135)">
     <g id="graphics">
       <path d="M 680 420 L 680 450 L 535 450 " fill="none" stroke="#ffbf00" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
     </g>
@@ -287,7 +280,7 @@
       <polygon fill="#ffbf00" stroke="#ffbf00" points="0,0 8,8 -8,8" style="stroke:#ffbf00;stroke-width:2;fill:#ffbf00;" stroke-width="2"/>
     </g>
   </g>
-  <g id="Connector-hkk4gy0m-ko135" transform="translate(-55,-100)">
+  <g id="Connector-hkk4gy0m-ko135" transform="translate(-80,-135)">
     <g id="graphics">
       <path d="M 765 420 L 765 470 L 535 470 " fill="none" stroke="#ffbf00" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
     </g>
@@ -295,58 +288,58 @@
       <polygon fill="#ffbf00" stroke="#ffbf00" points="0,0 8,8 -8,8" style="stroke:#ffbf00;stroke-width:2;fill:#ffbf00;" stroke-width="2"/>
     </g>
   </g>
-  <g id="hkk4gy0m-ko136" transform="translate(540,110)">
+  <g id="hkk4gy0m-ko136" transform="translate(515,75)">
     <desc>root/textControl?version=&amp;author=</desc>
     <g id="image"/>
     <text x="0" y="0" width="87.45" height="20" transform="translate(0,2)">
       <tspan x="6" y="15" style="font-family:Arial;font-size:12px;fill:#000000;">Create Target</tspan>
     </text>
   </g>
-  <g id="hkk4gy0m-ko138" transform="translate(535,330)">
+  <g id="hkk4gy0m-ko138" transform="translate(510,295)">
     <desc>root/textControl?version=&amp;author=</desc>
     <g id="image"/>
     <text x="0" y="0" width="87.45" height="20" transform="translate(0,2)">
       <tspan x="13" y="15" style="font-family:Arial;font-size:12px;fill:#000000;">Create Job</tspan>
     </text>
   </g>
-  <g id="hkk4gy0m-ko140" transform="translate(565,370)">
+  <g id="hkk4gy0m-ko140" transform="translate(540,335)">
     <desc>root/textControl?version=&amp;author=</desc>
     <g id="image"/>
     <text x="0" y="0" width="38.95" height="20" transform="translate(0,2)">
       <tspan x="11" y="15" style="font-family:Arial;font-size:12px;fill:#000000;">OK</tspan>
     </text>
   </g>
-  <g id="hkk4gy0m-ko142" transform="translate(565,155)">
+  <g id="hkk4gy0m-ko142" transform="translate(540,120)">
     <desc>root/textControl?version=&amp;author=</desc>
     <g id="image"/>
     <text x="0" y="0" width="38.95" height="20" transform="translate(0,2)">
       <tspan x="11" y="16" style="font-family:Arial;font-size:12px;fill:#000000;">OK</tspan>
     </text>
   </g>
-  <g id="Connector-hkk4gy0m-ko148" transform="translate(-55,-100)">
+  <g id="Connector-hkk4gy0m-ko148" transform="translate(-80,-135)">
     <g id="graphics">
       <path d="M 465.5 461.63750000000005 L 500.25 430.5875 " fill="none" stroke="#ffffff" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
     </g>
   </g>
-  <g id="Connector-hkk4gy0m-ko149" transform="translate(-55,-100)">
+  <g id="Connector-hkk4gy0m-ko149" transform="translate(-80,-135)">
     <g id="graphics">
       <path d="M 500.75 430.625 L 534 461.625 " fill="none" stroke="#ffffff" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
     </g>
   </g>
-  <g id="Connector-hkk4gy0m-ko150" transform="translate(-55,-100)">
+  <g id="Connector-hkk4gy0m-ko150" transform="translate(-80,-135)">
     <g id="graphics">
       <path d="M 464.75 240.75 L 500.125 271.9625 " fill="none" stroke="#ffffff" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
     </g>
   </g>
-  <g id="Connector-hkk4gy0m-ko151" transform="translate(-55,-100)">
+  <g id="Connector-hkk4gy0m-ko151" transform="translate(-80,-135)">
     <g id="graphics">
       <path d="M 500.875 272.1 L 534.875 239.45 " fill="none" stroke="#ffffff" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
     </g>
   </g>
-  <creately-doc revision="10" projectid="root" sync="false" updated-user="John Vrbanac" id="hkk4gy0m1" owner-name="" format-version="1.0">
-    <date-created>Mon Aug 19 2013 04:38:25 PM</date-created>
+  <creately-doc revision="13" projectid="root" sync="false" updated-user="John Vrbanac" id="hkk4gy0m1" owner-name="" format-version="1.0">
+    <date-created>Mon Aug 19 2013 06:08:46 PM</date-created>
     <creator/>
-    <date-updated>Mon Aug 19 2013 04:38:25 PM</date-updated>
+    <date-updated>Mon Aug 19 2013 06:08:46 PM</date-updated>
     <diagramTypeId>block-diagram</diagramTypeId>
     <comments/>
     <revisionUserId>PHP358E2-2F85-E0ED-752F-A570AEAA4F60</revisionUserId>
@@ -482,7 +475,7 @@
         <collapse expanded-y-pos="NaN" expanded-height="NaN" collapsed-width="NaN" collapsed-height="NaN" collapsed-x-pos="NaN" expanded-x-pos="NaN" collapsed-y-pos="NaN" collapsed="false" expanded-width="NaN"/>
         <container-id/>
       </object>
-      <object locked="false" id="hkk4gy0m-ko125" visible="true" type="TEXT" zorder="29" model-type="NORMAL" name="">
+      <object locked="false" id="hkk4gy0m-ko125" visible="true" type="TEXT" zorder="28" model-type="NORMAL" name="">
         <group-id/>
         <kobject-def-id>root/textControl?version=&amp;author=</kobject-def-id>
         <dimension y="390" scale-x="0.9999999999999999" width="59.14999999999999" scale-y="1.9251336898395723" x="512" height="36" angle="0">
@@ -534,7 +527,7 @@
         <collapse expanded-y-pos="NaN" expanded-height="NaN" collapsed-width="NaN" collapsed-height="NaN" collapsed-x-pos="NaN" expanded-x-pos="NaN" collapsed-y-pos="NaN" collapsed="false" expanded-width="NaN"/>
         <container-id/>
       </object>
-      <object locked="false" id="TextBox-hkk4gy0m-ko124" visible="true" type="TEXT" zorder="28" model-type="NORMAL" name="">
+      <object locked="false" id="TextBox-hkk4gy0m-ko124" visible="true" type="TEXT" zorder="27" model-type="NORMAL" name="">
         <group-id/>
         <kobject-def-id>root/textControl?version=&amp;author=</kobject-def-id>
         <dimension y="290" scale-x="0.39433333333333326" width="59.14999999999999" scale-y="0.972972972972973" x="511.9" height="36" angle="0">
@@ -560,7 +553,7 @@
         <collapse expanded-y-pos="NaN" expanded-height="NaN" collapsed-width="NaN" collapsed-height="NaN" collapsed-x-pos="NaN" expanded-x-pos="NaN" collapsed-y-pos="NaN" collapsed="false" expanded-width="NaN"/>
         <container-id/>
       </object>
-      <object locked="false" id="hkk4gy0m-ko142" visible="true" type="TEXT" zorder="39" model-type="NORMAL" name="">
+      <object locked="false" id="hkk4gy0m-ko142" visible="true" type="TEXT" zorder="38" model-type="NORMAL" name="">
         <group-id/>
         <kobject-def-id>root/textControl?version=&amp;author=</kobject-def-id>
         <dimension y="255.00454545454542" scale-x="1" width="39" scale-y="1" x="620.0136363636364" height="25.7" angle="0">
@@ -638,7 +631,7 @@
         <collapse expanded-y-pos="NaN" expanded-height="NaN" collapsed-width="NaN" collapsed-height="NaN" collapsed-x-pos="NaN" expanded-x-pos="NaN" collapsed-y-pos="NaN" collapsed="false" expanded-width="NaN"/>
         <container-id/>
       </object>
-      <object locked="false" id="hkk4gy0m-ko153" visible="true" type="NORMAL" zorder="45" model-type="GROUP" name="">
+      <object locked="false" id="hkk4gy0m-ko153" visible="true" type="NORMAL" zorder="44" model-type="GROUP" name="">
         <group-id/>
         <kobject-def-id/>
         <dimension y="210" scale-x="Infinity" width="71.1" scale-y="Infinity" x="375" height="63.1" angle="0">
@@ -662,7 +655,7 @@
         <collapse expanded-y-pos="NaN" expanded-height="NaN" collapsed-width="NaN" collapsed-height="NaN" collapsed-x-pos="NaN" expanded-x-pos="NaN" collapsed-y-pos="NaN" collapsed="false" expanded-width="NaN"/>
         <container-id/>
       </object>
-      <object locked="false" id="hkk4gy0m-ko138" visible="true" type="TEXT" zorder="37" model-type="NORMAL" name="">
+      <object locked="false" id="hkk4gy0m-ko138" visible="true" type="TEXT" zorder="36" model-type="NORMAL" name="">
         <group-id/>
         <kobject-def-id>root/textControl?version=&amp;author=</kobject-def-id>
         <dimension y="430.0181818181818" scale-x="1" width="87.5" scale-y="1" x="590.0045454545455" height="18.5" angle="0">
@@ -724,7 +717,7 @@
         <collapse expanded-y-pos="NaN" expanded-height="NaN" collapsed-width="NaN" collapsed-height="NaN" collapsed-x-pos="NaN" expanded-x-pos="NaN" collapsed-y-pos="NaN" collapsed="false" expanded-width="NaN"/>
         <container-id/>
       </object>
-      <object locked="false" id="hkk4gy0m-ko129" visible="true" type="TEXT" zorder="31" model-type="NORMAL" name="">
+      <object locked="false" id="hkk4gy0m-ko129" visible="true" type="TEXT" zorder="30" model-type="NORMAL" name="">
         <group-id/>
         <kobject-def-id>root/textControl?version=&amp;author=</kobject-def-id>
         <dimension y="390" scale-x="0.9999999999999999" width="59.14999999999999" scale-y="1" x="430" height="17.25" angle="0">
@@ -814,7 +807,7 @@
         <collapse expanded-y-pos="NaN" expanded-height="NaN" collapsed-width="NaN" collapsed-height="NaN" collapsed-x-pos="NaN" expanded-x-pos="NaN" collapsed-y-pos="NaN" collapsed="false" expanded-width="NaN"/>
         <container-id/>
       </object>
-      <object locked="false" id="hkk4gy0m-ko127" visible="true" type="TEXT" zorder="30" model-type="NORMAL" name="">
+      <object locked="false" id="hkk4gy0m-ko127" visible="true" type="TEXT" zorder="29" model-type="NORMAL" name="">
         <group-id/>
         <kobject-def-id>root/textControl?version=&amp;author=</kobject-def-id>
         <dimension y="290" scale-x="0.9999999999999999" width="59.14999999999999" scale-y="0.9224598930481284" x="430" height="17.25" angle="0">
@@ -951,7 +944,7 @@
         <collapse expanded-y-pos="NaN" expanded-height="NaN" collapsed-width="NaN" collapsed-height="NaN" collapsed-x-pos="NaN" expanded-x-pos="NaN" collapsed-y-pos="NaN" collapsed="false" expanded-width="NaN"/>
         <container-id/>
       </object>
-      <object locked="false" id="hkk4gy0m-ko152" visible="true" type="NORMAL" zorder="44" model-type="GROUP" name="">
+      <object locked="false" id="hkk4gy0m-ko152" visible="true" type="NORMAL" zorder="43" model-type="GROUP" name="">
         <group-id/>
         <kobject-def-id/>
         <dimension y="375" scale-x="Infinity" width="70" scale-y="Infinity" x="375" height="62" angle="0">
@@ -975,7 +968,7 @@
         <collapse expanded-y-pos="NaN" expanded-height="NaN" collapsed-width="NaN" collapsed-height="NaN" collapsed-x-pos="NaN" expanded-x-pos="NaN" collapsed-y-pos="NaN" collapsed="false" expanded-width="NaN"/>
         <container-id/>
       </object>
-      <object locked="false" id="hkk4gy0m-ko140" visible="true" type="TEXT" zorder="38" model-type="NORMAL" name="">
+      <object locked="false" id="hkk4gy0m-ko140" visible="true" type="TEXT" zorder="37" model-type="NORMAL" name="">
         <group-id/>
         <kobject-def-id>root/textControl?version=&amp;author=</kobject-def-id>
         <dimension y="470.01818181818174" scale-x="1" width="39" scale-y="1" x="620.009090909091" height="25.7" angle="0">
@@ -986,32 +979,6 @@
           <content>OK</content>
           <text-formats>
             <text-format size="12" bold="false" bullet="false" color="0" align="center" begin-index="0" italic="false" display="block" left-margin="0" font="Arial" letter-spacing="0" right-margin="0" leading="2" kerning="false" indent="0" end-index="2" order="0" under-line="false" block-indent="0">
-              <url/>
-              <target/>
-            </text-format>
-          </text-formats>
-        </text>
-        <data-items>
-          <data-item type="" value="" name="DiagramLinkURL"/>
-        </data-items>
-        <children/>
-        <style line-thickness="NaN" fill-gradient="" line-color="268435455" fill-color="268435455" line-style="" fill="true" alpha="1"/>
-        <comments/>
-        <libraries/>
-        <collapse expanded-y-pos="NaN" expanded-height="NaN" collapsed-width="NaN" collapsed-height="NaN" collapsed-x-pos="NaN" expanded-x-pos="NaN" collapsed-y-pos="NaN" collapsed="false" expanded-width="NaN"/>
-        <container-id/>
-      </object>
-      <object locked="false" id="hkk4gy0m-ko106" visible="true" type="TEXT" zorder="27" model-type="NORMAL" name="">
-        <group-id/>
-        <kobject-def-id>root/textControl?version=&amp;author=</kobject-def-id>
-        <dimension y="100" scale-x="1" width="150" scale-y="1" x="55" height="37" angle="0">
-          <matrix tx="0" c="0" ty="0" d="1" a="1" b="0"/>
-          <default-bounds y="0" width="150" height="37" x="0"/>
-        </dimension>
-        <text position="TEXT" wrapping="true" text-rotation="NaN">
-          <content>CloudRift</content>
-          <text-formats>
-            <text-format size="24" bold="false" bullet="false" color="0" align="center" begin-index="0" italic="false" display="block" left-margin="0" font="Arial" letter-spacing="0" right-margin="0" leading="2" kerning="false" indent="0" end-index="9" order="0" under-line="false" block-indent="0">
               <url/>
               <target/>
             </text-format>
@@ -1053,7 +1020,7 @@
         <collapse expanded-y-pos="NaN" expanded-height="NaN" collapsed-width="NaN" collapsed-height="NaN" collapsed-x-pos="NaN" expanded-x-pos="NaN" collapsed-y-pos="NaN" collapsed="false" expanded-width="NaN"/>
         <container-id/>
       </object>
-      <object locked="false" id="hkk4gy0m-ko136" visible="true" type="TEXT" zorder="36" model-type="NORMAL" name="">
+      <object locked="false" id="hkk4gy0m-ko136" visible="true" type="TEXT" zorder="35" model-type="NORMAL" name="">
         <group-id/>
         <kobject-def-id>root/textControl?version=&amp;author=</kobject-def-id>
         <dimension y="210" scale-x="1" width="87.5" scale-y="1" x="595" height="19.9" angle="0">
@@ -1159,7 +1126,7 @@
         <isLocked>false</isLocked>
         <anchorsCustomized>false</anchorsCustomized>
       </connector>
-      <connector show-obj-two-img="false" end-point-one-y="420" zorder="35" model-type="CONNECTOR" show-obj-one-img="false" end-point-two-y="470" end-point-one-x="765" id="Connector-hkk4gy0m-ko135" end-point-two-x="535" bi-directional="false">
+      <connector show-obj-two-img="false" end-point-one-y="420" zorder="34" model-type="CONNECTOR" show-obj-one-img="false" end-point-two-y="470" end-point-one-x="765" id="Connector-hkk4gy0m-ko135" end-point-two-x="535" bi-directional="false">
         <connection-name/>
         <fromIconSource/>
         <ownerDiagID>hkk4gy0m1</ownerDiagID>
@@ -1277,7 +1244,7 @@
         <isLocked>false</isLocked>
         <anchorsCustomized>true</anchorsCustomized>
       </connector>
-      <connector show-obj-two-img="false" end-point-one-y="240.75" zorder="42" model-type="LINE" show-obj-one-img="false" end-point-two-y="271.9625" end-point-one-x="464.75" id="Connector-hkk4gy0m-ko150" end-point-two-x="500.125" bi-directional="false">
+      <connector show-obj-two-img="false" end-point-one-y="240.75" zorder="41" model-type="LINE" show-obj-one-img="false" end-point-two-y="271.9625" end-point-one-x="464.75" id="Connector-hkk4gy0m-ko150" end-point-two-x="500.125" bi-directional="false">
         <connection-name/>
         <fromIconSource/>
         <ownerDiagID>hkk4gy0m1</ownerDiagID>
@@ -1556,7 +1523,7 @@
         <isLocked>false</isLocked>
         <anchorsCustomized>false</anchorsCustomized>
       </connector>
-      <connector show-obj-two-img="false" end-point-one-y="300" zorder="33" model-type="CONNECTOR" show-obj-one-img="false" end-point-two-y="255" end-point-one-x="685" id="Connector-hkk4gy0m-ko133" end-point-two-x="535" bi-directional="false">
+      <connector show-obj-two-img="false" end-point-one-y="300" zorder="32" model-type="CONNECTOR" show-obj-one-img="false" end-point-two-y="255" end-point-one-x="685" id="Connector-hkk4gy0m-ko133" end-point-two-x="535" bi-directional="false">
         <connection-name/>
         <fromIconSource/>
         <ownerDiagID>hkk4gy0m1</ownerDiagID>
@@ -1698,7 +1665,7 @@
         <isLocked>false</isLocked>
         <anchorsCustomized>false</anchorsCustomized>
       </connector>
-      <connector show-obj-two-img="false" end-point-one-y="430.625" zorder="41" model-type="LINE" show-obj-one-img="false" end-point-two-y="461.625" end-point-one-x="500.75" id="Connector-hkk4gy0m-ko149" end-point-two-x="534" bi-directional="false">
+      <connector show-obj-two-img="false" end-point-one-y="430.625" zorder="40" model-type="LINE" show-obj-one-img="false" end-point-two-y="461.625" end-point-one-x="500.75" id="Connector-hkk4gy0m-ko149" end-point-two-x="534" bi-directional="false">
         <connection-name/>
         <fromIconSource/>
         <ownerDiagID>hkk4gy0m1</ownerDiagID>
@@ -1891,7 +1858,7 @@
         <isLocked>false</isLocked>
         <anchorsCustomized>true</anchorsCustomized>
       </connector>
-      <connector show-obj-two-img="false" end-point-one-y="272.1" zorder="43" model-type="LINE" show-obj-one-img="false" end-point-two-y="239.45" end-point-one-x="500.875" id="Connector-hkk4gy0m-ko151" end-point-two-x="534.875" bi-directional="false">
+      <connector show-obj-two-img="false" end-point-one-y="272.1" zorder="42" model-type="LINE" show-obj-one-img="false" end-point-two-y="239.45" end-point-one-x="500.875" id="Connector-hkk4gy0m-ko151" end-point-two-x="534.875" bi-directional="false">
         <connection-name/>
         <fromIconSource/>
         <ownerDiagID>hkk4gy0m1</ownerDiagID>
@@ -2172,7 +2139,7 @@
         <isLocked>false</isLocked>
         <anchorsCustomized>false</anchorsCustomized>
       </connector>
-      <connector show-obj-two-img="false" end-point-one-y="420" zorder="34" model-type="CONNECTOR" show-obj-one-img="false" end-point-two-y="450" end-point-one-x="680" id="Connector-hkk4gy0m-ko132" end-point-two-x="535" bi-directional="false">
+      <connector show-obj-two-img="false" end-point-one-y="420" zorder="33" model-type="CONNECTOR" show-obj-one-img="false" end-point-two-y="450" end-point-one-x="680" id="Connector-hkk4gy0m-ko132" end-point-two-x="535" bi-directional="false">
         <connection-name/>
         <fromIconSource>ArrowHead1</fromIconSource>
         <ownerDiagID>hkk4gy0m1</ownerDiagID>
@@ -2226,7 +2193,7 @@
         <isLocked>false</isLocked>
         <anchorsCustomized>false</anchorsCustomized>
       </connector>
-      <connector show-obj-two-img="false" end-point-one-y="230" zorder="32" model-type="CONNECTOR" show-obj-one-img="false" end-point-two-y="295" end-point-one-x="535" id="Connector-hkk4gy0m-ko134" end-point-two-x="760" bi-directional="false">
+      <connector show-obj-two-img="false" end-point-one-y="230" zorder="31" model-type="CONNECTOR" show-obj-one-img="false" end-point-two-y="295" end-point-one-x="535" id="Connector-hkk4gy0m-ko134" end-point-two-x="760" bi-directional="false">
         <connection-name/>
         <fromIconSource/>
         <ownerDiagID>hkk4gy0m1</ownerDiagID>
@@ -2280,7 +2247,7 @@
         <isLocked>false</isLocked>
         <anchorsCustomized>false</anchorsCustomized>
       </connector>
-      <connector show-obj-two-img="false" end-point-one-y="461.6375" zorder="40" model-type="LINE" show-obj-one-img="false" end-point-two-y="430.5875" end-point-one-x="465.5" id="Connector-hkk4gy0m-ko148" end-point-two-x="500.25" bi-directional="false">
+      <connector show-obj-two-img="false" end-point-one-y="461.6375" zorder="39" model-type="LINE" show-obj-one-img="false" end-point-two-y="430.5875" end-point-one-x="465.5" id="Connector-hkk4gy0m-ko148" end-point-two-x="500.25" bi-directional="false">
         <connection-name/>
         <fromIconSource/>
         <ownerDiagID>hkk4gy0m1</ownerDiagID>
@@ -2326,7 +2293,7 @@
     <notes/>
     <source-tool/>
     <save-type/>
-    <docname>CloudRift - Creation of Jobs and Targets</docname>
+    <docname>CloudRift-Creation_of_jobs_and_targets</docname>
     <dtLastEdit>LAST_EDIT_AUTO</dtLastEdit>
     <koDefIDList>
       <def-ID>root/abstractShapes/hRoundedRectangle?version=4&amp;author=Cinergix</def-ID>
