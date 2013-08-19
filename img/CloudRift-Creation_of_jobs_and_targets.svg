@@ -1,0 +1,2345 @@
+<svg version="1.1" x="0" y="0" id="hkk4gy0m1" diagram-revision="9" width="730" height="395.7" xmlns="http://www.w3.org/2000/svg" xmlns:xml="http://www.w3.org/XML/1998/namespace" xmlns:xlink="http://www.w3.org/1999/xlink">
+  <defs/>
+  <g id="hkk4gy0m-ko49" transform="translate(234.89999999999998,130)">
+    <desc>root/abstractShapes/hRoundedRectangle?version=4&amp;author=Cinergix</desc>
+    <g id="image" transform="translate(50.95,0) rotate(90)">
+      <g id="graphics">
+        <rect x="1" y="1" width="222.89999771118164" height="48.99999964237213" rx="12.5" fill="#3498db" stroke="#3498db" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+      </g>
+    </g>
+    <text x="0" y="0" width="112" height="25" transform="translate(38.45,56.4) rotate(90)">
+      <tspan x="5" y="19" style="font-family:Arial;font-size:16px;fill:#ffffff;">Load Balancer</tspan>
+    </text>
+  </g>
+  <g id="hkk4gy0m-ko37" transform="translate(410,110)">
+    <desc>root/abstractShapes/hRoundedRectangle?version=4&amp;author=Cinergix</desc>
+    <g id="image" transform="rotate(-1.6661896174458822e-21)">
+      <g id="graphics">
+        <rect x="1" y="1" width="67.83073234558105" height="60.000001668930054" rx="12.5" fill="#3498db" stroke="#3498db" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+      </g>
+    </g>
+    <text x="0" y="0" width="35" height="25" transform="translate(17.4,18)">
+      <tspan x="5" y="19" style="font-family:Arial;font-size:16px;fill:#ffffff;">API</tspan>
+    </text>
+  </g>
+  <g id="hkk4gy0m-ko39" transform="translate(410,330)">
+    <desc>root/abstractShapes/hRoundedRectangle?version=4&amp;author=Cinergix</desc>
+    <g id="image" transform="rotate(-1.6661896174458822e-21)">
+      <g id="graphics">
+        <rect x="1" y="1" width="67.83073234558105" height="60.000001668930054" rx="12.5" fill="#3498db" stroke="#3498db" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+      </g>
+    </g>
+    <text x="0" y="0" width="35" height="25" transform="translate(17.4,18)">
+      <tspan x="5" y="19" style="font-family:Arial;font-size:16px;fill:#ffffff;">API</tspan>
+    </text>
+  </g>
+  <g id="hkk4gy0m-ko46" transform="translate(30,195)">
+    <desc>root/uml/collaboration/actor?version=1&amp;author=Cinergix</desc>
+    <g id="image" transform="scale(1.8575592041015625,1.9282073974609375)">
+      <g>
+        <!--<polyline stroke="#000000" fill="none" points="40.396,80.458 20.818,54.099 0.396,80.5 "/>-->
+        <ellipse vector-effect="non-scaling-stroke" fill="#ffffff" stroke="#3794dd" cx="20.945" cy="10.58" rx="11.931" ry="10.08" style="stroke:#3794dd;stroke-dasharray:none;stroke-width:2;fill:#ffffff;" stroke-width="2" stroke-dasharray="none"/>
+        <line vector-effect="non-scaling-stroke" stroke="#3794dd" x1="40.396" y1="80.458" x2="20.818" y2="54.099" style="stroke:#3794dd;stroke-dasharray:none;stroke-width:2;fill:#ffffff;" stroke-width="2" stroke-dasharray="none" fill="#ffffff"/>
+        <line vector-effect="non-scaling-stroke" stroke="#3794dd" x1="20.818" y1="54.099" x2="0.396" y2="80.5" style="stroke:#3794dd;stroke-dasharray:none;stroke-width:2;fill:#ffffff;" stroke-width="2" stroke-dasharray="none" fill="#ffffff"/>
+        <line vector-effect="non-scaling-stroke" stroke="#3794dd" x1="20.945" y1="54.341" x2="20.945" y2="20.066" style="stroke:#3794dd;stroke-dasharray:none;stroke-width:2;fill:#ffffff;" stroke-width="2" stroke-dasharray="none" fill="#ffffff"/>
+        <line vector-effect="non-scaling-stroke" stroke="#3794dd" x1="2.156" y1="29.552" x2="39.19" y2="29.552" style="stroke:#3794dd;stroke-dasharray:none;stroke-width:2;fill:#ffffff;" stroke-width="2" stroke-dasharray="none" fill="#ffffff"/>
+      </g>
+    </g>
+  </g>
+  <g id="hkk4gy0m-ko35" transform="translate(105,210)">
+    <desc>root/textControl?version=&amp;author=</desc>
+    <g id="image"/>
+    <text x="0" y="0" width="114.95" height="20" transform="translate(0,2)">
+      <tspan x="20" y="15" style="font-family:Arial;font-size:12px;fill:#000000;">Create Target</tspan>
+    </text>
+  </g>
+  <g id="hkk4gy0m-ko38" transform="translate(375,235)">
+    <desc>root/abstractShapes/hRoundedRectangle?version=4&amp;author=Cinergix</desc>
+    <g id="image" transform="rotate(-8.356495927682601e-22)">
+      <g id="graphics">
+        <rect x="1" y="1" width="137.2344856262207" height="32.00000333786011" rx="12.5" fill="#3498db" stroke="#3498db" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+      </g>
+    </g>
+    <text x="0" y="0" width="108" height="25" transform="translate(15.6,4)">
+      <tspan x="5" y="20" style="font-family:Arial;font-size:16px;fill:#ffffff;">Authentication</tspan>
+    </text>
+  </g>
+  <g id="hkk4gy0m-ko30" transform="translate(-55,-100)">
+    <g id="graphics">
+      <path d="M 339.90000035762785 330 L 392.2777777777778 330 L 392.2777777777778 230 L 465 230 " fill="none" stroke="#3498db" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+    </g>
+    <g id="toIcon" transform="translate(465,230) rotate(90)">
+      <polygon fill="#3498db" stroke="#3498db" points="0,0 8,8 -8,8" style="stroke:#3498db;stroke-width:2;fill:#3498db;" stroke-width="2"/>
+    </g>
+  </g>
+  <g id="hkk4gy0m-ko44" transform="translate(-55,-100)">
+    <g id="graphics">
+      <path d="M 465 255 L 407.2777777777778 255 L 407.2777777777778 345 L 339.90000035762785 345 " fill="none" stroke="#3498db" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+    </g>
+    <g id="toIcon" transform="translate(339.9,345) rotate(-90)">
+      <polygon fill="#3498db" stroke="#3498db" points="0,0 8,8 -8,8" style="stroke:#3498db;stroke-width:2;fill:#3498db;" stroke-width="2"/>
+    </g>
+  </g>
+  <g id="hkk4gy0m-ko48" transform="translate(325,135)">
+    <desc>root/textControl?version=&amp;author=</desc>
+    <g id="image" transform="rotate(3.5784132989005084e-15)"/>
+    <text x="0" y="0" width="85.95" height="20" transform="translate(0,2)">
+      <tspan x="21" y="16" style="font-family:Arial;font-size:12px;fill:#000000;">Routing</tspan>
+    </text>
+  </g>
+  <g id="hkk4gy0m-ko41" transform="translate(615,195)">
+    <desc>root/awsIcons/rds?version=1&amp;author=Cinergix</desc>
+    <g id="image" transform="rotate(-1.0401532993115881e-14) scale(2.1673054695129395,2.172654390335083)">
+      <g>
+        <path fill="#3498db" d="M49.931,9.576c-1.409,3.846-11.187,6.149-24.965,6.149c-13.779,0-23.2-2.636-24.965-6.371l0.026-0.03&#xD;&#xA;&#x9;&#x9;l0.013,43.34l-0.025,0.029c0,4.03,11.172,7.307,24.951,7.307c13.78,0,24.953-3.278,24.953-7.307l0,0l0.026-0.029l0.013-43.12&#xD;&#xA;&#x9;&#x9;L49.931,9.576z" stroke="#3498db" style="stroke:#3498db;stroke-dasharray:none;stroke-width:2;fill:#3498db;" stroke-width="2" stroke-dasharray="none"/>
+        <path fill="#3498db" d="M50,6.397C50,2.858,38.827,0,25.047,0C11.268,0,0.096,2.858,0.096,6.397c0,3.528,11.172,6.398,24.951,6.398&#xD;&#xA;&#x9;&#x9;C38.827,12.795,50,9.924,50,6.397L50,6.397z" stroke="#3498db" style="stroke:#3498db;stroke-dasharray:none;stroke-width:2;fill:#3498db;" stroke-width="2" stroke-dasharray="none"/>
+      </g>
+    </g>
+    <text x="0" y="0" width="64" height="20" transform="translate(22.15,54.65)">
+      <tspan x="5" y="15" style="font-family:Arial;font-size:12px;fill:#ffffff;">Database</tspan>
+    </text>
+  </g>
+  <g id="hkk4gy0m-ko52" transform="translate(-55,-100)">
+    <g id="graphics">
+      <path d="M 284.90000035762785 330 L 160 330 " fill="none" stroke="#3498db" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+    </g>
+    <g id="fromIcon" transform="translate(284.9,330) rotate(90)">
+      <polygon fill="#3498db" stroke="#3498db" points="0,0 8,8 -8,8" style="stroke:#3498db;stroke-width:2;fill:#3498db;" stroke-width="2"/>
+    </g>
+  </g>
+  <g id="hkk4gy0m-ko40" transform="translate(-55,-100)">
+    <g id="graphics">
+      <path d="M 160 345 L 289.90000035762785 345 " fill="none" stroke="#3794dd" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+    </g>
+    <g id="fromIcon" transform="translate(160,345) rotate(-90)">
+      <polygon fill="#3794dd" stroke="#3794dd" points="0,0 8,8 -8,8" style="stroke:#3794dd;stroke-width:2;fill:#3794dd;" stroke-width="2"/>
+    </g>
+  </g>
+  <g id="hkk4gy0m-ko31" transform="translate(145,245)">
+    <desc>root/textControl?version=&amp;author=</desc>
+    <g id="image"/>
+    <text x="0" y="0" width="38.95" height="20" transform="translate(0,2)">
+      <tspan x="11" y="16" style="font-family:Arial;font-size:12px;fill:#000000;">OK</tspan>
+    </text>
+  </g>
+  <g id="hkk4gy0m-ko50" transform="translate(25,35)">
+    <desc>root/textControl?version=&amp;author=</desc>
+    <g id="image"/>
+    <text x="0" y="0" width="275" height="27" transform="translate(0,2)">
+      <tspan x="2" y="22" style="font-family:Arial;font-size:18px;fill:#000000;">Flow of creating a target and job</tspan>
+    </text>
+  </g>
+  <g id="TextBox-hkk4gy0m-ko74" transform="translate(315,110)">
+    <desc>root/textControl?version=&amp;author=</desc>
+    <g id="image"/>
+    <text x="0" y="0" width="87.45" height="20" transform="translate(0,2)">
+      <tspan x="6" y="15" style="font-family:Arial;font-size:12px;fill:#000000;">Create Target</tspan>
+    </text>
+  </g>
+  <g id="Connector-hkk4gy0m-ko79" transform="translate(-55,-100)">
+    <g id="graphics">
+      <path d="M 160 400 L 289.90000035762785 400 " fill="none" stroke="#ffbf00" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+    </g>
+    <g id="toIcon" transform="translate(289.9,400) rotate(90)">
+      <polygon fill="#ffbf00" stroke="#ffbf00" points="0,0 8,8 -8,8" style="stroke:#ffbf00;stroke-width:2;fill:#ffbf00;" stroke-width="2"/>
+    </g>
+  </g>
+  <g id="Connector-hkk4gy0m-ko80" transform="translate(-55,-100)">
+    <g id="graphics">
+      <path d="M 289.90000035762785 415 L 160 415 " fill="none" stroke="#ffbf00" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+    </g>
+    <g id="toIcon" transform="translate(160,415) rotate(-90)">
+      <polygon fill="#ffbf00" stroke="#ffbf00" points="0,0 8,8 -8,8" style="stroke:#ffbf00;stroke-width:2;fill:#ffbf00;" stroke-width="2"/>
+    </g>
+  </g>
+  <g id="hkk4gy0m-ko81" transform="translate(110,280)">
+    <desc>root/textControl?version=&amp;author=</desc>
+    <g id="image"/>
+    <text x="0" y="0" width="114.95" height="20" transform="translate(0,2)">
+      <tspan x="27" y="15" style="font-family:Arial;font-size:12px;fill:#000000;">Create Job</tspan>
+    </text>
+  </g>
+  <g id="hkk4gy0m-ko83" transform="translate(145,315)">
+    <desc>root/textControl?version=&amp;author=</desc>
+    <g id="image"/>
+    <text x="0" y="0" width="38.95" height="20" transform="translate(0,2)">
+      <tspan x="11" y="16" style="font-family:Arial;font-size:12px;fill:#000000;">OK</tspan>
+    </text>
+  </g>
+  <g id="Connector-hkk4gy0m-ko86" transform="translate(-55,-100)">
+    <g id="graphics">
+      <path d="M 465 470 L 402.950000178814 470 L 402.950000178814 415 L 339.90000035762785 415 " fill="none" stroke="#ffbf00" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+    </g>
+    <g id="toIcon" transform="translate(339.9,415) rotate(-90)">
+      <polygon fill="#ffbf00" stroke="#ffbf00" points="0,0 8,8 -8,8" style="stroke:#ffbf00;stroke-width:2;fill:#ffbf00;" stroke-width="2"/>
+    </g>
+  </g>
+  <g id="Connector-hkk4gy0m-ko85" transform="translate(-55,-100)">
+    <g id="graphics">
+      <path d="M 339.90000035762785 400 L 422.2777777777778 400 L 422.2777777777778 450 L 465 450 " fill="none" stroke="#ffbf00" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+    </g>
+    <g id="toIcon" transform="translate(465,450) rotate(90)">
+      <polygon fill="#ffbf00" stroke="#ffbf00" points="0,0 8,8 -8,8" style="stroke:#ffbf00;stroke-width:2;fill:#ffbf00;" stroke-width="2"/>
+    </g>
+  </g>
+  <g id="hkk4gy0m-ko89" transform="translate(295,280)">
+    <desc>root/textControl?version=&amp;author=</desc>
+    <g id="image"/>
+    <text x="0" y="0" width="87.45" height="20" transform="translate(0,2)">
+      <tspan x="13" y="15" style="font-family:Arial;font-size:12px;fill:#000000;">Create Job</tspan>
+    </text>
+  </g>
+  <g id="Connector-hkk4gy0m-ko99" transform="translate(-55,-100)">
+    <g id="graphics">
+      <path d="M 520 335 L 520 270 " fill="none" stroke="#3498db" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+    </g>
+    <g id="toIcon" transform="translate(520,270)">
+      <polygon fill="#3498db" stroke="#3498db" points="0,0 8,8 -8,8" style="stroke:#3498db;stroke-width:2;fill:#3498db;" stroke-width="2"/>
+    </g>
+  </g>
+  <g id="Connector-hkk4gy0m-ko100" transform="translate(-55,-100)">
+    <g id="graphics">
+      <path d="M 480 430 L 480 370 " fill="none" stroke="#ffbf00" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+    </g>
+    <g id="toIcon" transform="translate(480,370)">
+      <polygon fill="#ffbf00" stroke="#ffbf00" points="0,0 8,8 -8,8" style="stroke:#ffbf00;stroke-width:2;fill:#ffbf00;" stroke-width="2"/>
+    </g>
+  </g>
+  <g id="Connector-hkk4gy0m-ko98" transform="translate(-55,-100)">
+    <g id="graphics">
+      <path d="M 480 270 L 480 335 " fill="none" stroke="#3498db" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+    </g>
+    <g id="toIcon" transform="translate(480,335) rotate(180)">
+      <polygon fill="#3498db" stroke="#3498db" points="0,0 8,8 -8,8" style="stroke:#3498db;stroke-width:2;fill:#3498db;" stroke-width="2"/>
+    </g>
+  </g>
+  <g id="Connector-hkk4gy0m-ko101" transform="translate(-55,-100)">
+    <g id="graphics">
+      <path d="M 520 370 L 520 430 " fill="none" stroke="#ffbf00" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+    </g>
+    <g id="toIcon" transform="translate(520,430) rotate(180)">
+      <polygon fill="#ffbf00" stroke="#ffbf00" points="0,0 8,8 -8,8" style="stroke:#ffbf00;stroke-width:2;fill:#ffbf00;" stroke-width="2"/>
+    </g>
+  </g>
+  <g id="hkk4gy0m-ko102" transform="translate(335,350)">
+    <desc>root/textControl?version=&amp;author=</desc>
+    <g id="image" transform="rotate(3.5784132989005084e-15)"/>
+    <text x="0" y="0" width="85.95" height="20" transform="translate(0,2)">
+      <tspan x="21" y="15" style="font-family:Arial;font-size:12px;fill:#000000;">Routing</tspan>
+    </text>
+  </g>
+  <g id="hkk4gy0m-ko106">
+    <desc>root/textControl?version=&amp;author=</desc>
+    <g id="image"/>
+    <text x="0" y="0" width="150" height="34" transform="translate(0,2)">
+      <tspan x="25" y="26" style="font-family:Arial;font-size:24px;fill:#000000;">CloudRift</tspan>
+    </text>
+  </g>
+  <g id="TextBox-hkk4gy0m-ko124" transform="translate(456.9,190)">
+    <desc>root/textControl?version=&amp;author=</desc>
+    <g id="image"/>
+    <text x="0" y="0" width="59.15" height="20" transform="translate(0,2)">
+      <tspan x="20" y="15" style="font-family:Arial;font-size:12px;fill:#000000;">Yes</tspan>
+    </text>
+  </g>
+  <g id="hkk4gy0m-ko125" transform="translate(457,290)">
+    <desc>root/textControl?version=&amp;author=</desc>
+    <g id="image"/>
+    <text x="0" y="0" width="59.15" height="20" transform="translate(0,2)">
+      <tspan x="19" y="15" style="font-family:Arial;font-size:12px;fill:#000000;">Yes</tspan>
+    </text>
+  </g>
+  <g id="hkk4gy0m-ko127" transform="translate(375,190)">
+    <desc>root/textControl?version=&amp;author=</desc>
+    <g id="image"/>
+    <text x="0" y="0" width="59.15" height="20" transform="translate(0,2)">
+      <tspan x="12" y="15" style="font-family:Arial;font-size:12px;fill:#000000;">Valid?</tspan>
+    </text>
+  </g>
+  <g id="hkk4gy0m-ko129" transform="translate(375,290)">
+    <desc>root/textControl?version=&amp;author=</desc>
+    <g id="image"/>
+    <text x="0" y="0" width="59.15" height="20" transform="translate(0,2)">
+      <tspan x="12" y="15" style="font-family:Arial;font-size:12px;fill:#000000;">Valid?</tspan>
+    </text>
+  </g>
+  <g id="Connector-hkk4gy0m-ko134" transform="translate(-55,-100)">
+    <g id="graphics">
+      <path d="M 535 230 L 760 230 L 760 295 " fill="none" stroke="#3498db" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+    </g>
+    <g id="toIcon" transform="translate(760,295) rotate(180)">
+      <polygon fill="#3498db" stroke="#3498db" points="0,0 8,8 -8,8" style="stroke:#3498db;stroke-width:2;fill:#3498db;" stroke-width="2"/>
+    </g>
+  </g>
+  <g id="Connector-hkk4gy0m-ko133" transform="translate(-55,-100)">
+    <g id="graphics">
+      <path d="M 685 300 L 685 255 L 535 255 " fill="none" stroke="#3498db" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+    </g>
+    <g id="toIcon" transform="translate(535,255) rotate(-90)">
+      <polygon fill="#3498db" stroke="#3498db" points="0,0 8,8 -8,8" style="stroke:#3498db;stroke-width:2;fill:#3498db;" stroke-width="2"/>
+    </g>
+  </g>
+  <g id="Connector-hkk4gy0m-ko132" transform="translate(-55,-100)">
+    <g id="graphics">
+      <path d="M 680 420 L 680 450 L 535 450 " fill="none" stroke="#ffbf00" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+    </g>
+    <g id="fromIcon" transform="translate(680,420)">
+      <polygon fill="#ffbf00" stroke="#ffbf00" points="0,0 8,8 -8,8" style="stroke:#ffbf00;stroke-width:2;fill:#ffbf00;" stroke-width="2"/>
+    </g>
+  </g>
+  <g id="Connector-hkk4gy0m-ko135" transform="translate(-55,-100)">
+    <g id="graphics">
+      <path d="M 765 420 L 765 470 L 535 470 " fill="none" stroke="#ffbf00" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+    </g>
+    <g id="toIcon" transform="translate(535,470) rotate(-90)">
+      <polygon fill="#ffbf00" stroke="#ffbf00" points="0,0 8,8 -8,8" style="stroke:#ffbf00;stroke-width:2;fill:#ffbf00;" stroke-width="2"/>
+    </g>
+  </g>
+  <g id="hkk4gy0m-ko136" transform="translate(540,110)">
+    <desc>root/textControl?version=&amp;author=</desc>
+    <g id="image"/>
+    <text x="0" y="0" width="87.45" height="20" transform="translate(0,2)">
+      <tspan x="6" y="15" style="font-family:Arial;font-size:12px;fill:#000000;">Create Target</tspan>
+    </text>
+  </g>
+  <g id="hkk4gy0m-ko138" transform="translate(535,330)">
+    <desc>root/textControl?version=&amp;author=</desc>
+    <g id="image"/>
+    <text x="0" y="0" width="87.45" height="20" transform="translate(0,2)">
+      <tspan x="13" y="15" style="font-family:Arial;font-size:12px;fill:#000000;">Create Job</tspan>
+    </text>
+  </g>
+  <g id="hkk4gy0m-ko140" transform="translate(565,370)">
+    <desc>root/textControl?version=&amp;author=</desc>
+    <g id="image"/>
+    <text x="0" y="0" width="38.95" height="20" transform="translate(0,2)">
+      <tspan x="11" y="15" style="font-family:Arial;font-size:12px;fill:#000000;">OK</tspan>
+    </text>
+  </g>
+  <g id="hkk4gy0m-ko142" transform="translate(565,155)">
+    <desc>root/textControl?version=&amp;author=</desc>
+    <g id="image"/>
+    <text x="0" y="0" width="38.95" height="20" transform="translate(0,2)">
+      <tspan x="11" y="16" style="font-family:Arial;font-size:12px;fill:#000000;">OK</tspan>
+    </text>
+  </g>
+  <g id="Connector-hkk4gy0m-ko148" transform="translate(-55,-100)">
+    <g id="graphics">
+      <path d="M 465.5 461.63750000000005 L 500.25 430.5875 " fill="none" stroke="#ffffff" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+    </g>
+  </g>
+  <g id="Connector-hkk4gy0m-ko149" transform="translate(-55,-100)">
+    <g id="graphics">
+      <path d="M 500.75 430.625 L 534 461.625 " fill="none" stroke="#ffffff" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+    </g>
+  </g>
+  <g id="Connector-hkk4gy0m-ko150" transform="translate(-55,-100)">
+    <g id="graphics">
+      <path d="M 464.75 240.75 L 500.125 271.9625 " fill="none" stroke="#ffffff" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+    </g>
+  </g>
+  <g id="Connector-hkk4gy0m-ko151" transform="translate(-55,-100)">
+    <g id="graphics">
+      <path d="M 500.875 272.1 L 534.875 239.45 " fill="none" stroke="#ffffff" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+    </g>
+  </g>
+  <creately-doc revision="10" projectid="root" sync="false" updated-user="John Vrbanac" id="hkk4gy0m1" owner-name="" format-version="1.0">
+    <date-created>Mon Aug 19 2013 04:38:25 PM</date-created>
+    <creator/>
+    <date-updated>Mon Aug 19 2013 04:38:25 PM</date-updated>
+    <diagramTypeId>block-diagram</diagramTypeId>
+    <comments/>
+    <revisionUserId>PHP358E2-2F85-E0ED-752F-A570AEAA4F60</revisionUserId>
+    <creatorUid>PHP358E2-2F85-E0ED-752F-A570AEAA4F60</creatorUid>
+    <viewHash/>
+    <objects>
+      <object locked="false" id="hkk4gy0m-ko38" visible="true" type="NORMAL" zorder="5" model-type="NORMAL" name="">
+        <group-id/>
+        <kobject-def-id>root/abstractShapes/hRoundedRectangle?version=4&amp;author=Cinergix</kobject-def-id>
+        <dimension y="335" scale-x="0.8703125" width="139.25" scale-y="0.37777777777777777" x="430" height="34" angle="-8.356495927682601e-22">
+          <matrix tx="0" c="-1.2926826234037769e-17" ty="0" d="0.3777778148651123" a="0.8702155351638794" b="-1.269195154966465e-23"/>
+          <default-bounds y="0" width="160" height="90" x="0"/>
+        </dimension>
+        <text position="CENTRE" wrapping="true" text-rotation="NaN">
+          <content>Authentication</content>
+          <text-formats>
+            <text-format size="16" bold="false" bullet="false" color="16777215" align="center" begin-index="0" italic="false" display="block" left-margin="0" font="Arial" letter-spacing="0" right-margin="0" leading="2" kerning="false" indent="0" end-index="14" order="0" under-line="false" block-indent="0">
+              <url/>
+              <target/>
+            </text-format>
+          </text-formats>
+        </text>
+        <data-items>
+          <data-item type="" value="25" name="cornerradius"/>
+          <data-item type="" value="0" name="isConnected"/>
+          <data-item type="" value="" name="notes"/>
+          <data-item type="" value="" name="DiagramLinkURL"/>
+        </data-items>
+        <children>
+          <child id="CustomGP-1376452394027" y="0.9677418257021756" visible="false" used="true" height="10" x="0.20994444253569355" width="10"/>
+          <child id="CustomGP-1376944359911" y="3.8606917115986636e-23" visible="false" used="true" height="10" x="0.6463915860730638" width="10"/>
+          <child id="CustomGP-1376944350620" y="2.1448287286659242e-23" visible="false" used="true" height="10" x="0.35910643670725767" width="10"/>
+          <child id="CustomGP-1376944422343" y="1.0294116636461141" visible="false" used="true" height="10" x="0.35910643670725767" width="10"/>
+          <child id="CustomGP-1376944449852" y="1.0294116636461141" visible="false" used="true" height="10" x="0.6463915860730638" width="10"/>
+        </children>
+        <style line-thickness="2" fill-gradient="GRADIENT_FILL_SOLID" line-color="3447003" fill-color="3447003" line-style="LINESTYLE_NAME_SOLID" fill="true" alpha="1"/>
+        <comments/>
+        <libraries/>
+        <collapse expanded-y-pos="NaN" expanded-height="NaN" collapsed-width="NaN" collapsed-height="NaN" collapsed-x-pos="NaN" expanded-x-pos="NaN" collapsed-y-pos="NaN" collapsed="false" expanded-width="NaN"/>
+        <container-id/>
+      </object>
+      <object locked="false" id="hkk4gy0m-ko49" visible="true" type="NORMAL" zorder="0" model-type="NORMAL" name="">
+        <group-id/>
+        <kobject-def-id>root/abstractShapes/hRoundedRectangle?version=4&amp;author=Cinergix</kobject-def-id>
+        <dimension y="230" scale-x="0.31875" width="51" scale-y="2.498888888888889" x="289.90000035762785" height="224.9" angle="90">
+          <matrix tx="50.95" c="-0.5666666626930237" ty="0" d="3.469832748991309e-17" a="7.458865592658472e-17" b="1.4056249856948853"/>
+          <default-bounds y="0" width="160" height="90" x="0"/>
+        </dimension>
+        <text position="CENTRE" wrapping="true" text-rotation="NaN">
+          <content>Load Balancer</content>
+          <text-formats>
+            <text-format size="16" bold="false" bullet="false" color="16777215" align="center" begin-index="0" italic="false" display="block" left-margin="0" font="Arial" letter-spacing="0" right-margin="0" leading="2" kerning="false" indent="0" end-index="14" order="0" under-line="false" block-indent="0">
+              <url/>
+              <target/>
+            </text-format>
+          </text-formats>
+        </text>
+        <data-items>
+          <data-item type="" value="25" name="cornerradius"/>
+          <data-item type="" value="0" name="isConnected"/>
+          <data-item type="" value="" name="notes"/>
+          <data-item type="" value="" name="DiagramLinkURL"/>
+        </data-items>
+        <children>
+          <child id="CustomGP-1376943819148" y="0.018627451111013864" visible="false" used="true" height="10" x="0.7558915150293392" width="10"/>
+          <child id="CustomGP-1376455698684" y="1.0980392233860676" visible="false" used="true" height="10" x="0.44464206766431713" width="10"/>
+          <child id="CustomGP-1376943811595" y="0.018627451111013864" visible="false" used="true" height="10" x="0.8225878251789867" width="10"/>
+          <child id="CustomGP-1376943745146" y="0.9990196148485738" visible="false" used="true" height="10" x="0.8225878251789867" width="10"/>
+          <child id="CustomGP-1376943729512" y="0.9990196148485738" visible="false" used="true" height="10" x="0.7558915150293392" width="10"/>
+          <child id="CustomGP-1376944021479" y="0.018627451111013864" visible="false" used="true" height="10" x="0.44464206766431713" width="10"/>
+        </children>
+        <style line-thickness="2" fill-gradient="GRADIENT_FILL_SOLID" line-color="3447003" fill-color="3447003" line-style="LINESTYLE_NAME_SOLID" fill="true" alpha="1"/>
+        <comments/>
+        <libraries/>
+        <collapse expanded-y-pos="NaN" expanded-height="NaN" collapsed-width="NaN" collapsed-height="NaN" collapsed-x-pos="NaN" expanded-x-pos="NaN" collapsed-y-pos="NaN" collapsed="false" expanded-width="NaN"/>
+        <container-id/>
+      </object>
+      <object locked="false" id="TextBox-hkk4gy0m-ko74" visible="true" type="TEXT" zorder="14" model-type="NORMAL" name="">
+        <group-id/>
+        <kobject-def-id>root/textControl?version=&amp;author=</kobject-def-id>
+        <dimension y="210" scale-x="1" width="87.5" scale-y="1" x="370" height="19.9" angle="0">
+          <matrix tx="0" c="0" ty="0" d="0.5376977324485779" a="0.5833333134651184" b="0"/>
+          <default-bounds y="0" width="150" height="37" x="0"/>
+        </dimension>
+        <text position="TEXT" wrapping="true" text-rotation="NaN">
+          <content>Create Target</content>
+          <text-formats>
+            <text-format size="12" bold="false" bullet="false" color="0" align="center" begin-index="0" italic="false" display="block" left-margin="0" font="Arial" letter-spacing="0" right-margin="0" leading="2" kerning="false" indent="0" end-index="13" order="0" under-line="false" block-indent="0">
+              <url/>
+              <target/>
+            </text-format>
+          </text-formats>
+        </text>
+        <data-items>
+          <data-item type="" value="" name="DiagramLinkURL"/>
+        </data-items>
+        <children/>
+        <style line-thickness="NaN" fill-gradient="" line-color="268435455" fill-color="268435455" line-style="" fill="true" alpha="1"/>
+        <comments/>
+        <libraries/>
+        <collapse expanded-y-pos="NaN" expanded-height="NaN" collapsed-width="NaN" collapsed-height="NaN" collapsed-x-pos="NaN" expanded-x-pos="NaN" collapsed-y-pos="NaN" collapsed="false" expanded-width="NaN"/>
+        <container-id/>
+      </object>
+      <object locked="false" id="hkk4gy0m-ko46" visible="true" type="NORMAL" zorder="3" model-type="NORMAL" name="">
+        <group-id/>
+        <kobject-def-id>root/uml/collaboration/actor?version=1&amp;author=Cinergix</kobject-def-id>
+        <dimension y="295" scale-x="1.0000735348187366" width="75.78284284973144" scale-y="0.9999945938051588" x="85" height="155.8107269592285" angle="0">
+          <matrix tx="0" c="0" ty="0" d="1.9282073974609375" a="1.8575592041015625" b="0"/>
+          <default-bounds y="0" width="40.797" height="80.806" x="0"/>
+        </dimension>
+        <text position="SOUTH" wrapping="false" text-rotation="NaN">
+          <content/>
+          <text-formats>
+            <text-format size="12" bold="false" bullet="false" color="743316" align="center" begin-index="0" italic="false" display="block" left-margin="0" font="Arial" letter-spacing="0" right-margin="0" leading="2" kerning="false" indent="0" end-index="4" order="0" under-line="false" block-indent="0">
+              <url/>
+              <target/>
+            </text-format>
+          </text-formats>
+        </text>
+        <data-items>
+          <data-item type="" value="" name="DiagramLinkURL"/>
+          <data-item type="" value="" name="Name"/>
+        </data-items>
+        <children>
+          <child id="CustomGP-1376943741595" y="0.7701652019851032" visible="false" used="true" height="10" x="0.989669919729935" width="10"/>
+          <child id="CustomGP-1376943726136" y="0.6738945517369652" visible="false" used="true" height="10" x="0.989669919729935" width="10"/>
+          <child id="CustomGP-1376455103895" y="0.320902167493793" visible="false" used="true" height="10" x="0.989669919729935" width="10"/>
+          <child id="CustomGP-1376455095891" y="0.22463151724565508" visible="false" used="true" height="10" x="0.989669919729935" width="10"/>
+        </children>
+        <style line-thickness="2" fill-gradient="GRADIENT_FILL_SOLID" line-color="3642589" fill-color="16777215" line-style="LINESTYLE_NAME_SOLID" fill="true" alpha="1"/>
+        <comments/>
+        <libraries/>
+        <collapse expanded-y-pos="NaN" expanded-height="NaN" collapsed-width="NaN" collapsed-height="NaN" collapsed-x-pos="NaN" expanded-x-pos="NaN" collapsed-y-pos="NaN" collapsed="false" expanded-width="NaN"/>
+        <container-id/>
+      </object>
+      <object locked="false" id="hkk4gy0m-ko125" visible="true" type="TEXT" zorder="29" model-type="NORMAL" name="">
+        <group-id/>
+        <kobject-def-id>root/textControl?version=&amp;author=</kobject-def-id>
+        <dimension y="390" scale-x="0.9999999999999999" width="59.14999999999999" scale-y="1.9251336898395723" x="512" height="36" angle="0">
+          <matrix tx="0" c="0" ty="0" d="0.5055298805236816" a="0.3943334221839905" b="0"/>
+          <default-bounds y="0" width="150" height="37" x="0"/>
+        </dimension>
+        <text position="TEXT" wrapping="true" text-rotation="NaN">
+          <content>Yes</content>
+          <text-formats>
+            <text-format size="12" bold="false" bullet="false" color="0" align="center" begin-index="0" italic="false" display="block" left-margin="0" font="Arial" letter-spacing="0" right-margin="0" leading="2" kerning="false" indent="0" end-index="3" order="0" under-line="false" block-indent="0">
+              <url/>
+              <target/>
+            </text-format>
+          </text-formats>
+        </text>
+        <data-items>
+          <data-item type="" value="" name="DiagramLinkURL"/>
+        </data-items>
+        <children/>
+        <style line-thickness="NaN" fill-gradient="" line-color="268435455" fill-color="268435455" line-style="" fill="true" alpha="1"/>
+        <comments/>
+        <libraries/>
+        <collapse expanded-y-pos="NaN" expanded-height="NaN" collapsed-width="NaN" collapsed-height="NaN" collapsed-x-pos="NaN" expanded-x-pos="NaN" collapsed-y-pos="NaN" collapsed="false" expanded-width="NaN"/>
+        <container-id/>
+      </object>
+      <object locked="false" id="hkk4gy0m-ko89" visible="true" type="TEXT" zorder="21" model-type="NORMAL" name="">
+        <group-id/>
+        <kobject-def-id>root/textControl?version=&amp;author=</kobject-def-id>
+        <dimension y="380" scale-x="1" width="87.5" scale-y="1" x="350" height="18.5" angle="0">
+          <matrix tx="0" c="0" ty="0" d="0.4993841052055359" a="0.5833282470703125" b="0"/>
+          <default-bounds y="0" width="150" height="37" x="0"/>
+        </dimension>
+        <text position="TEXT" wrapping="true" text-rotation="NaN">
+          <content>Create Job(~!nl!~)</content>
+          <text-formats>
+            <text-format size="12" bold="false" bullet="false" color="0" align="center" begin-index="0" italic="false" display="block" left-margin="0" font="Arial" letter-spacing="0" right-margin="0" leading="2" kerning="false" indent="0" end-index="11" order="0" under-line="false" block-indent="0">
+              <url/>
+              <target/>
+            </text-format>
+          </text-formats>
+        </text>
+        <data-items>
+          <data-item type="" value="" name="DiagramLinkURL"/>
+        </data-items>
+        <children/>
+        <style line-thickness="NaN" fill-gradient="" line-color="268435455" fill-color="268435455" line-style="" fill="true" alpha="1"/>
+        <comments/>
+        <libraries/>
+        <collapse expanded-y-pos="NaN" expanded-height="NaN" collapsed-width="NaN" collapsed-height="NaN" collapsed-x-pos="NaN" expanded-x-pos="NaN" collapsed-y-pos="NaN" collapsed="false" expanded-width="NaN"/>
+        <container-id/>
+      </object>
+      <object locked="false" id="TextBox-hkk4gy0m-ko124" visible="true" type="TEXT" zorder="28" model-type="NORMAL" name="">
+        <group-id/>
+        <kobject-def-id>root/textControl?version=&amp;author=</kobject-def-id>
+        <dimension y="290" scale-x="0.39433333333333326" width="59.14999999999999" scale-y="0.972972972972973" x="511.9" height="36" angle="0">
+          <matrix tx="0" c="0" ty="0" d="0.5055298805236816" a="0.3943334221839905" b="0"/>
+          <default-bounds y="0" width="150" height="37" x="0"/>
+        </dimension>
+        <text position="TEXT" wrapping="true" text-rotation="NaN">
+          <content>Yes</content>
+          <text-formats>
+            <text-format size="12" bold="false" bullet="false" color="0" align="center" begin-index="0" italic="false" display="block" left-margin="0" font="Arial" letter-spacing="0" right-margin="0" leading="2" kerning="false" indent="0" end-index="3" order="0" under-line="false" block-indent="0">
+              <url/>
+              <target/>
+            </text-format>
+          </text-formats>
+        </text>
+        <data-items>
+          <data-item type="" value="" name="DiagramLinkURL"/>
+        </data-items>
+        <children/>
+        <style line-thickness="NaN" fill-gradient="" line-color="268435455" fill-color="268435455" line-style="" fill="true" alpha="1"/>
+        <comments/>
+        <libraries/>
+        <collapse expanded-y-pos="NaN" expanded-height="NaN" collapsed-width="NaN" collapsed-height="NaN" collapsed-x-pos="NaN" expanded-x-pos="NaN" collapsed-y-pos="NaN" collapsed="false" expanded-width="NaN"/>
+        <container-id/>
+      </object>
+      <object locked="false" id="hkk4gy0m-ko142" visible="true" type="TEXT" zorder="39" model-type="NORMAL" name="">
+        <group-id/>
+        <kobject-def-id>root/textControl?version=&amp;author=</kobject-def-id>
+        <dimension y="255.00454545454542" scale-x="1" width="39" scale-y="1" x="620.0136363636364" height="25.7" angle="0">
+          <matrix tx="0" c="0" ty="0" d="0.6951836347579956" a="0.25999999046325684" b="0"/>
+          <default-bounds y="0" width="150" height="37" x="0"/>
+        </dimension>
+        <text position="TEXT" wrapping="true" text-rotation="NaN">
+          <content>OK</content>
+          <text-formats>
+            <text-format size="12" bold="false" bullet="false" color="0" align="center" begin-index="0" italic="false" display="block" left-margin="0" font="Arial" letter-spacing="0" right-margin="0" leading="2" kerning="false" indent="0" end-index="2" order="0" under-line="false" block-indent="0">
+              <url/>
+              <target/>
+            </text-format>
+          </text-formats>
+        </text>
+        <data-items>
+          <data-item type="" value="" name="DiagramLinkURL"/>
+        </data-items>
+        <children/>
+        <style line-thickness="NaN" fill-gradient="" line-color="268435455" fill-color="268435455" line-style="" fill="true" alpha="1"/>
+        <comments/>
+        <libraries/>
+        <collapse expanded-y-pos="NaN" expanded-height="NaN" collapsed-width="NaN" collapsed-height="NaN" collapsed-x-pos="NaN" expanded-x-pos="NaN" collapsed-y-pos="NaN" collapsed="false" expanded-width="NaN"/>
+        <container-id/>
+      </object>
+      <object locked="false" id="hkk4gy0m-ko83" visible="true" type="TEXT" zorder="18" model-type="NORMAL" name="">
+        <group-id/>
+        <kobject-def-id>root/textControl?version=&amp;author=</kobject-def-id>
+        <dimension y="415" scale-x="1" width="39" scale-y="1" x="200" height="25.7" angle="0">
+          <matrix tx="0" c="0" ty="0" d="0.6951836347579956" a="0.25999999046325684" b="0"/>
+          <default-bounds y="0" width="150" height="37" x="0"/>
+        </dimension>
+        <text position="TEXT" wrapping="true" text-rotation="NaN">
+          <content>OK</content>
+          <text-formats>
+            <text-format size="12" bold="false" bullet="false" color="0" align="center" begin-index="0" italic="false" display="block" left-margin="0" font="Arial" letter-spacing="0" right-margin="0" leading="2" kerning="false" indent="0" end-index="2" order="0" under-line="false" block-indent="0">
+              <url/>
+              <target/>
+            </text-format>
+          </text-formats>
+        </text>
+        <data-items>
+          <data-item type="" value="" name="DiagramLinkURL"/>
+        </data-items>
+        <children/>
+        <style line-thickness="NaN" fill-gradient="" line-color="268435455" fill-color="268435455" line-style="" fill="true" alpha="1"/>
+        <comments/>
+        <libraries/>
+        <collapse expanded-y-pos="NaN" expanded-height="NaN" collapsed-width="NaN" collapsed-height="NaN" collapsed-x-pos="NaN" expanded-x-pos="NaN" collapsed-y-pos="NaN" collapsed="false" expanded-width="NaN"/>
+        <container-id/>
+      </object>
+      <object locked="false" id="hkk4gy0m-ko31" visible="true" type="TEXT" zorder="12" model-type="NORMAL" name="">
+        <group-id/>
+        <kobject-def-id>root/textControl?version=&amp;author=</kobject-def-id>
+        <dimension y="345" scale-x="1" width="39" scale-y="1" x="200" height="25.7" angle="0">
+          <matrix tx="0" c="0" ty="0" d="0.6951836347579956" a="0.25999999046325684" b="0"/>
+          <default-bounds y="0" width="150" height="37" x="0"/>
+        </dimension>
+        <text position="TEXT" wrapping="true" text-rotation="NaN">
+          <content>OK</content>
+          <text-formats>
+            <text-format size="12" bold="false" bullet="false" color="0" align="center" begin-index="0" italic="false" display="block" left-margin="0" font="Arial" letter-spacing="0" right-margin="0" leading="2" kerning="false" indent="0" end-index="2" order="0" under-line="false" block-indent="0">
+              <url/>
+              <target/>
+            </text-format>
+          </text-formats>
+        </text>
+        <data-items>
+          <data-item type="" value="" name="DiagramLinkURL"/>
+        </data-items>
+        <children/>
+        <style line-thickness="NaN" fill-gradient="" line-color="268435455" fill-color="268435455" line-style="" fill="true" alpha="1"/>
+        <comments/>
+        <libraries/>
+        <collapse expanded-y-pos="NaN" expanded-height="NaN" collapsed-width="NaN" collapsed-height="NaN" collapsed-x-pos="NaN" expanded-x-pos="NaN" collapsed-y-pos="NaN" collapsed="false" expanded-width="NaN"/>
+        <container-id/>
+      </object>
+      <object locked="false" id="hkk4gy0m-ko153" visible="true" type="NORMAL" zorder="45" model-type="GROUP" name="">
+        <group-id/>
+        <kobject-def-id/>
+        <dimension y="210" scale-x="Infinity" width="71.1" scale-y="Infinity" x="375" height="63.1" angle="0">
+          <matrix tx="0" c="0" ty="0" d="1" a="1" b="0"/>
+          <default-bounds y="0" width="71.1" height="63.1" x="0"/>
+        </dimension>
+        <text position="" wrapping="true" text-rotation="NaN">
+          <content/>
+          <text-formats>
+            <text-format size="12" bold="false" bullet="false" color="0" align="center" begin-index="-1" italic="false" display="block" left-margin="0" font="Arial" letter-spacing="0" right-margin="0" leading="0" kerning="false" indent="0" end-index="-1" order="0" under-line="false" block-indent="0">
+              <url/>
+              <target/>
+            </text-format>
+          </text-formats>
+        </text>
+        <data-items/>
+        <children/>
+        <style line-thickness="NaN" fill-gradient="" line-color="268435455" fill-color="268435455" line-style="" fill="true" alpha="1"/>
+        <comments/>
+        <libraries/>
+        <collapse expanded-y-pos="NaN" expanded-height="NaN" collapsed-width="NaN" collapsed-height="NaN" collapsed-x-pos="NaN" expanded-x-pos="NaN" collapsed-y-pos="NaN" collapsed="false" expanded-width="NaN"/>
+        <container-id/>
+      </object>
+      <object locked="false" id="hkk4gy0m-ko138" visible="true" type="TEXT" zorder="37" model-type="NORMAL" name="">
+        <group-id/>
+        <kobject-def-id>root/textControl?version=&amp;author=</kobject-def-id>
+        <dimension y="430.0181818181818" scale-x="1" width="87.5" scale-y="1" x="590.0045454545455" height="18.5" angle="0">
+          <matrix tx="0" c="0" ty="0" d="0.4993841052055359" a="0.5833282470703125" b="0"/>
+          <default-bounds y="0" width="150" height="37" x="0"/>
+        </dimension>
+        <text position="TEXT" wrapping="true" text-rotation="NaN">
+          <content>Create Job(~!nl!~)</content>
+          <text-formats>
+            <text-format size="12" bold="false" bullet="false" color="0" align="center" begin-index="0" italic="false" display="block" left-margin="0" font="Arial" letter-spacing="0" right-margin="0" leading="2" kerning="false" indent="0" end-index="11" order="0" under-line="false" block-indent="0">
+              <url/>
+              <target/>
+            </text-format>
+          </text-formats>
+        </text>
+        <data-items>
+          <data-item type="" value="" name="DiagramLinkURL"/>
+        </data-items>
+        <children/>
+        <style line-thickness="NaN" fill-gradient="" line-color="268435455" fill-color="268435455" line-style="" fill="true" alpha="1"/>
+        <comments/>
+        <libraries/>
+        <collapse expanded-y-pos="NaN" expanded-height="NaN" collapsed-width="NaN" collapsed-height="NaN" collapsed-x-pos="NaN" expanded-x-pos="NaN" collapsed-y-pos="NaN" collapsed="false" expanded-width="NaN"/>
+        <container-id/>
+      </object>
+      <object locked="false" id="hkk4gy0m-ko37" visible="true" type="NORMAL" zorder="1" model-type="NORMAL" name="">
+        <group-id>hkk4gy0m-ko153</group-id>
+        <kobject-def-id>root/abstractShapes/hRoundedRectangle?version=4&amp;author=Cinergix</kobject-def-id>
+        <dimension y="210" scale-x="0.43656249999999996" width="69.85" scale-y="0.6888888888888889" x="465" height="62" angle="-1.6661896174458822e-21">
+          <matrix tx="0" c="-1.2926826234037769e-17" ty="0" d="0.6888889074325562" a="0.4364420771598816" b="-1.269195154966465e-23"/>
+          <default-bounds y="0" width="160" height="90" x="0"/>
+        </dimension>
+        <text position="CENTRE" wrapping="true" text-rotation="NaN">
+          <content>API</content>
+          <text-formats>
+            <text-format size="16" bold="false" bullet="false" color="16777215" align="center" begin-index="0" italic="false" display="block" left-margin="0" font="Arial" letter-spacing="0" right-margin="0" leading="2" kerning="false" indent="0" end-index="3" order="0" under-line="false" block-indent="0">
+              <url/>
+              <target/>
+            </text-format>
+          </text-formats>
+        </text>
+        <data-items>
+          <data-item type="" value="25" name="cornerradius"/>
+          <data-item type="" value="0" name="isConnected"/>
+          <data-item type="" value="" name="notes"/>
+          <data-item type="" value="" name="DiagramLinkURL"/>
+        </data-items>
+        <children>
+          <child id="CustomGP-1376943977238" y="0.6895161104717071" visible="false" used="true" height="10" x="-0.007160171219823095" width="10"/>
+          <child id="CustomGP-1376944355308" y="0.967741909433975" visible="false" used="true" height="10" x="0.7876188341805418" width="10"/>
+          <child id="CustomGP-1376946863076" y="0.32258063647799123" visible="false" used="true" height="1" x="1.002423970775235" width="1"/>
+          <child id="CustomGP-1376946824480" y="0.7258064320754808" visible="false" used="true" height="1" x="1.002423970775235" width="1"/>
+          <child id="CustomGP-1376943958713" y="0.32903224920755114" visible="false" used="true" height="10" x="-0.021480513659469312" width="10"/>
+          <child id="CustomGP-1376944347156" y="0.967741909433975" visible="false" used="true" height="10" x="0.2148051365946932" width="10"/>
+        </children>
+        <style line-thickness="2" fill-gradient="GRADIENT_FILL_SOLID" line-color="3447003" fill-color="3447003" line-style="LINESTYLE_NAME_SOLID" fill="true" alpha="1"/>
+        <comments/>
+        <libraries/>
+        <collapse expanded-y-pos="NaN" expanded-height="NaN" collapsed-width="NaN" collapsed-height="NaN" collapsed-x-pos="NaN" expanded-x-pos="NaN" collapsed-y-pos="NaN" collapsed="false" expanded-width="NaN"/>
+        <container-id/>
+      </object>
+      <object locked="false" id="hkk4gy0m-ko129" visible="true" type="TEXT" zorder="31" model-type="NORMAL" name="">
+        <group-id/>
+        <kobject-def-id>root/textControl?version=&amp;author=</kobject-def-id>
+        <dimension y="390" scale-x="0.9999999999999999" width="59.14999999999999" scale-y="1" x="430" height="17.25" angle="0">
+          <matrix tx="0" c="0" ty="0" d="0.4662620425224304" a="0.3943334221839905" b="0"/>
+          <default-bounds y="0" width="150" height="37" x="0"/>
+        </dimension>
+        <text position="TEXT" wrapping="true" text-rotation="NaN">
+          <content>Valid?</content>
+          <text-formats>
+            <text-format size="12" bold="false" bullet="false" color="0" align="center" begin-index="0" italic="false" display="block" left-margin="0" font="Arial" letter-spacing="0" right-margin="0" leading="2" kerning="false" indent="0" end-index="6" order="0" under-line="false" block-indent="0">
+              <url/>
+              <target/>
+            </text-format>
+          </text-formats>
+        </text>
+        <data-items>
+          <data-item type="" value="" name="DiagramLinkURL"/>
+        </data-items>
+        <children/>
+        <style line-thickness="NaN" fill-gradient="" line-color="268435455" fill-color="268435455" line-style="" fill="true" alpha="1"/>
+        <comments/>
+        <libraries/>
+        <collapse expanded-y-pos="NaN" expanded-height="NaN" collapsed-width="NaN" collapsed-height="NaN" collapsed-x-pos="NaN" expanded-x-pos="NaN" collapsed-y-pos="NaN" collapsed="false" expanded-width="NaN"/>
+        <container-id/>
+      </object>
+      <object locked="false" id="hkk4gy0m-ko39" visible="true" type="NORMAL" zorder="2" model-type="NORMAL" name="">
+        <group-id>hkk4gy0m-ko152</group-id>
+        <kobject-def-id>root/abstractShapes/hRoundedRectangle?version=4&amp;author=Cinergix</kobject-def-id>
+        <dimension y="430" scale-x="0.43656249999999996" width="69.85" scale-y="0.6888888888888889" x="465" height="62" angle="-1.6661896174458822e-21">
+          <matrix tx="0" c="-1.2926826234037769e-17" ty="0" d="0.6888889074325562" a="0.4364420771598816" b="-1.269195154966465e-23"/>
+          <default-bounds y="0" width="160" height="90" x="0"/>
+        </dimension>
+        <text position="CENTRE" wrapping="true" text-rotation="NaN">
+          <content>API</content>
+          <text-formats>
+            <text-format size="16" bold="false" bullet="false" color="16777215" align="center" begin-index="0" italic="false" display="block" left-margin="0" font="Arial" letter-spacing="0" right-margin="0" leading="2" kerning="false" indent="0" end-index="3" order="0" under-line="false" block-indent="0">
+              <url/>
+              <target/>
+            </text-format>
+          </text-formats>
+        </text>
+        <data-items>
+          <data-item type="" value="25" name="cornerradius"/>
+          <data-item type="" value="0" name="isConnected"/>
+          <data-item type="" value="" name="notes"/>
+          <data-item type="" value="" name="DiagramLinkURL"/>
+        </data-items>
+        <children>
+          <child id="CustomGP-1376946906023" y="0.32258063647799073" visible="false" used="true" height="1" x="1.002423970775235" width="1"/>
+          <child id="CustomGP-1376943822979" y="0.3225806364779916" visible="false" used="true" height="10" x="5.3743521294061904e-18" width="10"/>
+          <child id="CustomGP-1376943853423" y="0.6330644990880586" visible="false" used="true" height="10" x="1.0547166053959648e-17" width="10"/>
+          <child id="CustomGP-1376944445660" y="2.5797212423062962e-23" visible="false" used="true" height="10" x="0.7876188341805418" width="10"/>
+          <child id="CustomGP-1376946928934" y="0.6451612729559825" visible="false" used="true" height="1" x="1.002423970775235" width="1"/>
+          <child id="CustomGP-1376946686340" y="-9.168293047496227e-16" visible="false" used="true" height="1" x="0.21480513659469241" width="1"/>
+        </children>
+        <style line-thickness="2" fill-gradient="GRADIENT_FILL_SOLID" line-color="3447003" fill-color="3447003" line-style="LINESTYLE_NAME_SOLID" fill="true" alpha="1"/>
+        <comments/>
+        <libraries/>
+        <collapse expanded-y-pos="NaN" expanded-height="NaN" collapsed-width="NaN" collapsed-height="NaN" collapsed-x-pos="NaN" expanded-x-pos="NaN" collapsed-y-pos="NaN" collapsed="false" expanded-width="NaN"/>
+        <container-id/>
+      </object>
+      <object locked="false" id="hkk4gy0m-ko35" visible="true" type="TEXT" zorder="4" model-type="NORMAL" name="">
+        <group-id/>
+        <kobject-def-id>root/textControl?version=&amp;author=</kobject-def-id>
+        <dimension y="310" scale-x="1" width="115" scale-y="0.7138888888888889" x="160" height="25.7" angle="0">
+          <matrix tx="0" c="0" ty="0" d="0.6951836347579956" a="0.7666666507720947" b="0"/>
+          <default-bounds y="0" width="150" height="37" x="0"/>
+        </dimension>
+        <text position="TEXT" wrapping="true" text-rotation="NaN">
+          <content>Create Target</content>
+          <text-formats>
+            <text-format size="12" bold="false" bullet="false" color="0" align="center" begin-index="0" italic="false" display="block" left-margin="0" font="Arial" letter-spacing="0" right-margin="0" leading="2" kerning="false" indent="0" end-index="13" order="0" under-line="false" block-indent="0">
+              <url/>
+              <target/>
+            </text-format>
+          </text-formats>
+        </text>
+        <data-items>
+          <data-item type="" value="" name="DiagramLinkURL"/>
+        </data-items>
+        <children>
+          <child id="CustomGP-1376455287134" y="1.1111242978754428" visible="false" used="false" height="1" x="1.00000530743306" width="1"/>
+        </children>
+        <style line-thickness="NaN" fill-gradient="" line-color="268435455" fill-color="268435455" line-style="" fill="true" alpha="1"/>
+        <comments/>
+        <libraries/>
+        <collapse expanded-y-pos="NaN" expanded-height="NaN" collapsed-width="NaN" collapsed-height="NaN" collapsed-x-pos="NaN" expanded-x-pos="NaN" collapsed-y-pos="NaN" collapsed="false" expanded-width="NaN"/>
+        <container-id/>
+      </object>
+      <object locked="false" id="hkk4gy0m-ko127" visible="true" type="TEXT" zorder="30" model-type="NORMAL" name="">
+        <group-id/>
+        <kobject-def-id>root/textControl?version=&amp;author=</kobject-def-id>
+        <dimension y="290" scale-x="0.9999999999999999" width="59.14999999999999" scale-y="0.9224598930481284" x="430" height="17.25" angle="0">
+          <matrix tx="0" c="0" ty="0" d="0.4662620425224304" a="0.3943334221839905" b="0"/>
+          <default-bounds y="0" width="150" height="37" x="0"/>
+        </dimension>
+        <text position="TEXT" wrapping="true" text-rotation="NaN">
+          <content>Valid?</content>
+          <text-formats>
+            <text-format size="12" bold="false" bullet="false" color="0" align="center" begin-index="0" italic="false" display="block" left-margin="0" font="Arial" letter-spacing="0" right-margin="0" leading="2" kerning="false" indent="0" end-index="6" order="0" under-line="false" block-indent="0">
+              <url/>
+              <target/>
+            </text-format>
+          </text-formats>
+        </text>
+        <data-items>
+          <data-item type="" value="" name="DiagramLinkURL"/>
+        </data-items>
+        <children/>
+        <style line-thickness="NaN" fill-gradient="" line-color="268435455" fill-color="268435455" line-style="" fill="true" alpha="1"/>
+        <comments/>
+        <libraries/>
+        <collapse expanded-y-pos="NaN" expanded-height="NaN" collapsed-width="NaN" collapsed-height="NaN" collapsed-x-pos="NaN" expanded-x-pos="NaN" collapsed-y-pos="NaN" collapsed="false" expanded-width="NaN"/>
+        <container-id/>
+      </object>
+      <object locked="false" id="hkk4gy0m-ko81" visible="true" type="TEXT" zorder="17" model-type="NORMAL" name="">
+        <group-id/>
+        <kobject-def-id>root/textControl?version=&amp;author=</kobject-def-id>
+        <dimension y="380" scale-x="1" width="115" scale-y="0.257" x="165" height="25.7" angle="0">
+          <matrix tx="0" c="0" ty="0" d="0.6951836347579956" a="0.7666666507720947" b="0"/>
+          <default-bounds y="0" width="150" height="37" x="0"/>
+        </dimension>
+        <text position="TEXT" wrapping="true" text-rotation="NaN">
+          <content>Create Job</content>
+          <text-formats>
+            <text-format size="12" bold="false" bullet="false" color="0" align="center" begin-index="0" italic="false" display="block" left-margin="0" font="Arial" letter-spacing="0" right-margin="0" leading="2" kerning="false" indent="0" end-index="10" order="0" under-line="false" block-indent="0">
+              <url/>
+              <target/>
+            </text-format>
+          </text-formats>
+        </text>
+        <data-items>
+          <data-item type="" value="" name="DiagramLinkURL"/>
+        </data-items>
+        <children>
+          <child id="CustomGP-1376455287134" y="1.1111242978754428" visible="false" used="false" height="1" x="1.00000530743306" width="1"/>
+        </children>
+        <style line-thickness="NaN" fill-gradient="" line-color="268435455" fill-color="268435455" line-style="" fill="true" alpha="1"/>
+        <comments/>
+        <libraries/>
+        <collapse expanded-y-pos="NaN" expanded-height="NaN" collapsed-width="NaN" collapsed-height="NaN" collapsed-x-pos="NaN" expanded-x-pos="NaN" collapsed-y-pos="NaN" collapsed="false" expanded-width="NaN"/>
+        <container-id/>
+      </object>
+      <object locked="false" id="hkk4gy0m-ko41" visible="true" type="NORMAL" zorder="9" model-type="NORMAL" name="">
+        <group-id/>
+        <kobject-def-id>root/awsIcons/rds?version=1&amp;author=Cinergix</kobject-def-id>
+        <dimension y="295" scale-x="1.004" width="108.36527347564697" scale-y="1.00340463596603" x="670" height="130.35926342010498" angle="-1.0401532993115881e-14">
+          <matrix tx="0" c="0" ty="0" d="2.172654390335083" a="2.1673054695129395" b="-3.934547978730622e-16"/>
+          <default-bounds y="0" width="50" height="60" x="0"/>
+        </dimension>
+        <text position="CENTRE" wrapping="true" text-rotation="NaN">
+          <content>Database</content>
+          <text-formats>
+            <text-format size="12" bold="false" bullet="false" color="16777215" align="center" begin-index="0" italic="false" display="block" left-margin="0" font="Arial" letter-spacing="0" right-margin="0" leading="2" kerning="false" indent="0" end-index="9" order="0" under-line="false" block-indent="0">
+              <url/>
+              <target/>
+            </text-format>
+          </text-formats>
+        </text>
+        <data-items>
+          <data-item type="" value="" name="DiagramLinkURL"/>
+        </data-items>
+        <children>
+          <child id="CustomGP-1376946923339" y="0.9588885110309814" visible="false" used="true" height="1" x="0.8764548796955416" width="1"/>
+          <child id="CustomGP-1376946853068" y="1.25304205150416e-16" visible="false" used="true" height="1" x="0.8303146371655059" width="1"/>
+          <child id="CustomGP-1376946900227" y="0.9588885110309813" visible="false" used="true" height="1" x="0.09228048506007147" width="1"/>
+          <child id="CustomGP-1376946820590" y="0.038355540441239296" visible="false" used="true" height="1" x="0.1384207275901072" width="1"/>
+        </children>
+        <style line-thickness="2" fill-gradient="GRADIENT_FILL_SOLID" line-color="3447003" fill-color="3447003" line-style="LINESTYLE_NAME_SOLID" fill="true" alpha="1"/>
+        <comments/>
+        <libraries/>
+        <collapse expanded-y-pos="NaN" expanded-height="NaN" collapsed-width="NaN" collapsed-height="NaN" collapsed-x-pos="NaN" expanded-x-pos="NaN" collapsed-y-pos="NaN" collapsed="false" expanded-width="NaN"/>
+        <container-id/>
+      </object>
+      <object locked="false" id="hkk4gy0m-ko50" visible="true" type="TEXT" zorder="13" model-type="NORMAL" name="">
+        <group-id/>
+        <kobject-def-id>root/textControl?version=&amp;author=</kobject-def-id>
+        <dimension y="135" scale-x="1" width="275" scale-y="0.6904761904761905" x="80" height="87" angle="0">
+          <matrix tx="0" c="0" ty="0" d="2.351348876953125" a="1.8333333730697632" b="0"/>
+          <default-bounds y="0" width="150" height="37" x="0"/>
+        </dimension>
+        <text position="TEXT" wrapping="true" text-rotation="NaN">
+          <content>Flow of creating a target and job</content>
+          <text-formats>
+            <text-format size="18" bold="false" bullet="false" color="0" align="left" begin-index="0" italic="false" display="block" left-margin="0" font="Arial" letter-spacing="0" right-margin="0" leading="2" kerning="false" indent="0" end-index="33" order="0" under-line="false" block-indent="0">
+              <url/>
+              <target/>
+            </text-format>
+          </text-formats>
+        </text>
+        <data-items>
+          <data-item type="" value="" name="DiagramLinkURL"/>
+        </data-items>
+        <children/>
+        <style line-thickness="NaN" fill-gradient="" line-color="268435455" fill-color="268435455" line-style="" fill="true" alpha="1"/>
+        <comments/>
+        <libraries/>
+        <collapse expanded-y-pos="NaN" expanded-height="NaN" collapsed-width="NaN" collapsed-height="NaN" collapsed-x-pos="NaN" expanded-x-pos="NaN" collapsed-y-pos="NaN" collapsed="false" expanded-width="NaN"/>
+        <container-id/>
+      </object>
+      <object locked="false" id="hkk4gy0m-ko48" visible="true" type="TEXT" zorder="8" model-type="NORMAL" name="">
+        <group-id/>
+        <kobject-def-id>root/textControl?version=&amp;author=</kobject-def-id>
+        <dimension y="235" scale-x="1" width="86" scale-y="1" x="380" height="36" angle="3.5784132989005084e-15">
+          <matrix tx="0" c="-1.9377485384063943e-16" ty="0" d="0.97296142578125" a="0.5733333230018616" b="3.580758661751405e-17"/>
+          <default-bounds y="0" width="150" height="37" x="0"/>
+        </dimension>
+        <text position="TEXT" wrapping="true" text-rotation="NaN">
+          <content>Routing</content>
+          <text-formats>
+            <text-format size="12" bold="false" bullet="false" color="0" align="center" begin-index="0" italic="false" display="block" left-margin="0" font="Arial" letter-spacing="0" right-margin="0" leading="2" kerning="false" indent="0" end-index="7" order="0" under-line="false" block-indent="0">
+              <url/>
+              <target/>
+            </text-format>
+          </text-formats>
+        </text>
+        <data-items>
+          <data-item type="" value="" name="DiagramLinkURL"/>
+        </data-items>
+        <children/>
+        <style line-thickness="NaN" fill-gradient="" line-color="268435455" fill-color="268435455" line-style="" fill="true" alpha="1"/>
+        <comments/>
+        <libraries/>
+        <collapse expanded-y-pos="NaN" expanded-height="NaN" collapsed-width="NaN" collapsed-height="NaN" collapsed-x-pos="NaN" expanded-x-pos="NaN" collapsed-y-pos="NaN" collapsed="false" expanded-width="NaN"/>
+        <container-id/>
+      </object>
+      <object locked="false" id="hkk4gy0m-ko152" visible="true" type="NORMAL" zorder="44" model-type="GROUP" name="">
+        <group-id/>
+        <kobject-def-id/>
+        <dimension y="375" scale-x="Infinity" width="70" scale-y="Infinity" x="375" height="62" angle="0">
+          <matrix tx="0" c="0" ty="0" d="1" a="1" b="0"/>
+          <default-bounds y="0" width="70" height="62" x="0"/>
+        </dimension>
+        <text position="" wrapping="true" text-rotation="NaN">
+          <content/>
+          <text-formats>
+            <text-format size="12" bold="false" bullet="false" color="0" align="center" begin-index="-1" italic="false" display="block" left-margin="0" font="Arial" letter-spacing="0" right-margin="0" leading="0" kerning="false" indent="0" end-index="-1" order="0" under-line="false" block-indent="0">
+              <url/>
+              <target/>
+            </text-format>
+          </text-formats>
+        </text>
+        <data-items/>
+        <children/>
+        <style line-thickness="NaN" fill-gradient="" line-color="268435455" fill-color="268435455" line-style="" fill="true" alpha="1"/>
+        <comments/>
+        <libraries/>
+        <collapse expanded-y-pos="NaN" expanded-height="NaN" collapsed-width="NaN" collapsed-height="NaN" collapsed-x-pos="NaN" expanded-x-pos="NaN" collapsed-y-pos="NaN" collapsed="false" expanded-width="NaN"/>
+        <container-id/>
+      </object>
+      <object locked="false" id="hkk4gy0m-ko140" visible="true" type="TEXT" zorder="38" model-type="NORMAL" name="">
+        <group-id/>
+        <kobject-def-id>root/textControl?version=&amp;author=</kobject-def-id>
+        <dimension y="470.01818181818174" scale-x="1" width="39" scale-y="1" x="620.009090909091" height="25.7" angle="0">
+          <matrix tx="0" c="0" ty="0" d="0.6951836347579956" a="0.25999999046325684" b="0"/>
+          <default-bounds y="0" width="150" height="37" x="0"/>
+        </dimension>
+        <text position="TEXT" wrapping="true" text-rotation="NaN">
+          <content>OK</content>
+          <text-formats>
+            <text-format size="12" bold="false" bullet="false" color="0" align="center" begin-index="0" italic="false" display="block" left-margin="0" font="Arial" letter-spacing="0" right-margin="0" leading="2" kerning="false" indent="0" end-index="2" order="0" under-line="false" block-indent="0">
+              <url/>
+              <target/>
+            </text-format>
+          </text-formats>
+        </text>
+        <data-items>
+          <data-item type="" value="" name="DiagramLinkURL"/>
+        </data-items>
+        <children/>
+        <style line-thickness="NaN" fill-gradient="" line-color="268435455" fill-color="268435455" line-style="" fill="true" alpha="1"/>
+        <comments/>
+        <libraries/>
+        <collapse expanded-y-pos="NaN" expanded-height="NaN" collapsed-width="NaN" collapsed-height="NaN" collapsed-x-pos="NaN" expanded-x-pos="NaN" collapsed-y-pos="NaN" collapsed="false" expanded-width="NaN"/>
+        <container-id/>
+      </object>
+      <object locked="false" id="hkk4gy0m-ko106" visible="true" type="TEXT" zorder="27" model-type="NORMAL" name="">
+        <group-id/>
+        <kobject-def-id>root/textControl?version=&amp;author=</kobject-def-id>
+        <dimension y="100" scale-x="1" width="150" scale-y="1" x="55" height="37" angle="0">
+          <matrix tx="0" c="0" ty="0" d="1" a="1" b="0"/>
+          <default-bounds y="0" width="150" height="37" x="0"/>
+        </dimension>
+        <text position="TEXT" wrapping="true" text-rotation="NaN">
+          <content>CloudRift</content>
+          <text-formats>
+            <text-format size="24" bold="false" bullet="false" color="0" align="center" begin-index="0" italic="false" display="block" left-margin="0" font="Arial" letter-spacing="0" right-margin="0" leading="2" kerning="false" indent="0" end-index="9" order="0" under-line="false" block-indent="0">
+              <url/>
+              <target/>
+            </text-format>
+          </text-formats>
+        </text>
+        <data-items>
+          <data-item type="" value="" name="DiagramLinkURL"/>
+        </data-items>
+        <children/>
+        <style line-thickness="NaN" fill-gradient="" line-color="268435455" fill-color="268435455" line-style="" fill="true" alpha="1"/>
+        <comments/>
+        <libraries/>
+        <collapse expanded-y-pos="NaN" expanded-height="NaN" collapsed-width="NaN" collapsed-height="NaN" collapsed-x-pos="NaN" expanded-x-pos="NaN" collapsed-y-pos="NaN" collapsed="false" expanded-width="NaN"/>
+        <container-id/>
+      </object>
+      <object locked="false" id="hkk4gy0m-ko102" visible="true" type="TEXT" zorder="26" model-type="NORMAL" name="">
+        <group-id/>
+        <kobject-def-id>root/textControl?version=&amp;author=</kobject-def-id>
+        <dimension y="450" scale-x="1" width="86" scale-y="1" x="390" height="36" angle="3.5784132989005084e-15">
+          <matrix tx="0" c="-1.9377485384063943e-16" ty="0" d="0.97296142578125" a="0.5733333230018616" b="3.580758661751405e-17"/>
+          <default-bounds y="0" width="150" height="37" x="0"/>
+        </dimension>
+        <text position="TEXT" wrapping="true" text-rotation="NaN">
+          <content>Routing</content>
+          <text-formats>
+            <text-format size="12" bold="false" bullet="false" color="0" align="center" begin-index="0" italic="false" display="block" left-margin="0" font="Arial" letter-spacing="0" right-margin="0" leading="2" kerning="false" indent="0" end-index="7" order="0" under-line="false" block-indent="0">
+              <url/>
+              <target/>
+            </text-format>
+          </text-formats>
+        </text>
+        <data-items>
+          <data-item type="" value="" name="DiagramLinkURL"/>
+        </data-items>
+        <children/>
+        <style line-thickness="NaN" fill-gradient="" line-color="268435455" fill-color="268435455" line-style="" fill="true" alpha="1"/>
+        <comments/>
+        <libraries/>
+        <collapse expanded-y-pos="NaN" expanded-height="NaN" collapsed-width="NaN" collapsed-height="NaN" collapsed-x-pos="NaN" expanded-x-pos="NaN" collapsed-y-pos="NaN" collapsed="false" expanded-width="NaN"/>
+        <container-id/>
+      </object>
+      <object locked="false" id="hkk4gy0m-ko136" visible="true" type="TEXT" zorder="36" model-type="NORMAL" name="">
+        <group-id/>
+        <kobject-def-id>root/textControl?version=&amp;author=</kobject-def-id>
+        <dimension y="210" scale-x="1" width="87.5" scale-y="1" x="595" height="19.9" angle="0">
+          <matrix tx="0" c="0" ty="0" d="0.5376977324485779" a="0.5833333134651184" b="0"/>
+          <default-bounds y="0" width="150" height="37" x="0"/>
+        </dimension>
+        <text position="TEXT" wrapping="true" text-rotation="NaN">
+          <content>Create Target</content>
+          <text-formats>
+            <text-format size="12" bold="false" bullet="false" color="0" align="center" begin-index="0" italic="false" display="block" left-margin="0" font="Arial" letter-spacing="0" right-margin="0" leading="2" kerning="false" indent="0" end-index="13" order="0" under-line="false" block-indent="0">
+              <url/>
+              <target/>
+            </text-format>
+          </text-formats>
+        </text>
+        <data-items>
+          <data-item type="" value="" name="DiagramLinkURL"/>
+        </data-items>
+        <children/>
+        <style line-thickness="NaN" fill-gradient="" line-color="268435455" fill-color="268435455" line-style="" fill="true" alpha="1"/>
+        <comments/>
+        <libraries/>
+        <collapse expanded-y-pos="NaN" expanded-height="NaN" collapsed-width="NaN" collapsed-height="NaN" collapsed-x-pos="NaN" expanded-x-pos="NaN" collapsed-y-pos="NaN" collapsed="false" expanded-width="NaN"/>
+        <container-id/>
+      </object>
+    </objects>
+    <embedHash>Mi1nLXhoqQGVlfXyX1BZi55azwA=</embedHash>
+    <canvas-width>1500</canvas-width>
+    <libraries>
+      <lib-ID>
+        <id>basic</id>
+      </lib-ID>
+      <lib-ID>
+        <id>uml-collaboration</id>
+      </lib-ID>
+      <lib-ID>
+        <id>awsIcons</id>
+      </lib-ID>
+    </libraries>
+    <resources/>
+    <published>false</published>
+    <save-comments/>
+    <editHash/>
+    <connectors>
+      <connector show-obj-two-img="false" end-point-one-y="415" zorder="16" model-type="CONNECTOR" show-obj-one-img="false" end-point-two-y="415" end-point-one-x="289.90000035762785" id="Connector-hkk4gy0m-ko80" end-point-two-x="160" bi-directional="false">
+        <connection-name/>
+        <fromIconSource/>
+        <ownerDiagID>hkk4gy0m1</ownerDiagID>
+        <object-one-id>hkk4gy0m-ko49</object-one-id>
+        <compatibleConnDefs>
+          <String>Just a line</String>
+        </compatibleConnDefs>
+        <connection-desc/>
+        <comments/>
+        <text-data-list>
+          <line-text isPrimary="true" position="" location="0.5" id="hkk4gy0m-tf45">
+            <text/>
+            <text-formats>
+              <text-format size="12" bold="false" bullet="false" color="0" align="center" begin-index="-1" italic="false" display="block" left-margin="0" font="Arial" letter-spacing="0" right-margin="0" leading="0" kerning="false" indent="0" end-index="-1" order="0" under-line="false" block-indent="0">
+                <url/>
+                <target/>
+              </text-format>
+            </text-formats>
+          </line-text>
+          <line-text isPrimary="true" position="" location="0.5" id="hkk4gy0m-tf45">
+            <text/>
+            <text-formats>
+              <text-format size="12" bold="false" bullet="false" color="0" align="center" begin-index="-1" italic="false" display="block" left-margin="0" font="Arial" letter-spacing="0" right-margin="0" leading="0" kerning="false" indent="0" end-index="-1" order="0" under-line="false" block-indent="0">
+                <url/>
+                <target/>
+              </text-format>
+            </text-formats>
+          </line-text>
+          <line-text isPrimary="true" position="" location="0.5" id="hkk4gy0m-tf45">
+            <text/>
+            <text-formats>
+              <text-format size="12" bold="false" bullet="false" color="0" align="center" begin-index="-1" italic="false" display="block" left-margin="0" font="Arial" letter-spacing="0" right-margin="0" leading="0" kerning="false" indent="0" end-index="-1" order="0" under-line="false" block-indent="0">
+                <url/>
+                <target/>
+              </text-format>
+            </text-formats>
+          </line-text>
+        </text-data-list>
+        <group-id/>
+        <drawStyle>0</drawStyle>
+        <style line-thickness="2" line-color="16760576" line-style="LINESTYLE_NAME_SOLID" alpha="NaN"/>
+        <text position="CONNECTOR_PATH_CENTER" wrapping="false" text-rotation="NaN">
+          <content/>
+          <text-formats>
+            <text-format size="12" bold="false" bullet="false" color="15109653" align="center" begin-index="-1" italic="false" display="block" left-margin="0" font="Arial" letter-spacing="0" right-margin="0" leading="0" kerning="false" indent="0" end-index="-1" order="0" under-line="false" block-indent="0">
+              <url/>
+              <target/>
+            </text-format>
+          </text-formats>
+        </text>
+        <anchPntIDObjTwo>CustomGP-1376943741595</anchPntIDObjTwo>
+        <toIconSource>ArrowHead1</toIconSource>
+        <isVisible>false</isVisible>
+        <anchPntIDObjOne>CustomGP-1376943745146</anchPntIDObjOne>
+        <connection-def-id>Just a line</connection-def-id>
+        <anchor-points/>
+        <object-two-id>hkk4gy0m-ko46</object-two-id>
+        <isLocked>false</isLocked>
+        <anchorsCustomized>false</anchorsCustomized>
+      </connector>
+      <connector show-obj-two-img="false" end-point-one-y="420" zorder="35" model-type="CONNECTOR" show-obj-one-img="false" end-point-two-y="470" end-point-one-x="765" id="Connector-hkk4gy0m-ko135" end-point-two-x="535" bi-directional="false">
+        <connection-name/>
+        <fromIconSource/>
+        <ownerDiagID>hkk4gy0m1</ownerDiagID>
+        <object-one-id>hkk4gy0m-ko41</object-one-id>
+        <compatibleConnDefs>
+          <String>Just a line</String>
+        </compatibleConnDefs>
+        <connection-desc/>
+        <comments/>
+        <text-data-list>
+          <line-text isPrimary="true" position="" location="0.5" id="hkk4gy0m-tf84">
+            <text/>
+            <text-formats>
+              <text-format size="12" bold="false" bullet="false" color="0" align="center" begin-index="-1" italic="false" display="block" left-margin="0" font="Arial" letter-spacing="0" right-margin="0" leading="0" kerning="false" indent="0" end-index="-1" order="0" under-line="false" block-indent="0">
+                <url/>
+                <target/>
+              </text-format>
+            </text-formats>
+          </line-text>
+          <line-text isPrimary="true" position="" location="0.5" id="hkk4gy0m-tf84">
+            <text/>
+            <text-formats>
+              <text-format size="12" bold="false" bullet="false" color="0" align="center" begin-index="-1" italic="false" display="block" left-margin="0" font="Arial" letter-spacing="0" right-margin="0" leading="0" kerning="false" indent="0" end-index="-1" order="0" under-line="false" block-indent="0">
+                <url/>
+                <target/>
+              </text-format>
+            </text-formats>
+          </line-text>
+        </text-data-list>
+        <group-id/>
+        <drawStyle>0</drawStyle>
+        <style line-thickness="2" line-color="16760576" line-style="LINESTYLE_NAME_SOLID" alpha="NaN"/>
+        <text position="CONNECTOR_PATH_CENTER" wrapping="false" text-rotation="NaN">
+          <content/>
+          <text-formats>
+            <text-format size="12" bold="false" bullet="false" color="15109653" align="center" begin-index="-1" italic="false" display="block" left-margin="0" font="Arial" letter-spacing="0" right-margin="0" leading="0" kerning="false" indent="0" end-index="-1" order="0" under-line="false" block-indent="0">
+              <url/>
+              <target/>
+            </text-format>
+          </text-formats>
+        </text>
+        <anchPntIDObjTwo>CustomGP-1376946928934</anchPntIDObjTwo>
+        <toIconSource>ArrowHead1</toIconSource>
+        <isVisible>false</isVisible>
+        <anchPntIDObjOne>CustomGP-1376946923339</anchPntIDObjOne>
+        <connection-def-id>Just a line</connection-def-id>
+        <anchor-points>
+          <point index="0" y="470" x="765"/>
+        </anchor-points>
+        <object-two-id>hkk4gy0m-ko39</object-two-id>
+        <isLocked>false</isLocked>
+        <anchorsCustomized>false</anchorsCustomized>
+      </connector>
+      <connector show-obj-two-img="false" end-point-one-y="400" zorder="20" model-type="CONNECTOR" show-obj-one-img="false" end-point-two-y="450" end-point-one-x="339.90000035762785" id="Connector-hkk4gy0m-ko85" end-point-two-x="465" bi-directional="false">
+        <connection-name/>
+        <fromIconSource/>
+        <ownerDiagID>hkk4gy0m1</ownerDiagID>
+        <object-one-id>hkk4gy0m-ko49</object-one-id>
+        <compatibleConnDefs>
+          <String>Just a line</String>
+        </compatibleConnDefs>
+        <connection-desc/>
+        <comments/>
+        <text-data-list>
+          <line-text isPrimary="true" position="" location="0.5" id="hkk4gy0m-tf48">
+            <text/>
+            <text-formats>
+              <text-format size="12" bold="false" bullet="false" color="0" align="center" begin-index="-1" italic="false" display="block" left-margin="0" font="Arial" letter-spacing="0" right-margin="0" leading="0" kerning="false" indent="0" end-index="-1" order="0" under-line="false" block-indent="0">
+                <url/>
+                <target/>
+              </text-format>
+            </text-formats>
+          </line-text>
+          <line-text isPrimary="true" position="" location="0.5" id="hkk4gy0m-tf48">
+            <text/>
+            <text-formats>
+              <text-format size="12" bold="false" bullet="false" color="0" align="center" begin-index="-1" italic="false" display="block" left-margin="0" font="Arial" letter-spacing="0" right-margin="0" leading="0" kerning="false" indent="0" end-index="-1" order="0" under-line="false" block-indent="0">
+                <url/>
+                <target/>
+              </text-format>
+            </text-formats>
+          </line-text>
+          <line-text isPrimary="true" position="" location="0.5" id="hkk4gy0m-tf48">
+            <text/>
+            <text-formats>
+              <text-format size="12" bold="false" bullet="false" color="0" align="center" begin-index="-1" italic="false" display="block" left-margin="0" font="Arial" letter-spacing="0" right-margin="0" leading="0" kerning="false" indent="0" end-index="-1" order="0" under-line="false" block-indent="0">
+                <url/>
+                <target/>
+              </text-format>
+            </text-formats>
+          </line-text>
+        </text-data-list>
+        <group-id/>
+        <drawStyle>0</drawStyle>
+        <style line-thickness="2" line-color="16760576" line-style="LINESTYLE_NAME_SOLID" alpha="NaN"/>
+        <text position="CONNECTOR_PATH_CENTER" wrapping="false" text-rotation="NaN">
+          <content/>
+          <text-formats>
+            <text-format size="12" bold="false" bullet="false" color="15109653" align="center" begin-index="-1" italic="false" display="block" left-margin="0" font="Arial" letter-spacing="0" right-margin="0" leading="0" kerning="false" indent="0" end-index="-1" order="0" under-line="false" block-indent="0">
+              <url/>
+              <target/>
+            </text-format>
+          </text-formats>
+        </text>
+        <anchPntIDObjTwo>CustomGP-1376943822979</anchPntIDObjTwo>
+        <toIconSource>ArrowHead1</toIconSource>
+        <isVisible>false</isVisible>
+        <anchPntIDObjOne>CustomGP-1376943819148</anchPntIDObjOne>
+        <connection-def-id>Just a line</connection-def-id>
+        <anchor-points>
+          <point index="0" y="400" x="422.2777777777778"/>
+          <point index="1" y="450" x="422.2777777777778"/>
+        </anchor-points>
+        <object-two-id>hkk4gy0m-ko39</object-two-id>
+        <isLocked>false</isLocked>
+        <anchorsCustomized>true</anchorsCustomized>
+      </connector>
+      <connector show-obj-two-img="false" end-point-one-y="240.75" zorder="42" model-type="LINE" show-obj-one-img="false" end-point-two-y="271.9625" end-point-one-x="464.75" id="Connector-hkk4gy0m-ko150" end-point-two-x="500.125" bi-directional="false">
+        <connection-name/>
+        <fromIconSource/>
+        <ownerDiagID>hkk4gy0m1</ownerDiagID>
+        <object-one-id/>
+        <compatibleConnDefs/>
+        <connection-desc/>
+        <comments/>
+        <text-data-list>
+          <line-text isPrimary="true" position="" location="0.5" id="hkk4gy0m-tf93">
+            <text/>
+            <text-formats>
+              <text-format size="12" bold="false" bullet="false" color="0" align="center" begin-index="-1" italic="false" display="block" left-margin="0" font="Arial" letter-spacing="0" right-margin="0" leading="0" kerning="false" indent="0" end-index="-1" order="0" under-line="false" block-indent="0">
+                <url/>
+                <target/>
+              </text-format>
+            </text-formats>
+          </line-text>
+        </text-data-list>
+        <group-id>hkk4gy0m-ko153</group-id>
+        <drawStyle>1</drawStyle>
+        <style line-thickness="1" line-color="16777215" line-style="LINESTYLE_NAME_SOLID" alpha="NaN"/>
+        <text position="CONNECTOR_PATH_CENTER" wrapping="false" text-rotation="NaN">
+          <content/>
+          <text-formats>
+            <text-format size="12" bold="false" bullet="false" color="0" align="center" begin-index="-1" italic="false" display="block" left-margin="0" font="Arial" letter-spacing="0" right-margin="0" leading="0" kerning="false" indent="0" end-index="-1" order="0" under-line="false" block-indent="0">
+              <url/>
+              <target/>
+            </text-format>
+          </text-formats>
+        </text>
+        <anchPntIDObjTwo/>
+        <toIconSource/>
+        <isVisible>false</isVisible>
+        <anchPntIDObjOne/>
+        <connection-def-id/>
+        <anchor-points/>
+        <object-two-id/>
+        <isLocked>false</isLocked>
+        <anchorsCustomized>false</anchorsCustomized>
+      </connector>
+      <connector show-obj-two-img="false" end-point-one-y="335" zorder="22" model-type="CONNECTOR" show-obj-one-img="false" end-point-two-y="270" end-point-one-x="520" id="Connector-hkk4gy0m-ko99" end-point-two-x="520" bi-directional="false">
+        <connection-name/>
+        <fromIconSource/>
+        <ownerDiagID>hkk4gy0m1</ownerDiagID>
+        <object-one-id>hkk4gy0m-ko38</object-one-id>
+        <compatibleConnDefs>
+          <String>Just a line</String>
+        </compatibleConnDefs>
+        <connection-desc/>
+        <comments/>
+        <text-data-list>
+          <line-text isPrimary="true" position="" location="0.5" id="hkk4gy0m-tf59">
+            <text/>
+            <text-formats>
+              <text-format size="12" bold="false" bullet="false" color="0" align="center" begin-index="-1" italic="false" display="block" left-margin="0" font="Arial" letter-spacing="0" right-margin="0" leading="0" kerning="false" indent="0" end-index="-1" order="0" under-line="false" block-indent="0">
+                <url/>
+                <target/>
+              </text-format>
+            </text-formats>
+          </line-text>
+          <line-text isPrimary="true" position="" location="0.5" id="hkk4gy0m-tf59">
+            <text/>
+            <text-formats>
+              <text-format size="12" bold="false" bullet="false" color="0" align="center" begin-index="-1" italic="false" display="block" left-margin="0" font="Arial" letter-spacing="0" right-margin="0" leading="0" kerning="false" indent="0" end-index="-1" order="0" under-line="false" block-indent="0">
+                <url/>
+                <target/>
+              </text-format>
+            </text-formats>
+          </line-text>
+          <line-text isPrimary="true" position="" location="0.5" id="hkk4gy0m-tf59">
+            <text/>
+            <text-formats>
+              <text-format size="12" bold="false" bullet="false" color="0" align="center" begin-index="-1" italic="false" display="block" left-margin="0" font="Arial" letter-spacing="0" right-margin="0" leading="0" kerning="false" indent="0" end-index="-1" order="0" under-line="false" block-indent="0">
+                <url/>
+                <target/>
+              </text-format>
+            </text-formats>
+          </line-text>
+        </text-data-list>
+        <group-id/>
+        <drawStyle>0</drawStyle>
+        <style line-thickness="2" line-color="3447003" line-style="" alpha="NaN"/>
+        <text position="CONNECTOR_PATH_CENTER" wrapping="false" text-rotation="NaN">
+          <content/>
+          <text-formats>
+            <text-format size="12" bold="false" bullet="false" color="0" align="center" begin-index="-1" italic="false" display="block" left-margin="0" font="Arial" letter-spacing="0" right-margin="0" leading="0" kerning="false" indent="0" end-index="-1" order="0" under-line="false" block-indent="0">
+              <url/>
+              <target/>
+            </text-format>
+          </text-formats>
+        </text>
+        <anchPntIDObjTwo>CustomGP-1376944355308</anchPntIDObjTwo>
+        <toIconSource>ArrowHead1</toIconSource>
+        <isVisible>false</isVisible>
+        <anchPntIDObjOne>CustomGP-1376944359911</anchPntIDObjOne>
+        <connection-def-id>Just a line</connection-def-id>
+        <anchor-points/>
+        <object-two-id>hkk4gy0m-ko37</object-two-id>
+        <isLocked>false</isLocked>
+        <anchorsCustomized>false</anchorsCustomized>
+      </connector>
+      <connector show-obj-two-img="false" end-point-one-y="370" zorder="25" model-type="CONNECTOR" show-obj-one-img="false" end-point-two-y="430" end-point-one-x="520" id="Connector-hkk4gy0m-ko101" end-point-two-x="520" bi-directional="false">
+        <connection-name/>
+        <fromIconSource/>
+        <ownerDiagID>hkk4gy0m1</ownerDiagID>
+        <object-one-id>hkk4gy0m-ko38</object-one-id>
+        <compatibleConnDefs>
+          <String>Just a line</String>
+        </compatibleConnDefs>
+        <connection-desc/>
+        <comments/>
+        <text-data-list>
+          <line-text isPrimary="true" position="" location="0.5" id="hkk4gy0m-tf64">
+            <text/>
+            <text-formats>
+              <text-format size="12" bold="false" bullet="false" color="0" align="center" begin-index="-1" italic="false" display="block" left-margin="0" font="Arial" letter-spacing="0" right-margin="0" leading="0" kerning="false" indent="0" end-index="-1" order="0" under-line="false" block-indent="0">
+                <url/>
+                <target/>
+              </text-format>
+            </text-formats>
+          </line-text>
+          <line-text isPrimary="true" position="" location="0.5" id="hkk4gy0m-tf64">
+            <text/>
+            <text-formats>
+              <text-format size="12" bold="false" bullet="false" color="0" align="center" begin-index="-1" italic="false" display="block" left-margin="0" font="Arial" letter-spacing="0" right-margin="0" leading="0" kerning="false" indent="0" end-index="-1" order="0" under-line="false" block-indent="0">
+                <url/>
+                <target/>
+              </text-format>
+            </text-formats>
+          </line-text>
+          <line-text isPrimary="true" position="" location="0.5" id="hkk4gy0m-tf64">
+            <text/>
+            <text-formats>
+              <text-format size="12" bold="false" bullet="false" color="0" align="center" begin-index="-1" italic="false" display="block" left-margin="0" font="Arial" letter-spacing="0" right-margin="0" leading="0" kerning="false" indent="0" end-index="-1" order="0" under-line="false" block-indent="0">
+                <url/>
+                <target/>
+              </text-format>
+            </text-formats>
+          </line-text>
+        </text-data-list>
+        <group-id/>
+        <drawStyle>0</drawStyle>
+        <style line-thickness="2" line-color="16760576" line-style="LINESTYLE_NAME_SOLID" alpha="NaN"/>
+        <text position="CONNECTOR_PATH_CENTER" wrapping="false" text-rotation="NaN">
+          <content/>
+          <text-formats>
+            <text-format size="12" bold="false" bullet="false" color="15109653" align="center" begin-index="-1" italic="false" display="block" left-margin="0" font="Arial" letter-spacing="0" right-margin="0" leading="0" kerning="false" indent="0" end-index="-1" order="0" under-line="false" block-indent="0">
+              <url/>
+              <target/>
+            </text-format>
+          </text-formats>
+        </text>
+        <anchPntIDObjTwo>CustomGP-1376944445660</anchPntIDObjTwo>
+        <toIconSource>ArrowHead1</toIconSource>
+        <isVisible>false</isVisible>
+        <anchPntIDObjOne>CustomGP-1376944449852</anchPntIDObjOne>
+        <connection-def-id>Just a line</connection-def-id>
+        <anchor-points/>
+        <object-two-id>hkk4gy0m-ko39</object-two-id>
+        <isLocked>false</isLocked>
+        <anchorsCustomized>false</anchorsCustomized>
+      </connector>
+      <connector show-obj-two-img="false" end-point-one-y="430" zorder="23" model-type="CONNECTOR" show-obj-one-img="false" end-point-two-y="370" end-point-one-x="480" id="Connector-hkk4gy0m-ko100" end-point-two-x="480" bi-directional="false">
+        <connection-name/>
+        <fromIconSource/>
+        <ownerDiagID>hkk4gy0m1</ownerDiagID>
+        <object-one-id>hkk4gy0m-ko39</object-one-id>
+        <compatibleConnDefs>
+          <String>Just a line</String>
+        </compatibleConnDefs>
+        <connection-desc/>
+        <comments/>
+        <text-data-list>
+          <line-text isPrimary="true" position="" location="0.5" id="hkk4gy0m-tf62">
+            <text/>
+            <text-formats>
+              <text-format size="12" bold="false" bullet="false" color="0" align="center" begin-index="-1" italic="false" display="block" left-margin="0" font="Arial" letter-spacing="0" right-margin="0" leading="0" kerning="false" indent="0" end-index="-1" order="0" under-line="false" block-indent="0">
+                <url/>
+                <target/>
+              </text-format>
+            </text-formats>
+          </line-text>
+          <line-text isPrimary="true" position="" location="0.5" id="hkk4gy0m-tf62">
+            <text/>
+            <text-formats>
+              <text-format size="12" bold="false" bullet="false" color="0" align="center" begin-index="-1" italic="false" display="block" left-margin="0" font="Arial" letter-spacing="0" right-margin="0" leading="0" kerning="false" indent="0" end-index="-1" order="0" under-line="false" block-indent="0">
+                <url/>
+                <target/>
+              </text-format>
+            </text-formats>
+          </line-text>
+        </text-data-list>
+        <group-id/>
+        <drawStyle>0</drawStyle>
+        <style line-thickness="2" line-color="16760576" line-style="LINESTYLE_NAME_SOLID" alpha="NaN"/>
+        <text position="CONNECTOR_PATH_CENTER" wrapping="false" text-rotation="NaN">
+          <content/>
+          <text-formats>
+            <text-format size="12" bold="false" bullet="false" color="15109653" align="center" begin-index="-1" italic="false" display="block" left-margin="0" font="Arial" letter-spacing="0" right-margin="0" leading="0" kerning="false" indent="0" end-index="-1" order="0" under-line="false" block-indent="0">
+              <url/>
+              <target/>
+            </text-format>
+          </text-formats>
+        </text>
+        <anchPntIDObjTwo>CustomGP-1376944422343</anchPntIDObjTwo>
+        <toIconSource>ArrowHead1</toIconSource>
+        <isVisible>false</isVisible>
+        <anchPntIDObjOne>CustomGP-1376946686340</anchPntIDObjOne>
+        <connection-def-id>Just a line</connection-def-id>
+        <anchor-points/>
+        <object-two-id>hkk4gy0m-ko38</object-two-id>
+        <isLocked>false</isLocked>
+        <anchorsCustomized>false</anchorsCustomized>
+      </connector>
+      <connector show-obj-two-img="false" end-point-one-y="470" zorder="19" model-type="CONNECTOR" show-obj-one-img="false" end-point-two-y="415" end-point-one-x="465" id="Connector-hkk4gy0m-ko86" end-point-two-x="339.90000035762785" bi-directional="false">
+        <connection-name/>
+        <fromIconSource/>
+        <ownerDiagID>hkk4gy0m1</ownerDiagID>
+        <object-one-id>hkk4gy0m-ko39</object-one-id>
+        <compatibleConnDefs>
+          <String>Just a line</String>
+        </compatibleConnDefs>
+        <connection-desc/>
+        <comments/>
+        <text-data-list>
+          <line-text isPrimary="true" position="" location="0.5" id="hkk4gy0m-tf49">
+            <text/>
+            <text-formats>
+              <text-format size="12" bold="false" bullet="false" color="0" align="center" begin-index="-1" italic="false" display="block" left-margin="0" font="Arial" letter-spacing="0" right-margin="0" leading="0" kerning="false" indent="0" end-index="-1" order="0" under-line="false" block-indent="0">
+                <url/>
+                <target/>
+              </text-format>
+            </text-formats>
+          </line-text>
+          <line-text isPrimary="true" position="" location="0.5" id="hkk4gy0m-tf49">
+            <text/>
+            <text-formats>
+              <text-format size="12" bold="false" bullet="false" color="0" align="center" begin-index="-1" italic="false" display="block" left-margin="0" font="Arial" letter-spacing="0" right-margin="0" leading="0" kerning="false" indent="0" end-index="-1" order="0" under-line="false" block-indent="0">
+                <url/>
+                <target/>
+              </text-format>
+            </text-formats>
+          </line-text>
+          <line-text isPrimary="true" position="" location="0.5" id="hkk4gy0m-tf49">
+            <text/>
+            <text-formats>
+              <text-format size="12" bold="false" bullet="false" color="0" align="center" begin-index="-1" italic="false" display="block" left-margin="0" font="Arial" letter-spacing="0" right-margin="0" leading="0" kerning="false" indent="0" end-index="-1" order="0" under-line="false" block-indent="0">
+                <url/>
+                <target/>
+              </text-format>
+            </text-formats>
+          </line-text>
+        </text-data-list>
+        <group-id/>
+        <drawStyle>0</drawStyle>
+        <style line-thickness="2" line-color="16760576" line-style="LINESTYLE_NAME_SOLID" alpha="NaN"/>
+        <text position="CONNECTOR_PATH_CENTER" wrapping="false" text-rotation="NaN">
+          <content/>
+          <text-formats>
+            <text-format size="12" bold="false" bullet="false" color="15109653" align="center" begin-index="-1" italic="false" display="block" left-margin="0" font="Arial" letter-spacing="0" right-margin="0" leading="0" kerning="false" indent="0" end-index="-1" order="0" under-line="false" block-indent="0">
+              <url/>
+              <target/>
+            </text-format>
+          </text-formats>
+        </text>
+        <anchPntIDObjTwo>CustomGP-1376943811595</anchPntIDObjTwo>
+        <toIconSource>ArrowHead1</toIconSource>
+        <isVisible>false</isVisible>
+        <anchPntIDObjOne>CustomGP-1376943853423</anchPntIDObjOne>
+        <connection-def-id>Just a line</connection-def-id>
+        <anchor-points>
+          <point index="0" y="470" x="402.9500001788139"/>
+          <point index="1" y="415" x="402.9500001788139"/>
+        </anchor-points>
+        <object-two-id>hkk4gy0m-ko49</object-two-id>
+        <isLocked>false</isLocked>
+        <anchorsCustomized>false</anchorsCustomized>
+      </connector>
+      <connector show-obj-two-img="false" end-point-one-y="300" zorder="33" model-type="CONNECTOR" show-obj-one-img="false" end-point-two-y="255" end-point-one-x="685" id="Connector-hkk4gy0m-ko133" end-point-two-x="535" bi-directional="false">
+        <connection-name/>
+        <fromIconSource/>
+        <ownerDiagID>hkk4gy0m1</ownerDiagID>
+        <object-one-id>hkk4gy0m-ko41</object-one-id>
+        <compatibleConnDefs>
+          <String>Just a line</String>
+        </compatibleConnDefs>
+        <connection-desc/>
+        <comments/>
+        <text-data-list>
+          <line-text isPrimary="true" position="" location="0.5" id="hkk4gy0m-tf80">
+            <text/>
+            <text-formats>
+              <text-format size="12" bold="false" bullet="false" color="0" align="center" begin-index="-1" italic="false" display="block" left-margin="0" font="Arial" letter-spacing="0" right-margin="0" leading="0" kerning="false" indent="0" end-index="-1" order="0" under-line="false" block-indent="0">
+                <url/>
+                <target/>
+              </text-format>
+            </text-formats>
+          </line-text>
+          <line-text isPrimary="true" position="" location="0.5" id="hkk4gy0m-tf80">
+            <text/>
+            <text-formats>
+              <text-format size="12" bold="false" bullet="false" color="0" align="center" begin-index="-1" italic="false" display="block" left-margin="0" font="Arial" letter-spacing="0" right-margin="0" leading="0" kerning="false" indent="0" end-index="-1" order="0" under-line="false" block-indent="0">
+                <url/>
+                <target/>
+              </text-format>
+            </text-formats>
+          </line-text>
+        </text-data-list>
+        <group-id/>
+        <drawStyle>0</drawStyle>
+        <style line-thickness="2" line-color="3447003" line-style="" alpha="NaN"/>
+        <text position="CONNECTOR_PATH_CENTER" wrapping="false" text-rotation="NaN">
+          <content/>
+          <text-formats>
+            <text-format size="12" bold="false" bullet="false" color="0" align="center" begin-index="-1" italic="false" display="block" left-margin="0" font="Arial" letter-spacing="0" right-margin="0" leading="0" kerning="false" indent="0" end-index="-1" order="0" under-line="false" block-indent="0">
+              <url/>
+              <target/>
+            </text-format>
+          </text-formats>
+        </text>
+        <anchPntIDObjTwo>CustomGP-1376946824480</anchPntIDObjTwo>
+        <toIconSource>ArrowHead1</toIconSource>
+        <isVisible>false</isVisible>
+        <anchPntIDObjOne>CustomGP-1376946820590</anchPntIDObjOne>
+        <connection-def-id>Just a line</connection-def-id>
+        <anchor-points>
+          <point index="0" y="255" x="685"/>
+        </anchor-points>
+        <object-two-id>hkk4gy0m-ko37</object-two-id>
+        <isLocked>false</isLocked>
+        <anchorsCustomized>false</anchorsCustomized>
+      </connector>
+      <connector show-obj-two-img="false" end-point-one-y="345" zorder="11" model-type="CONNECTOR" show-obj-one-img="false" end-point-two-y="345" end-point-one-x="160" id="hkk4gy0m-ko40" end-point-two-x="289.90000035762785" bi-directional="false">
+        <connection-name/>
+        <fromIconSource>ArrowHead1</fromIconSource>
+        <ownerDiagID>hkk4gy0m1</ownerDiagID>
+        <object-one-id>hkk4gy0m-ko46</object-one-id>
+        <compatibleConnDefs>
+          <String>Just a line</String>
+        </compatibleConnDefs>
+        <connection-desc/>
+        <comments/>
+        <text-data-list>
+          <line-text isPrimary="true" position="" location="0.5" id="hkbzvp8y-tf27">
+            <text/>
+            <text-formats>
+              <text-format size="12" bold="false" bullet="false" color="0" align="center" begin-index="-1" italic="false" display="block" left-margin="0" font="Arial" letter-spacing="0" right-margin="0" leading="0" kerning="false" indent="0" end-index="-1" order="0" under-line="false" block-indent="0">
+                <url/>
+                <target/>
+              </text-format>
+            </text-formats>
+          </line-text>
+          <line-text isPrimary="true" position="" location="0.5" id="hkbzvp8y-tf27">
+            <text/>
+            <text-formats>
+              <text-format size="12" bold="false" bullet="false" color="0" align="center" begin-index="-1" italic="false" display="block" left-margin="0" font="Arial" letter-spacing="0" right-margin="0" leading="0" kerning="false" indent="0" end-index="-1" order="0" under-line="false" block-indent="0">
+                <url/>
+                <target/>
+              </text-format>
+            </text-formats>
+          </line-text>
+          <line-text isPrimary="true" position="" location="0.5" id="hkbzvp8y-tf27">
+            <text/>
+            <text-formats>
+              <text-format size="12" bold="false" bullet="false" color="0" align="center" begin-index="-1" italic="false" display="block" left-margin="0" font="Arial" letter-spacing="0" right-margin="0" leading="0" kerning="false" indent="0" end-index="-1" order="0" under-line="false" block-indent="0">
+                <url/>
+                <target/>
+              </text-format>
+            </text-formats>
+          </line-text>
+          <line-text isPrimary="true" position="" location="0.5" id="hkbzvp8y-tf27">
+            <text/>
+            <text-formats>
+              <text-format size="12" bold="false" bullet="false" color="0" align="center" begin-index="-1" italic="false" display="block" left-margin="0" font="Arial" letter-spacing="0" right-margin="0" leading="0" kerning="false" indent="0" end-index="-1" order="0" under-line="false" block-indent="0">
+                <url/>
+                <target/>
+              </text-format>
+            </text-formats>
+          </line-text>
+          <line-text isPrimary="true" position="" location="0.5" id="hkbzvp8y-tf27">
+            <text/>
+            <text-formats>
+              <text-format size="12" bold="false" bullet="false" color="0" align="center" begin-index="-1" italic="false" display="block" left-margin="0" font="Arial" letter-spacing="0" right-margin="0" leading="0" kerning="false" indent="0" end-index="-1" order="0" under-line="false" block-indent="0">
+                <url/>
+                <target/>
+              </text-format>
+            </text-formats>
+          </line-text>
+          <line-text isPrimary="true" position="" location="0.5" id="hkbzvp8y-tf27">
+            <text/>
+            <text-formats>
+              <text-format size="12" bold="false" bullet="false" color="0" align="center" begin-index="-1" italic="false" display="block" left-margin="0" font="Arial" letter-spacing="0" right-margin="0" leading="0" kerning="false" indent="0" end-index="-1" order="0" under-line="false" block-indent="0">
+                <url/>
+                <target/>
+              </text-format>
+            </text-formats>
+          </line-text>
+        </text-data-list>
+        <group-id/>
+        <drawStyle>0</drawStyle>
+        <style line-thickness="2" line-color="3642589" line-style="" alpha="NaN"/>
+        <text position="CONNECTOR_PATH_CENTER" wrapping="false" text-rotation="NaN">
+          <content/>
+          <text-formats>
+            <text-format size="12" bold="false" bullet="false" color="0" align="center" begin-index="-1" italic="false" display="block" left-margin="0" font="Arial" letter-spacing="0" right-margin="0" leading="0" kerning="false" indent="0" end-index="-1" order="0" under-line="false" block-indent="0">
+              <url/>
+              <target/>
+            </text-format>
+          </text-formats>
+        </text>
+        <anchPntIDObjTwo>flowPort_3</anchPntIDObjTwo>
+        <toIconSource/>
+        <isVisible>false</isVisible>
+        <anchPntIDObjOne>CustomGP-1376455103895</anchPntIDObjOne>
+        <connection-def-id>Just a line</connection-def-id>
+        <anchor-points/>
+        <object-two-id>hkk4gy0m-ko49</object-two-id>
+        <isLocked>false</isLocked>
+        <anchorsCustomized>false</anchorsCustomized>
+      </connector>
+      <connector show-obj-two-img="false" end-point-one-y="430.625" zorder="41" model-type="LINE" show-obj-one-img="false" end-point-two-y="461.625" end-point-one-x="500.75" id="Connector-hkk4gy0m-ko149" end-point-two-x="534" bi-directional="false">
+        <connection-name/>
+        <fromIconSource/>
+        <ownerDiagID>hkk4gy0m1</ownerDiagID>
+        <object-one-id/>
+        <compatibleConnDefs/>
+        <connection-desc/>
+        <comments/>
+        <text-data-list>
+          <line-text isPrimary="true" position="" location="0.5" id="hkk4gy0m-tf92">
+            <text/>
+            <text-formats>
+              <text-format size="12" bold="false" bullet="false" color="0" align="center" begin-index="-1" italic="false" display="block" left-margin="0" font="Arial" letter-spacing="0" right-margin="0" leading="0" kerning="false" indent="0" end-index="-1" order="0" under-line="false" block-indent="0">
+                <url/>
+                <target/>
+              </text-format>
+            </text-formats>
+          </line-text>
+        </text-data-list>
+        <group-id>hkk4gy0m-ko152</group-id>
+        <drawStyle>1</drawStyle>
+        <style line-thickness="1" line-color="16777215" line-style="LINESTYLE_NAME_SOLID" alpha="NaN"/>
+        <text position="CONNECTOR_PATH_CENTER" wrapping="false" text-rotation="NaN">
+          <content/>
+          <text-formats>
+            <text-format size="12" bold="false" bullet="false" color="0" align="center" begin-index="-1" italic="false" display="block" left-margin="0" font="Arial" letter-spacing="0" right-margin="0" leading="0" kerning="false" indent="0" end-index="-1" order="0" under-line="false" block-indent="0">
+              <url/>
+              <target/>
+            </text-format>
+          </text-formats>
+        </text>
+        <anchPntIDObjTwo/>
+        <toIconSource/>
+        <isVisible>false</isVisible>
+        <anchPntIDObjOne/>
+        <connection-def-id/>
+        <anchor-points/>
+        <object-two-id/>
+        <isLocked>false</isLocked>
+        <anchorsCustomized>false</anchorsCustomized>
+      </connector>
+      <connector show-obj-two-img="false" end-point-one-y="400" zorder="15" model-type="CONNECTOR" show-obj-one-img="false" end-point-two-y="400" end-point-one-x="160" id="Connector-hkk4gy0m-ko79" end-point-two-x="289.90000035762785" bi-directional="false">
+        <connection-name/>
+        <fromIconSource/>
+        <ownerDiagID>hkk4gy0m1</ownerDiagID>
+        <object-one-id>hkk4gy0m-ko46</object-one-id>
+        <compatibleConnDefs>
+          <String>Just a line</String>
+        </compatibleConnDefs>
+        <connection-desc/>
+        <comments/>
+        <text-data-list>
+          <line-text isPrimary="true" position="" location="0.5" id="hkk4gy0m-tf44">
+            <text/>
+            <text-formats>
+              <text-format size="12" bold="false" bullet="false" color="0" align="center" begin-index="-1" italic="false" display="block" left-margin="0" font="Arial" letter-spacing="0" right-margin="0" leading="0" kerning="false" indent="0" end-index="-1" order="0" under-line="false" block-indent="0">
+                <url/>
+                <target/>
+              </text-format>
+            </text-formats>
+          </line-text>
+          <line-text isPrimary="true" position="" location="0.5" id="hkk4gy0m-tf44">
+            <text/>
+            <text-formats>
+              <text-format size="12" bold="false" bullet="false" color="0" align="center" begin-index="-1" italic="false" display="block" left-margin="0" font="Arial" letter-spacing="0" right-margin="0" leading="0" kerning="false" indent="0" end-index="-1" order="0" under-line="false" block-indent="0">
+                <url/>
+                <target/>
+              </text-format>
+            </text-formats>
+          </line-text>
+          <line-text isPrimary="true" position="" location="0.5" id="hkk4gy0m-tf44">
+            <text/>
+            <text-formats>
+              <text-format size="12" bold="false" bullet="false" color="0" align="center" begin-index="-1" italic="false" display="block" left-margin="0" font="Arial" letter-spacing="0" right-margin="0" leading="0" kerning="false" indent="0" end-index="-1" order="0" under-line="false" block-indent="0">
+                <url/>
+                <target/>
+              </text-format>
+            </text-formats>
+          </line-text>
+        </text-data-list>
+        <group-id/>
+        <drawStyle>0</drawStyle>
+        <style line-thickness="2" line-color="16760576" line-style="LINESTYLE_NAME_SOLID" alpha="NaN"/>
+        <text position="CONNECTOR_PATH_CENTER" wrapping="false" text-rotation="NaN">
+          <content/>
+          <text-formats>
+            <text-format size="12" bold="false" bullet="false" color="15109653" align="center" begin-index="-1" italic="false" display="block" left-margin="0" font="Arial" letter-spacing="0" right-margin="0" leading="0" kerning="false" indent="0" end-index="-1" order="0" under-line="false" block-indent="0">
+              <url/>
+              <target/>
+            </text-format>
+          </text-formats>
+        </text>
+        <anchPntIDObjTwo>CustomGP-1376943729512</anchPntIDObjTwo>
+        <toIconSource>ArrowHead1</toIconSource>
+        <isVisible>false</isVisible>
+        <anchPntIDObjOne>CustomGP-1376943726136</anchPntIDObjOne>
+        <connection-def-id>Just a line</connection-def-id>
+        <anchor-points/>
+        <object-two-id>hkk4gy0m-ko49</object-two-id>
+        <isLocked>false</isLocked>
+        <anchorsCustomized>false</anchorsCustomized>
+      </connector>
+      <connector show-obj-two-img="false" end-point-one-y="330" zorder="6" model-type="CONNECTOR" show-obj-one-img="false" end-point-two-y="230" end-point-one-x="339.90000035762785" id="hkk4gy0m-ko30" end-point-two-x="465" bi-directional="false">
+        <connection-name/>
+        <fromIconSource/>
+        <ownerDiagID>hkk4gy0m1</ownerDiagID>
+        <object-one-id>hkk4gy0m-ko49</object-one-id>
+        <compatibleConnDefs>
+          <String>Just a line</String>
+        </compatibleConnDefs>
+        <connection-desc/>
+        <comments/>
+        <text-data-list>
+          <line-text isPrimary="true" position="" location="0.5" id="hkbzvp8y-tf15">
+            <text/>
+            <text-formats>
+              <text-format size="12" bold="false" bullet="false" color="0" align="center" begin-index="-1" italic="false" display="block" left-margin="0" font="Arial" letter-spacing="0" right-margin="0" leading="0" kerning="false" indent="0" end-index="-1" order="0" under-line="false" block-indent="0">
+                <url/>
+                <target/>
+              </text-format>
+            </text-formats>
+          </line-text>
+          <line-text isPrimary="true" position="" location="0.5" id="hkbzvp8y-tf15">
+            <text/>
+            <text-formats>
+              <text-format size="12" bold="false" bullet="false" color="0" align="center" begin-index="-1" italic="false" display="block" left-margin="0" font="Arial" letter-spacing="0" right-margin="0" leading="0" kerning="false" indent="0" end-index="-1" order="0" under-line="false" block-indent="0">
+                <url/>
+                <target/>
+              </text-format>
+            </text-formats>
+          </line-text>
+          <line-text isPrimary="true" position="" location="0.5" id="hkbzvp8y-tf15">
+            <text/>
+            <text-formats>
+              <text-format size="12" bold="false" bullet="false" color="0" align="center" begin-index="-1" italic="false" display="block" left-margin="0" font="Arial" letter-spacing="0" right-margin="0" leading="0" kerning="false" indent="0" end-index="-1" order="0" under-line="false" block-indent="0">
+                <url/>
+                <target/>
+              </text-format>
+            </text-formats>
+          </line-text>
+          <line-text isPrimary="true" position="" location="0.5" id="hkbzvp8y-tf15">
+            <text/>
+            <text-formats>
+              <text-format size="12" bold="false" bullet="false" color="0" align="center" begin-index="-1" italic="false" display="block" left-margin="0" font="Arial" letter-spacing="0" right-margin="0" leading="0" kerning="false" indent="0" end-index="-1" order="0" under-line="false" block-indent="0">
+                <url/>
+                <target/>
+              </text-format>
+            </text-formats>
+          </line-text>
+          <line-text isPrimary="true" position="" location="0.5" id="hkbzvp8y-tf15">
+            <text/>
+            <text-formats>
+              <text-format size="12" bold="false" bullet="false" color="0" align="center" begin-index="-1" italic="false" display="block" left-margin="0" font="Arial" letter-spacing="0" right-margin="0" leading="0" kerning="false" indent="0" end-index="-1" order="0" under-line="false" block-indent="0">
+                <url/>
+                <target/>
+              </text-format>
+            </text-formats>
+          </line-text>
+          <line-text isPrimary="true" position="" location="0.5" id="hkbzvp8y-tf15">
+            <text/>
+            <text-formats>
+              <text-format size="12" bold="false" bullet="false" color="0" align="center" begin-index="-1" italic="false" display="block" left-margin="0" font="Arial" letter-spacing="0" right-margin="0" leading="0" kerning="false" indent="0" end-index="-1" order="0" under-line="false" block-indent="0">
+                <url/>
+                <target/>
+              </text-format>
+            </text-formats>
+          </line-text>
+        </text-data-list>
+        <group-id/>
+        <drawStyle>0</drawStyle>
+        <style line-thickness="2" line-color="3447003" line-style="LINESTYLE_NAME_SOLID" alpha="NaN"/>
+        <text position="CONNECTOR_PATH_CENTER" wrapping="false" text-rotation="NaN">
+          <content/>
+          <text-formats>
+            <text-format size="12" bold="false" bullet="false" color="16777215" align="center" begin-index="-1" italic="false" display="block" left-margin="0" font="Arial" letter-spacing="0" right-margin="0" leading="0" kerning="false" indent="0" end-index="-1" order="0" under-line="false" block-indent="0">
+              <url/>
+              <target/>
+            </text-format>
+          </text-formats>
+        </text>
+        <anchPntIDObjTwo>CustomGP-1376943958713</anchPntIDObjTwo>
+        <toIconSource>ArrowHead1</toIconSource>
+        <isVisible>false</isVisible>
+        <anchPntIDObjOne>CustomGP-1376944021479</anchPntIDObjOne>
+        <connection-def-id>Just a line</connection-def-id>
+        <anchor-points>
+          <point index="0" y="330" x="392.2777777777778"/>
+          <point index="1" y="230" x="392.2777777777778"/>
+        </anchor-points>
+        <object-two-id>hkk4gy0m-ko37</object-two-id>
+        <isLocked>false</isLocked>
+        <anchorsCustomized>true</anchorsCustomized>
+      </connector>
+      <connector show-obj-two-img="false" end-point-one-y="272.1" zorder="43" model-type="LINE" show-obj-one-img="false" end-point-two-y="239.45" end-point-one-x="500.875" id="Connector-hkk4gy0m-ko151" end-point-two-x="534.875" bi-directional="false">
+        <connection-name/>
+        <fromIconSource/>
+        <ownerDiagID>hkk4gy0m1</ownerDiagID>
+        <object-one-id/>
+        <compatibleConnDefs/>
+        <connection-desc/>
+        <comments/>
+        <text-data-list>
+          <line-text isPrimary="true" position="" location="0.5" id="hkk4gy0m-tf94">
+            <text/>
+            <text-formats>
+              <text-format size="12" bold="false" bullet="false" color="0" align="center" begin-index="-1" italic="false" display="block" left-margin="0" font="Arial" letter-spacing="0" right-margin="0" leading="0" kerning="false" indent="0" end-index="-1" order="0" under-line="false" block-indent="0">
+                <url/>
+                <target/>
+              </text-format>
+            </text-formats>
+          </line-text>
+        </text-data-list>
+        <group-id>hkk4gy0m-ko153</group-id>
+        <drawStyle>1</drawStyle>
+        <style line-thickness="1" line-color="16777215" line-style="LINESTYLE_NAME_SOLID" alpha="NaN"/>
+        <text position="CONNECTOR_PATH_CENTER" wrapping="false" text-rotation="NaN">
+          <content/>
+          <text-formats>
+            <text-format size="12" bold="false" bullet="false" color="0" align="center" begin-index="-1" italic="false" display="block" left-margin="0" font="Arial" letter-spacing="0" right-margin="0" leading="0" kerning="false" indent="0" end-index="-1" order="0" under-line="false" block-indent="0">
+              <url/>
+              <target/>
+            </text-format>
+          </text-formats>
+        </text>
+        <anchPntIDObjTwo/>
+        <toIconSource/>
+        <isVisible>false</isVisible>
+        <anchPntIDObjOne/>
+        <connection-def-id/>
+        <anchor-points/>
+        <object-two-id/>
+        <isLocked>false</isLocked>
+        <anchorsCustomized>false</anchorsCustomized>
+      </connector>
+      <connector show-obj-two-img="false" end-point-one-y="255" zorder="7" model-type="CONNECTOR" show-obj-one-img="false" end-point-two-y="345" end-point-one-x="465" id="hkk4gy0m-ko44" end-point-two-x="339.90000035762785" bi-directional="false">
+        <connection-name/>
+        <fromIconSource/>
+        <ownerDiagID>hkk4gy0m1</ownerDiagID>
+        <object-one-id>hkk4gy0m-ko37</object-one-id>
+        <compatibleConnDefs>
+          <String>Just a line</String>
+        </compatibleConnDefs>
+        <connection-desc/>
+        <comments/>
+        <text-data-list>
+          <line-text isPrimary="true" position="" location="0.5" id="hkbzvp8y-tf17">
+            <text/>
+            <text-formats>
+              <text-format size="12" bold="false" bullet="false" color="0" align="center" begin-index="-1" italic="false" display="block" left-margin="0" font="Arial" letter-spacing="0" right-margin="0" leading="0" kerning="false" indent="0" end-index="-1" order="0" under-line="false" block-indent="0">
+                <url/>
+                <target/>
+              </text-format>
+            </text-formats>
+          </line-text>
+          <line-text isPrimary="true" position="" location="0.5" id="hkbzvp8y-tf17">
+            <text/>
+            <text-formats>
+              <text-format size="12" bold="false" bullet="false" color="0" align="center" begin-index="-1" italic="false" display="block" left-margin="0" font="Arial" letter-spacing="0" right-margin="0" leading="0" kerning="false" indent="0" end-index="-1" order="0" under-line="false" block-indent="0">
+                <url/>
+                <target/>
+              </text-format>
+            </text-formats>
+          </line-text>
+          <line-text isPrimary="true" position="" location="0.5" id="hkbzvp8y-tf17">
+            <text/>
+            <text-formats>
+              <text-format size="12" bold="false" bullet="false" color="0" align="center" begin-index="-1" italic="false" display="block" left-margin="0" font="Arial" letter-spacing="0" right-margin="0" leading="0" kerning="false" indent="0" end-index="-1" order="0" under-line="false" block-indent="0">
+                <url/>
+                <target/>
+              </text-format>
+            </text-formats>
+          </line-text>
+          <line-text isPrimary="true" position="" location="0.5" id="hkbzvp8y-tf17">
+            <text/>
+            <text-formats>
+              <text-format size="12" bold="false" bullet="false" color="0" align="center" begin-index="-1" italic="false" display="block" left-margin="0" font="Arial" letter-spacing="0" right-margin="0" leading="0" kerning="false" indent="0" end-index="-1" order="0" under-line="false" block-indent="0">
+                <url/>
+                <target/>
+              </text-format>
+            </text-formats>
+          </line-text>
+          <line-text isPrimary="true" position="" location="0.5" id="hkbzvp8y-tf17">
+            <text/>
+            <text-formats>
+              <text-format size="12" bold="false" bullet="false" color="0" align="center" begin-index="-1" italic="false" display="block" left-margin="0" font="Arial" letter-spacing="0" right-margin="0" leading="0" kerning="false" indent="0" end-index="-1" order="0" under-line="false" block-indent="0">
+                <url/>
+                <target/>
+              </text-format>
+            </text-formats>
+          </line-text>
+          <line-text isPrimary="true" position="" location="0.5" id="hkbzvp8y-tf17">
+            <text/>
+            <text-formats>
+              <text-format size="12" bold="false" bullet="false" color="0" align="center" begin-index="-1" italic="false" display="block" left-margin="0" font="Arial" letter-spacing="0" right-margin="0" leading="0" kerning="false" indent="0" end-index="-1" order="0" under-line="false" block-indent="0">
+                <url/>
+                <target/>
+              </text-format>
+            </text-formats>
+          </line-text>
+        </text-data-list>
+        <group-id/>
+        <drawStyle>0</drawStyle>
+        <style line-thickness="2" line-color="3447003" line-style="LINESTYLE_NAME_SOLID" alpha="NaN"/>
+        <text position="CONNECTOR_PATH_CENTER" wrapping="false" text-rotation="NaN">
+          <content/>
+          <text-formats>
+            <text-format size="12" bold="false" bullet="false" color="16777215" align="center" begin-index="-1" italic="false" display="block" left-margin="0" font="Arial" letter-spacing="0" right-margin="0" leading="0" kerning="false" indent="0" end-index="-1" order="0" under-line="false" block-indent="0">
+              <url/>
+              <target/>
+            </text-format>
+          </text-formats>
+        </text>
+        <anchPntIDObjTwo>flowPort_1</anchPntIDObjTwo>
+        <toIconSource>ArrowHead1</toIconSource>
+        <isVisible>false</isVisible>
+        <anchPntIDObjOne>CustomGP-1376943977238</anchPntIDObjOne>
+        <connection-def-id>Just a line</connection-def-id>
+        <anchor-points>
+          <point index="0" y="255" x="407.2777777777778"/>
+          <point index="1" y="345" x="407.2777777777778"/>
+        </anchor-points>
+        <object-two-id>hkk4gy0m-ko49</object-two-id>
+        <isLocked>false</isLocked>
+        <anchorsCustomized>true</anchorsCustomized>
+      </connector>
+      <connector show-obj-two-img="false" end-point-one-y="330" zorder="10" model-type="CONNECTOR" show-obj-one-img="false" end-point-two-y="330" end-point-one-x="284.90000035762785" id="hkk4gy0m-ko52" end-point-two-x="160" bi-directional="false">
+        <connection-name/>
+        <fromIconSource>ArrowHead1</fromIconSource>
+        <ownerDiagID>hkk4gy0m1</ownerDiagID>
+        <object-one-id>hkk4gy0m-ko49</object-one-id>
+        <compatibleConnDefs>
+          <String>Just a line</String>
+        </compatibleConnDefs>
+        <connection-desc/>
+        <comments/>
+        <text-data-list>
+          <line-text isPrimary="true" position="" location="0.5" id="hkbzvp8y-tf25">
+            <text/>
+            <text-formats>
+              <text-format size="12" bold="false" bullet="false" color="0" align="center" begin-index="-1" italic="false" display="block" left-margin="0" font="Arial" letter-spacing="0" right-margin="0" leading="0" kerning="false" indent="0" end-index="-1" order="0" under-line="false" block-indent="0">
+                <url/>
+                <target/>
+              </text-format>
+            </text-formats>
+          </line-text>
+          <line-text isPrimary="true" position="" location="0.5" id="hkbzvp8y-tf25">
+            <text/>
+            <text-formats>
+              <text-format size="12" bold="false" bullet="false" color="0" align="center" begin-index="-1" italic="false" display="block" left-margin="0" font="Arial" letter-spacing="0" right-margin="0" leading="0" kerning="false" indent="0" end-index="-1" order="0" under-line="false" block-indent="0">
+                <url/>
+                <target/>
+              </text-format>
+            </text-formats>
+          </line-text>
+          <line-text isPrimary="true" position="" location="0.5" id="hkbzvp8y-tf25">
+            <text/>
+            <text-formats>
+              <text-format size="12" bold="false" bullet="false" color="0" align="center" begin-index="-1" italic="false" display="block" left-margin="0" font="Arial" letter-spacing="0" right-margin="0" leading="0" kerning="false" indent="0" end-index="-1" order="0" under-line="false" block-indent="0">
+                <url/>
+                <target/>
+              </text-format>
+            </text-formats>
+          </line-text>
+          <line-text isPrimary="true" position="" location="0.5" id="hkbzvp8y-tf25">
+            <text/>
+            <text-formats>
+              <text-format size="12" bold="false" bullet="false" color="0" align="center" begin-index="-1" italic="false" display="block" left-margin="0" font="Arial" letter-spacing="0" right-margin="0" leading="0" kerning="false" indent="0" end-index="-1" order="0" under-line="false" block-indent="0">
+                <url/>
+                <target/>
+              </text-format>
+            </text-formats>
+          </line-text>
+          <line-text isPrimary="true" position="" location="0.5" id="hkbzvp8y-tf25">
+            <text/>
+            <text-formats>
+              <text-format size="12" bold="false" bullet="false" color="0" align="center" begin-index="-1" italic="false" display="block" left-margin="0" font="Arial" letter-spacing="0" right-margin="0" leading="0" kerning="false" indent="0" end-index="-1" order="0" under-line="false" block-indent="0">
+                <url/>
+                <target/>
+              </text-format>
+            </text-formats>
+          </line-text>
+          <line-text isPrimary="true" position="" location="0.5" id="hkbzvp8y-tf25">
+            <text/>
+            <text-formats>
+              <text-format size="12" bold="false" bullet="false" color="0" align="center" begin-index="-1" italic="false" display="block" left-margin="0" font="Arial" letter-spacing="0" right-margin="0" leading="0" kerning="false" indent="0" end-index="-1" order="0" under-line="false" block-indent="0">
+                <url/>
+                <target/>
+              </text-format>
+            </text-formats>
+          </line-text>
+        </text-data-list>
+        <group-id/>
+        <drawStyle>0</drawStyle>
+        <style line-thickness="2" line-color="3447003" line-style="" alpha="NaN"/>
+        <text position="CONNECTOR_PATH_CENTER" wrapping="false" text-rotation="NaN">
+          <content/>
+          <text-formats>
+            <text-format size="12" bold="false" bullet="false" color="0" align="center" begin-index="-1" italic="false" display="block" left-margin="0" font="Arial" letter-spacing="0" right-margin="0" leading="0" kerning="false" indent="0" end-index="-1" order="0" under-line="false" block-indent="0">
+              <url/>
+              <target/>
+            </text-format>
+          </text-formats>
+        </text>
+        <anchPntIDObjTwo>CustomGP-1376455095891</anchPntIDObjTwo>
+        <toIconSource/>
+        <isVisible>false</isVisible>
+        <anchPntIDObjOne>CustomGP-1376455698684</anchPntIDObjOne>
+        <connection-def-id>Just a line</connection-def-id>
+        <anchor-points/>
+        <object-two-id>hkk4gy0m-ko46</object-two-id>
+        <isLocked>false</isLocked>
+        <anchorsCustomized>false</anchorsCustomized>
+      </connector>
+      <connector show-obj-two-img="false" end-point-one-y="270" zorder="24" model-type="CONNECTOR" show-obj-one-img="false" end-point-two-y="335" end-point-one-x="480" id="Connector-hkk4gy0m-ko98" end-point-two-x="480" bi-directional="false">
+        <connection-name/>
+        <fromIconSource/>
+        <ownerDiagID>hkk4gy0m1</ownerDiagID>
+        <object-one-id>hkk4gy0m-ko37</object-one-id>
+        <compatibleConnDefs>
+          <String>Just a line</String>
+        </compatibleConnDefs>
+        <connection-desc/>
+        <comments/>
+        <text-data-list>
+          <line-text isPrimary="true" position="" location="0.5" id="hkk4gy0m-tf58">
+            <text/>
+            <text-formats>
+              <text-format size="12" bold="false" bullet="false" color="0" align="center" begin-index="-1" italic="false" display="block" left-margin="0" font="Arial" letter-spacing="0" right-margin="0" leading="0" kerning="false" indent="0" end-index="-1" order="0" under-line="false" block-indent="0">
+                <url/>
+                <target/>
+              </text-format>
+            </text-formats>
+          </line-text>
+          <line-text isPrimary="true" position="" location="0.5" id="hkk4gy0m-tf58">
+            <text/>
+            <text-formats>
+              <text-format size="12" bold="false" bullet="false" color="0" align="center" begin-index="-1" italic="false" display="block" left-margin="0" font="Arial" letter-spacing="0" right-margin="0" leading="0" kerning="false" indent="0" end-index="-1" order="0" under-line="false" block-indent="0">
+                <url/>
+                <target/>
+              </text-format>
+            </text-formats>
+          </line-text>
+          <line-text isPrimary="true" position="" location="0.5" id="hkk4gy0m-tf58">
+            <text/>
+            <text-formats>
+              <text-format size="12" bold="false" bullet="false" color="0" align="center" begin-index="-1" italic="false" display="block" left-margin="0" font="Arial" letter-spacing="0" right-margin="0" leading="0" kerning="false" indent="0" end-index="-1" order="0" under-line="false" block-indent="0">
+                <url/>
+                <target/>
+              </text-format>
+            </text-formats>
+          </line-text>
+        </text-data-list>
+        <group-id/>
+        <drawStyle>0</drawStyle>
+        <style line-thickness="2" line-color="3447003" line-style="" alpha="NaN"/>
+        <text position="CONNECTOR_PATH_CENTER" wrapping="false" text-rotation="NaN">
+          <content/>
+          <text-formats>
+            <text-format size="12" bold="false" bullet="false" color="0" align="center" begin-index="-1" italic="false" display="block" left-margin="0" font="Arial" letter-spacing="0" right-margin="0" leading="0" kerning="false" indent="0" end-index="-1" order="0" under-line="false" block-indent="0">
+              <url/>
+              <target/>
+            </text-format>
+          </text-formats>
+        </text>
+        <anchPntIDObjTwo>CustomGP-1376944350620</anchPntIDObjTwo>
+        <toIconSource>ArrowHead1</toIconSource>
+        <isVisible>false</isVisible>
+        <anchPntIDObjOne>CustomGP-1376944347156</anchPntIDObjOne>
+        <connection-def-id>Just a line</connection-def-id>
+        <anchor-points/>
+        <object-two-id>hkk4gy0m-ko38</object-two-id>
+        <isLocked>false</isLocked>
+        <anchorsCustomized>false</anchorsCustomized>
+      </connector>
+      <connector show-obj-two-img="false" end-point-one-y="420" zorder="34" model-type="CONNECTOR" show-obj-one-img="false" end-point-two-y="450" end-point-one-x="680" id="Connector-hkk4gy0m-ko132" end-point-two-x="535" bi-directional="false">
+        <connection-name/>
+        <fromIconSource>ArrowHead1</fromIconSource>
+        <ownerDiagID>hkk4gy0m1</ownerDiagID>
+        <object-one-id>hkk4gy0m-ko41</object-one-id>
+        <compatibleConnDefs>
+          <String>Just a line</String>
+        </compatibleConnDefs>
+        <connection-desc/>
+        <comments/>
+        <text-data-list>
+          <line-text isPrimary="true" position="" location="0.5" id="hkk4gy0m-tf79">
+            <text/>
+            <text-formats>
+              <text-format size="12" bold="false" bullet="false" color="0" align="center" begin-index="-1" italic="false" display="block" left-margin="0" font="Arial" letter-spacing="0" right-margin="0" leading="0" kerning="false" indent="0" end-index="-1" order="0" under-line="false" block-indent="0">
+                <url/>
+                <target/>
+              </text-format>
+            </text-formats>
+          </line-text>
+          <line-text isPrimary="true" position="" location="0.5" id="hkk4gy0m-tf79">
+            <text/>
+            <text-formats>
+              <text-format size="12" bold="false" bullet="false" color="0" align="center" begin-index="-1" italic="false" display="block" left-margin="0" font="Arial" letter-spacing="0" right-margin="0" leading="0" kerning="false" indent="0" end-index="-1" order="0" under-line="false" block-indent="0">
+                <url/>
+                <target/>
+              </text-format>
+            </text-formats>
+          </line-text>
+        </text-data-list>
+        <group-id/>
+        <drawStyle>0</drawStyle>
+        <style line-thickness="2" line-color="16760576" line-style="LINESTYLE_NAME_SOLID" alpha="NaN"/>
+        <text position="CONNECTOR_PATH_CENTER" wrapping="false" text-rotation="NaN">
+          <content/>
+          <text-formats>
+            <text-format size="12" bold="false" bullet="false" color="15109653" align="center" begin-index="-1" italic="false" display="block" left-margin="0" font="Arial" letter-spacing="0" right-margin="0" leading="0" kerning="false" indent="0" end-index="-1" order="0" under-line="false" block-indent="0">
+              <url/>
+              <target/>
+            </text-format>
+          </text-formats>
+        </text>
+        <anchPntIDObjTwo>CustomGP-1376946906023</anchPntIDObjTwo>
+        <toIconSource/>
+        <isVisible>false</isVisible>
+        <anchPntIDObjOne>CustomGP-1376946900227</anchPntIDObjOne>
+        <connection-def-id>Just a line</connection-def-id>
+        <anchor-points>
+          <point index="0" y="450" x="680"/>
+        </anchor-points>
+        <object-two-id>hkk4gy0m-ko39</object-two-id>
+        <isLocked>false</isLocked>
+        <anchorsCustomized>false</anchorsCustomized>
+      </connector>
+      <connector show-obj-two-img="false" end-point-one-y="230" zorder="32" model-type="CONNECTOR" show-obj-one-img="false" end-point-two-y="295" end-point-one-x="535" id="Connector-hkk4gy0m-ko134" end-point-two-x="760" bi-directional="false">
+        <connection-name/>
+        <fromIconSource/>
+        <ownerDiagID>hkk4gy0m1</ownerDiagID>
+        <object-one-id>hkk4gy0m-ko37</object-one-id>
+        <compatibleConnDefs>
+          <String>Just a line</String>
+        </compatibleConnDefs>
+        <connection-desc/>
+        <comments/>
+        <text-data-list>
+          <line-text isPrimary="true" position="" location="0.5" id="hkk4gy0m-tf81">
+            <text/>
+            <text-formats>
+              <text-format size="12" bold="false" bullet="false" color="0" align="center" begin-index="-1" italic="false" display="block" left-margin="0" font="Arial" letter-spacing="0" right-margin="0" leading="0" kerning="false" indent="0" end-index="-1" order="0" under-line="false" block-indent="0">
+                <url/>
+                <target/>
+              </text-format>
+            </text-formats>
+          </line-text>
+          <line-text isPrimary="true" position="" location="0.5" id="hkk4gy0m-tf81">
+            <text/>
+            <text-formats>
+              <text-format size="12" bold="false" bullet="false" color="0" align="center" begin-index="-1" italic="false" display="block" left-margin="0" font="Arial" letter-spacing="0" right-margin="0" leading="0" kerning="false" indent="0" end-index="-1" order="0" under-line="false" block-indent="0">
+                <url/>
+                <target/>
+              </text-format>
+            </text-formats>
+          </line-text>
+        </text-data-list>
+        <group-id/>
+        <drawStyle>0</drawStyle>
+        <style line-thickness="2" line-color="3447003" line-style="" alpha="NaN"/>
+        <text position="CONNECTOR_PATH_CENTER" wrapping="false" text-rotation="NaN">
+          <content/>
+          <text-formats>
+            <text-format size="12" bold="false" bullet="false" color="0" align="center" begin-index="-1" italic="false" display="block" left-margin="0" font="Arial" letter-spacing="0" right-margin="0" leading="0" kerning="false" indent="0" end-index="-1" order="0" under-line="false" block-indent="0">
+              <url/>
+              <target/>
+            </text-format>
+          </text-formats>
+        </text>
+        <anchPntIDObjTwo>CustomGP-1376946853068</anchPntIDObjTwo>
+        <toIconSource>ArrowHead1</toIconSource>
+        <isVisible>false</isVisible>
+        <anchPntIDObjOne>CustomGP-1376946863076</anchPntIDObjOne>
+        <connection-def-id>Just a line</connection-def-id>
+        <anchor-points>
+          <point index="0" y="230" x="760"/>
+        </anchor-points>
+        <object-two-id>hkk4gy0m-ko41</object-two-id>
+        <isLocked>false</isLocked>
+        <anchorsCustomized>false</anchorsCustomized>
+      </connector>
+      <connector show-obj-two-img="false" end-point-one-y="461.6375" zorder="40" model-type="LINE" show-obj-one-img="false" end-point-two-y="430.5875" end-point-one-x="465.5" id="Connector-hkk4gy0m-ko148" end-point-two-x="500.25" bi-directional="false">
+        <connection-name/>
+        <fromIconSource/>
+        <ownerDiagID>hkk4gy0m1</ownerDiagID>
+        <object-one-id/>
+        <compatibleConnDefs/>
+        <connection-desc/>
+        <comments/>
+        <text-data-list>
+          <line-text isPrimary="true" position="" location="0.5" id="hkk4gy0m-tf91">
+            <text/>
+            <text-formats>
+              <text-format size="12" bold="false" bullet="false" color="0" align="center" begin-index="-1" italic="false" display="block" left-margin="0" font="Arial" letter-spacing="0" right-margin="0" leading="0" kerning="false" indent="0" end-index="-1" order="0" under-line="false" block-indent="0">
+                <url/>
+                <target/>
+              </text-format>
+            </text-formats>
+          </line-text>
+        </text-data-list>
+        <group-id>hkk4gy0m-ko152</group-id>
+        <drawStyle>1</drawStyle>
+        <style line-thickness="1" line-color="16777215" line-style="LINESTYLE_NAME_SOLID" alpha="NaN"/>
+        <text position="CONNECTOR_PATH_CENTER" wrapping="false" text-rotation="NaN">
+          <content/>
+          <text-formats>
+            <text-format size="12" bold="false" bullet="false" color="0" align="center" begin-index="-1" italic="false" display="block" left-margin="0" font="Arial" letter-spacing="0" right-margin="0" leading="0" kerning="false" indent="0" end-index="-1" order="0" under-line="false" block-indent="0">
+              <url/>
+              <target/>
+            </text-format>
+          </text-formats>
+        </text>
+        <anchPntIDObjTwo/>
+        <toIconSource/>
+        <isVisible>false</isVisible>
+        <anchPntIDObjOne/>
+        <connection-def-id/>
+        <anchor-points/>
+        <object-two-id/>
+        <isLocked>false</isLocked>
+        <anchorsCustomized>false</anchorsCustomized>
+      </connector>
+    </connectors>
+    <description/>
+    <notes/>
+    <source-tool/>
+    <save-type/>
+    <docname>CloudRift - Creation of Jobs and Targets</docname>
+    <dtLastEdit>LAST_EDIT_AUTO</dtLastEdit>
+    <koDefIDList>
+      <def-ID>root/abstractShapes/hRoundedRectangle?version=4&amp;author=Cinergix</def-ID>
+      <def-ID>root/abstractShapes?version=1&amp;author=Cinergix</def-ID>
+      <def-ID>root/textControl?version=&amp;author=</def-ID>
+      <def-ID>root/uml/collaboration/actor?version=1&amp;author=Cinergix</def-ID>
+      <def-ID>root/awsIcons/rds?version=1&amp;author=Cinergix</def-ID>
+      <def-ID>root/awsIcons/aws?version=1&amp;author=Cinergix</def-ID>
+    </koDefIDList>
+    <tags/>
+    <inSync>false</inSync>
+    <app-version/>
+    <revision-user>john.vrbanac@linux.com</revision-user>
+    <canvas-height>1500</canvas-height>
+  </creately-doc>
+</svg>
