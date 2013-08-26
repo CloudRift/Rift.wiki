@@ -436,10 +436,10 @@
   </g>
   <g id="Connector-hku12mou-ko32" transform="translate(-40,-110)">
     <g id="graphics">
-      <path d="M 715.5000000000008 398.88888888888886 L 715.5000000000008 545 L 625 545 " fill="none" stroke="#ffa800" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M 715.5000000000008 398.88888888888886 L 715.5000000000008 545 L 625 545 " fill="none" stroke="#ee1d24" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
     </g>
     <g id="toIcon" transform="translate(625,545) rotate(-90)">
-      <polygon fill="#ffa800" stroke="#ffa800" points="0,0 8,8 -8,8" style="stroke:#ffa800;fill:#ffa800;stroke-width:2;" stroke-width="2"/>
+      <polygon fill="#ee1d24" stroke="#ee1d24" points="0,0 8,8 -8,8" style="stroke:#ee1d24;fill:#ee1d24;stroke-width:2;" stroke-width="2"/>
     </g>
   </g>
   <g id="TextBox-hku12mou-ko34" transform="translate(594.1,435.54999999999995)">
@@ -450,9 +450,9 @@
     </text>
   </g>
   <creately-doc revision="21" projectid="root" sync="false" updated-user="John Vrbanac" id="hkrn5d5a" owner-name="" format-version="1.0">
-    <date-created>Mon Aug 26 2013 02:18:29 PM</date-created>
+    <date-created>Mon Aug 26 2013 02:21:18 PM</date-created>
     <creator/>
-    <date-updated>Mon Aug 26 2013 02:18:29 PM</date-updated>
+    <date-updated>Mon Aug 26 2013 02:21:18 PM</date-updated>
     <diagramTypeId>flowchart</diagramTypeId>
     <comments/>
     <revisionUserId>PHP358E2-2F85-E0ED-752F-A570AEAA4F60</revisionUserId>
@@ -3237,11 +3237,11 @@
         </text-data-list>
         <group-id/>
         <drawStyle>0</drawStyle>
-        <style line-thickness="2" line-color="16754688" line-style="LINESTYLE_NAME_SOLID" alpha="NaN"/>
+        <style line-thickness="2" line-color="15605028" line-style="LINESTYLE_NAME_SOLID" alpha="NaN"/>
         <text position="CONNECTOR_PATH_CENTER" wrapping="false" text-rotation="NaN">
           <content/>
           <text-formats>
-            <text-format size="12" bold="false" bullet="false" color="13062144" align="center" begin-index="-1" italic="false" display="block" left-margin="0" font="Arial" letter-spacing="0" right-margin="0" leading="0" kerning="false" indent="0" end-index="-1" order="0" under-line="false" block-indent="0">
+            <text-format size="12" bold="false" bullet="false" color="12528175" align="center" begin-index="-1" italic="false" display="block" left-margin="0" font="Arial" letter-spacing="0" right-margin="0" leading="0" kerning="false" indent="0" end-index="-1" order="0" under-line="false" block-indent="0">
               <url/>
               <target/>
             </text-format>
