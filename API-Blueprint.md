@@ -14,7 +14,8 @@ GET http://{{host}}/
 - time (optional): ISO8601-like string used to specify a time to activate the job
 - actions: Contains a list of target objects 
   - targets: List of target uuids
-  - delay (optional): If you wish to set a delay in miliseconds between actions
+  - delay (optional): If you wish to set a delay in milliseconds between actions
+  - parameters (optional): Only required by specific actions
 
 POST http://{{host}}/v1/{{tenant_id}}/jobs
 ```javascript 
