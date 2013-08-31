@@ -9,6 +9,8 @@ GET http://{worker_address}/
 }
 ```
 
+
+### Get Available Worker Actions
 GET http://{worker_address}/actions
 
 **Response:**
