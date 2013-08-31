@@ -1,7 +1,7 @@
 ### Get Version
 GET http://{worker_url}/
-**Response:**
 
+**Response:**
 ```javascript
 {
     "version": "0.1",
