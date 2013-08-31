@@ -6,5 +6,6 @@ CloudRift allows for you to schedule and target specific actions at your cloud s
 ## Status
 The project is currently not in a functional state.
 If you are interested in where the project is heading, take a look at our accompanying documentation or contact us on Freenode @ #cloudrift
-- [API Blueprint](wiki/API-Blueprint)
+- [Rift API Blueprint](wiki/API-Blueprint)
+- [Worker API Blueprint](wiki/Worker-API-Blueprint)
 - [Flow Diagrams](wiki/Flow-Diagrams)
