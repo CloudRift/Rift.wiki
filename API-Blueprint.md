@@ -28,7 +28,10 @@ POST http://{{host}}/v1/{{tenant_id}}/jobs
     },
     {
       "targets": [],
-      "type": "terminate-network-services"
+      "type": "terminate-service",
+      "parameters": {
+         "service-name": "meniscus"
+      }
     }
     ]
 }
