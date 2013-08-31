@@ -31,7 +31,7 @@ POST http://{{host}}/v1/{{tenant_id}}/jobs
       "targets": [],
       "type": "terminate-service",
       "parameters": {
-         "service-name": "meniscus"
+         "service-name": "barbican-api"
       }
     }
     ]
