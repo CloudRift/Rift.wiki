@@ -4,7 +4,7 @@ GET http://{worker_address}/
 **Response:**
 ```javascript
 {
-    "version": "0.1",
+    "current": "v1",
     "build": "201"
 }
 ```
