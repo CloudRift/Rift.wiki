@@ -14,7 +14,6 @@ GET http://{{host}}/
 - time (optional): ISO8601-like string used to specify a time to activate the job
 - actions: Contains a list of target objects 
   - targets: List of target uuids
-  - delay (optional): If you wish to set a delay in milliseconds between actions
   - parameters (optional): Only required by specific actions
 
 POST http://{{host}}/v1/{{tenant_id}}/jobs
@@ -59,13 +58,11 @@ GET http://{{host}}/v1/{{tenant_id}}/jobs/{{job_id}}
       "id": "2b9f9e3f-0b72-4edc-9c1d-dd643a8a4b2b",
       "targets": ["83a57a53-4a50-42e5-acb4-dc301736062a"],
       "type": "nova-soft-reboot"
-      "delay": 0
     },
     {
       "id": "b9a17baf-c8a4-4050-9030-e10db3d1d0e0",
       "targets": [],
       "type": "nova-hard-reboot"
-      "delay": 0
     }
     ]
   
