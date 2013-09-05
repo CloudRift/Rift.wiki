@@ -2,8 +2,8 @@
 GET http://{{host}}/
 ```javascript
 {
-    "version": "0.1",
-    "build": "201"
+    "version": "v1",
+    "build": "0.1.0.201"
 }
 ```
 
