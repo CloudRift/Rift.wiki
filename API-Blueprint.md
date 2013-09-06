@@ -11,7 +11,6 @@ GET http://{{host}}/
 **Parameters**
 
 - name
-- time (optional): ISO8601-like string used to specify a time to activate the job
 - actions: Contains a list of target objects 
   - targets: List of target uuids
   - parameters (optional): Only required by specific actions
@@ -20,7 +19,6 @@ POST http://{{host}}/v1/{{tenant_id}}/jobs
 ```javascript 
 {
   "name": "Soft and then hard reboot db servers",
-  "time": "2013-08-12T21:16Z",
   "actions":[
     {
       "targets": ["83a57a53-4a50-42e5-acb4-dc301736062a"],
@@ -53,7 +51,6 @@ GET http://{{host}}/v1/{{tenant_id}}/jobs/{{job_id}}
   "id": "4dcd8e8f-cdd4-4dc1-8f3c-8242db216388",
   "name": "Soft and then hard reboot db servers",
   "status": "active" # {active | queued | in-progress | error | offline}
-  "time": "2013-08-12T21:16Z",
   "actions":[
     {
       "id": "2b9f9e3f-0b72-4edc-9c1d-dd643a8a4b2b",
@@ -78,13 +75,11 @@ GET http://{{host}}/v1/{{tenant_id}}/jobs
     {
       "id": "4dcd8e8f-cdd4-4dc1-8f3c-8242db216388",
       "name": "Sample Job",
-      "time": "2013-08-12T21:16Z",
       "status": "active"
     },
     {
       "id": "739bd4c4-b0a9-49d6-9997-c814b1f5a9c7",
       "name": "Hard Restart Sample Job",
-      "time": "2013-08-12T23:16Z",
       "status": "active"
     }
   ]
