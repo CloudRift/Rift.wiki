@@ -50,6 +50,7 @@ HEAD http://{{host}}/v1/{{tenant_id}}/jobs/{{job_id}}/execute
 GET http://{{host}}/v1/{{tenant_id}}/jobs/{{job_id}}
 ```javascript
 {
+  "id": "4dcd8e8f-cdd4-4dc1-8f3c-8242db216388",
   "name": "Soft and then hard reboot db servers",
   "status": "active" # {active | queued | in-progress | error | offline}
   "time": "2013-08-12T21:16Z",
