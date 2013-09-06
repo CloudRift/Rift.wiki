@@ -26,8 +26,9 @@ POST http://{{host}}/v1/{{tenant_id}}/jobs
     },
     {
       "targets": [],
-      "type": "terminate-service",
+      "type": "service",
       "parameters": {
+         "action": "shutdown"
          "service-name": "barbican-api"
       }
     }
