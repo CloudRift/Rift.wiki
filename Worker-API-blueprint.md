@@ -23,3 +23,28 @@ GET http://{worker_address}/actions
      ]
 }
 ```
+
+
+### Execute Action
+POST http://{worker_address}/actions/nova-soft-reboot
+
+**Request:**
+```javascript
+{
+    "target": {
+        "address": "apache-02.ord.dev",
+        "address_type": "nova-name",
+        "authentication": {
+            "cloud_account": {
+                "username": "your_username",
+                "token": "your_api_token"
+            }
+        }
+    },
+    "action": {
+        "id": "2b9f9e3f-0b72-4edc-9c1d-dd643a8a4b2b",
+        "type": "nova-soft-reboot",
+        "parameters": {}
+    }
+}
+```
