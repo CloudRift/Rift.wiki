@@ -97,23 +97,21 @@ GET http://{{host}}/v1/{{tenant_id}}/jobs
 - address: A generic string that is validated by the address_type setting
 - address_type: Valid values (ipv4 | ipv6 | hostname | nova_id | nova_name)
 - name (optional): A user friendly way of identifying your targets
-- authentication (Optional. Normally used for ssh connections)
-  - type: ("ssh")
-  - username
-  - key_id: Barbican secret id for a key
+- authentication: Allows for you to specify various ways of accessing your server
 
 **Request**
 
 POST http://{{host}}/v1/{{tenant_id}}/targets
 ```javascript
 {
-  "address": "192.168.1.1",
-  "address_type": "ipv4",
-  "authentication": {
-    "type": "ssh",
-    "username": "root",
-    "key_id": "c534308e-4afa-4ba3-a0e0-4a26c1beb809"
-  }
+    "address": "apache-02.ord.dev",
+    "address_type": "nova-name",
+    "authentication": {
+        "cloud_account": {
+            "username": "your_username",
+            "token": "your_api_token"
+        }
+    }
 }
 ```
 
@@ -125,13 +123,14 @@ GET http://{{host}}/v1/{{tenant_id}}/targets/{{target_id}}
 **Response**
 ```javascript
 {
-  "id": "83a57a53-4a50-42e5-acb4-dc301736062a",
-  "address": "192.168.1.1".
-  "name": "apache-01.ord.testcluster",
-  "authentication": {
-    "type": "ssh",
-    "username": "root",
-    "key_id": "c534308e-4afa-4ba3-a0e0-4a26c1beb809"
-   }
+    "id": "83a57a53-4a50-42e5-acb4-dc301736062a",
+    "address": "apache-02.ord.dev",
+    "address_type": "nova-name",
+    "authentication": {
+        "cloud_account": {
+            "username": "your_username",
+            "token": "your_api_token"
+        }
+    }
 }
 ```
