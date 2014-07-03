@@ -133,3 +133,20 @@ GET http://{{host}}/v1/{{tenant_id}}/targets/{{target_id}}
     }
 }
 ```
+
+### Get Targets
+
+GET http://{{host}}/v1/{{tenant_id}}/targets
+
+**Response**
+```javascript
+[
+   {
+       "id": "83a57a53-4a50-42e5-acb4-dc301736062a",
+       "address": {
+           "ipv4": "",
+           "ipv6": ""
+       },
+   }
+]
+```
