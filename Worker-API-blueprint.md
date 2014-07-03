@@ -19,7 +19,8 @@ GET http://{worker_address}/actions
     "available_actions": [
         "nova-soft-reboot",
         "nova-hard-reboot",
-        "nova-terminate"
+        "nova-terminate",
+        "linux-service",
      ]
 }
 ```
