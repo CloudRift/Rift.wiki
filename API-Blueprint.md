@@ -91,8 +91,7 @@ GET http://{{host}}/v1/{{tenant_id}}/jobs
 **Parameters**
 
 - type: Valid values ("cloud-server" | "cloud-load-balancer" | etc)
-- address: A generic string that is validated by the address_type setting
-- address_type: Valid values (ipv4 | ipv6 | hostname | nova_id | nova_name)
+- addresses: A list of addresses to connect to the target. Valid sub-attributes (ipv4 | ipv6 | hostname | nova_id | nova_name).
 - name (optional): A user friendly way of identifying your targets
 - authentication: Allows for you to specify various ways of accessing your server
 
@@ -101,8 +100,9 @@ GET http://{{host}}/v1/{{tenant_id}}/jobs
 POST http://{{host}}/v1/{{tenant_id}}/targets
 ```javascript
 {
-    "address": "apache-02.ord.dev",
-    "address_type": "nova-name",
+    "address": {
+        "nova-name": "apache-02.ord.dev"
+    },
     "authentication": {
         "cloud_account": {
             "username": "your_username",
@@ -122,8 +122,7 @@ GET http://{{host}}/v1/{{tenant_id}}/targets/{{target_id}}
 {
     "id": "83a57a53-4a50-42e5-acb4-dc301736062a",
     "address": {
-        "ipv4": "",
-        "ipv6": ""
+        "ipv4": ""
     },
     "authentication": {
         "cloud_account": {
@@ -145,8 +144,7 @@ GET http://{{host}}/v1/{{tenant_id}}/targets
       {
           "id": "83a57a53-4a50-42e5-acb4-dc301736062a",
           "address": {
-              "ipv4": "",
-              "ipv6": ""
+              "ipv4": ""
           },
       }
    ]
