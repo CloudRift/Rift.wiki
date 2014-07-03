@@ -91,7 +91,7 @@ GET http://{{host}}/v1/{{tenant_id}}/jobs
 **Parameters**
 
 - type: Valid values ("cloud-server" | "cloud-load-balancer" | etc)
-- addresses: A list of addresses to connect to the target. Valid sub-attributes (ipv4 | ipv6 | hostname | nova_id | nova_name).
+- address: The address to connect to the target. Valid sub-attributes (ipv4 | ipv6 | hostname | nova_id | nova_name).
 - name (optional): A user friendly way of identifying your targets
 - authentication: Allows for you to specify various ways of accessing your server
 
