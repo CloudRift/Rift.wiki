@@ -90,28 +90,90 @@ GET http://{{host}}/v1/{{tenant_id}}/jobs
 ### Create Target:
 **Parameters**
 
-- type: Valid values ("cloud-server" | "cloud-load-balancer" | etc)
-- address: The address to connect to the target. Valid sub-attributes (ipv4 | ipv6 | hostname | nova_id | nova_name).
+- type: Valid values ("ssh", "cloud-server" | "cloud-load-balancer" | etc)
 - name (optional): A user friendly way of identifying your targets
+- address: The address to connect to the target. Valid sub-attributes (ip | hostname | nova).
 - authentication: Allows for you to specify various ways of accessing your server
+ - _Eventually, it would be good to integration Barbican for key management of auth credentials._
 
 **Request**
 
 POST http://{{host}}/v1/{{tenant_id}}/targets
 ```javascript
 {
+    "name": "Apache node 2",
+    "type": "cloud-server",
     "address": {
-        "nova-name": "apache-02.ord.dev"
+        "nova": {
+            "name": "apache-02.ord.dev",
+            "region": "DFW"
+         }
     },
     "authentication": {
-        "cloud_account": {
+        "rackspace": {
             "username": "your_username",
-            "token": "your_api_token"
+            "api_key": "your_api_key"
         }
     }
 }
 ```
 
+**Supported Address Types**
+
+IP
+```javascript
+"address": {
+    "ip": {
+        "address": "10.0.0.1",
+        "port": 21
+    }
+}
+```
+Hostname
+```javascript
+"address": {
+    "hostname": {
+        "address": "blarg.com",
+        "port": 21
+    }
+}
+```
+Nova
+```javascript
+"address": {
+    "nova": {
+        "name": "apache-02.ord.dev",
+        "region": "DFW"
+    }
+}
+```
+
+**Supported Authentication Methods**
+
+Rackspace
+```javascript
+"rackspace" : {
+    "username": "your_username",
+    "api_key": "your_api_key"
+}
+```
+
+SSH (key-based)
+```javascript
+"ssh": {
+    "username": "your_ssh_username",
+    "private_key": "-----BEGIN RSA PRIVATE KEY-----\nProc-Type: 4,ENCRYPTED...",
+    "private_key_password": "your_key_password"
+}
+```
+
+SSH (password)
+```javascript
+"ssh": {
+    "username": "your_ssh_username",
+    "password": "your_ssh_password"
+}
+```
 
 ### Get Target
 
@@ -122,12 +184,15 @@ GET http://{{host}}/v1/{{tenant_id}}/targets/{{target_id}}
 {
     "id": "83a57a53-4a50-42e5-acb4-dc301736062a",
     "address": {
-        "ipv4": ""
+        "ip": {
+            "address": "10.0.0.1",
+            "port": 21
+        }
     },
     "authentication": {
-        "cloud_account": {
+        "rackspace": {
             "username": "your_username",
-            "token": "your_api_token"
+            "api_key": "your_api_key"
         }
     }
 }
@@ -144,7 +209,10 @@ GET http://{{host}}/v1/{{tenant_id}}/targets
       {
           "id": "83a57a53-4a50-42e5-acb4-dc301736062a",
           "address": {
-              "ipv4": ""
+              "ip": {
+                  "address": "10.0.0.1",
+                  "port": 21
+             }
           },
       }
    ]
