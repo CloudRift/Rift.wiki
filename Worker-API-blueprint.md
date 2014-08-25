@@ -33,12 +33,19 @@ POST http://{worker_address}/actions/nova-soft-reboot
 ```javascript
 {
     "target": {
-        "address": "apache-02.ord.dev",
-        "address_type": "nova-name",
+        {
+            "name": "Apache node 2",
+            "type": "cloud-server",
+            "address": {
+                   "nova": {
+                   "name": "apache-02.ord.dev",
+                "region": "DFW"
+             }
+        },
         "authentication": {
-            "cloud_account": {
+            "rackspace": {
                 "username": "your_username",
-                "token": "your_api_token"
+                "api_key": "your_api_key"
             }
         }
     },
