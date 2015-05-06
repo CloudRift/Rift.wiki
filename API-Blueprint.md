@@ -19,6 +19,7 @@ POST http://{{host}}/v1/{{tenant_id}}/jobs
 ```javascript 
 {
   "name": "Soft and then hard reboot db servers",
+  "id": "80ca27da-1ba7-425c-8bca-5494d0999fc6",
   "actions":[
     {
       "targets": ["83a57a53-4a50-42e5-acb4-dc301736062a"],
@@ -26,10 +27,9 @@ POST http://{{host}}/v1/{{tenant_id}}/jobs
     },
     {
       "targets": [],
-      "type": "linux-service",
+      "type": "remote-command",
       "parameters": {
-         "action": "shutdown",
-         "service-name": "barbican-api"
+         "command": "sudo service barbican-api restart"
       }
     }
     ]
