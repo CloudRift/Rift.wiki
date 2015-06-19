@@ -36,7 +36,7 @@ POST http://{{host}}/v1/{{tenant_id}}/jobs
 ```
 
 ### Manually set a job to execute:
-HEAD http://{{host}}/v1/{{tenant_id}}/jobs/{{job_id}}/execute
+HEAD http://{{host}}/v1/{{tenant_id}}/jobs/{{job_id}}
 
 **Response**
 
@@ -50,8 +50,7 @@ GET http://{{host}}/v1/{{tenant_id}}/jobs/{{job_id}}
 {
   "id": "4dcd8e8f-cdd4-4dc1-8f3c-8242db216388",
   "name": "Soft and then hard reboot db servers",
-  "status": "active" # {active | queued | in-progress | error | offline}
-  "actions":[
+  "actions": [
     {
       "id": "2b9f9e3f-0b72-4edc-9c1d-dd643a8a4b2b",
       "targets": ["83a57a53-4a50-42e5-acb4-dc301736062a"],
@@ -62,8 +61,7 @@ GET http://{{host}}/v1/{{tenant_id}}/jobs/{{job_id}}
       "targets": [],
       "type": "nova-hard-reboot"
     }
-    ]
-  
+  ]
 }
 ```
 
@@ -71,16 +69,14 @@ GET http://{{host}}/v1/{{tenant_id}}/jobs/{{job_id}}
 GET http://{{host}}/v1/{{tenant_id}}/jobs
 ```javascript
 {
-  "jobs":[
+  "jobs": [
     {
       "id": "4dcd8e8f-cdd4-4dc1-8f3c-8242db216388",
-      "name": "Sample Job",
-      "status": "active"
+      "name": "Sample Job"
     },
     {
       "id": "739bd4c4-b0a9-49d6-9997-c814b1f5a9c7",
-      "name": "Hard Restart Sample Job",
-      "status": "active"
+      "name": "Hard Restart Sample Job"
     }
   ]
 }
